@@ -188,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Volksfest in Zweidorf
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260817
-DTSTAMP:20261207T131651Z
+DTSTAMP:20261208T142120Z
 UID:01dc5eeb-1885-486d-8478-de6f813f76ae@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:...immer im August Termin für 2026: 14.-16.August 2026
@@ -3297,7 +3297,7 @@ BEGIN:VEVENT
 SUMMARY:Drachenfest
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-DTSTAMP:20261207T131651Z
+DTSTAMP:20261208T142120Z
 UID:3ffda05b-b566-4ba0-aae7-565edfa35799@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:...immer am vorletzten Sonntag im Oktober Termin für 2024: 18
@@ -5847,12 +5847,12 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsmarkt Wendeburg
 DTSTART;TZID=Europe/Berlin:20261128T000000
 DTEND;TZID=Europe/Berlin:20261129T000000
-DTSTAMP:20261129T115221Z
+DTSTAMP:20261208T141946Z
 UID:fb720742-99a6-4600-a3e8-1dd45ced2665@trsdn.github.io
-SEQUENCE:0
-LAST-MODIFIED:20261106T104847Z
+SEQUENCE:1
+LAST-MODIFIED:20261208T141946Z
 LOCATION:Schulstraße\, Schulstraße\, 38176 Wendeburg
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:http://zweidorf-online.de
 END:VEVENT
 BEGIN:VEVENT
@@ -5879,12 +5879,12 @@ BEGIN:VEVENT
 SUMMARY:15. Wendeburger Weihnachtsmarkt
 DTSTART;TZID=Europe/Berlin:20261128T120000
 DTEND;TZID=Europe/Berlin:20261129T180000
-DTSTAMP:20261129T115221Z
+DTSTAMP:20261208T141946Z
 UID:de86e5d8-bd3e-4be7-b23e-0c9996aae420@trsdn.github.io
-SEQUENCE:0
-LAST-MODIFIED:20261108T101618Z
+SEQUENCE:1
+LAST-MODIFIED:20261208T141946Z
 LOCATION:Bürgerhaus Wendeburg\, Schulstraße 8\, 38176 Wendeburg
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.wendeburg.de/veranstaltungen/veranstaltung/15-wendeburger-
  weihnachtsmarkt-900001425-26610.ical
 END:VEVENT
@@ -6498,7 +6498,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:2. Sitzung des Verwaltungsausschusses
 DTSTART;TZID=Europe/Berlin:20261208T170000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:c0c488b4-961f-4cca-9228-b2f14b382a8a@trsdn.github.io
 SEQUENCE:1
 LAST-MODIFIED:20261201T205739Z
@@ -6510,7 +6510,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:2. Sitzung des Rates der Gemeinde Wendeburg
 DTSTART;TZID=Europe/Berlin:20261208T190000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:664809fa-a05f-40ce-a30a-a632bd211a48@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Zur Tagesordnung
@@ -6558,7 +6558,7 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsfeier LandFrauenverein Wendeburg
 DTSTART;TZID=Europe/Berlin:20261209T190000
 DTEND;TZID=Europe/Berlin:20261209T213000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:c1e3174a-4a8e-4da3-9cea-2292f4a680f7@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261113T105501Z
@@ -6571,7 +6571,7 @@ BEGIN:VEVENT
 SUMMARY:SINGEN IM PULK mit der tollen Gruppe „HAGELSCHADEN“
 DTSTART;TZID=Europe/Berlin:20261209T193000
 DTEND;TZID=Europe/Berlin:20261209T220000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:39ac8f0a-94c2-4808-91c4-77e2af7196d7@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein unvergesslicher Abend mit einer Menge Spaß\, denn: MITSIN
@@ -6618,7 +6618,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Andacht dann Adventsfenster mit Getränken und Snacks
 DTSTART;TZID=Europe/Berlin:20261210T180000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:92171aad-09fd-46c3-9879-e9aa1efec4c6@trsdn.github.io
 SEQUENCE:3
 LAST-MODIFIED:20261205T115350Z
@@ -6663,7 +6663,7 @@ BEGIN:VEVENT
 SUMMARY:Monatsversammlung Theaterkreis Bortfeld e.V.
 DTSTART;TZID=Europe/Berlin:20261210T193000
 DTEND;TZID=Europe/Berlin:20261210T203000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:7158338d-6d92-4d09-b4ed-65172ecc6c02@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Monatliche Versammlung für alle Mitglieder und Interessenten 
@@ -6717,7 +6717,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Es war die Lerche
 DTSTART;TZID=Europe/Berlin:20261210T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:b156f11b-16f9-427f-adac-2f6d4df6bb9f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Ephraim Kishon Neues Globe Theater 34\,50 € | 3
@@ -6857,7 +6857,7 @@ BEGIN:VEVENT
 SUMMARY:DA CABO
 DTSTART;TZID=Europe/Berlin:20261212T120000
 DTEND;TZID=Europe/Berlin:20261212T180000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:e92dd696-8a9a-42b9-bb86-72b0c39bf4bc@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261126T122549Z
@@ -6936,7 +6936,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst Adventlicher Gottesdienst
 DTSTART;TZID=Europe/Berlin:20261213T093000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:bd59b1ff-a7f0-4f82-90f5-5c91e144ee27@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -7010,10 +7010,27 @@ STATUS:CONFIRMED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Weihnachtsstadt Peine 13.12.2026
+DTSTART;TZID=Europe/Berlin:20261213T110000
+DTEND;TZID=Europe/Berlin:20261213T200000
+DTSTAMP:20261208T142047Z
+UID:f0b9ea79-92b6-4a34-89d2-a18041479601@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:11:00 bis 19:00 Uhr: Kunsthandwerkermarkt im „Schwan“ und 
+ auf dem Historischen Marktplatz 11:00 bis 20:00 Uhr: Weihnachtsstadt Peine
+  12:00 bis 14:00 Uhr: Walk Act Eiskönigin 17:00 bis 19:00 Uhr: Walk Act E
+ iskönigin (beleuchtet) 17:00 Uhr: Lebendiger Adventskalender
+LAST-MODIFIED:20261208T142047Z
+LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
+ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:DA CABO
 DTSTART;TZID=Europe/Berlin:20261213T120000
 DTEND;TZID=Europe/Berlin:20261213T180000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:4ca35244-07da-4965-bfe6-f3966106d546@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261126T122549Z
@@ -7025,7 +7042,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jahreskonzert 2026 des Stadtorchester Peine
 DTSTART;TZID=Europe/Berlin:20261213T160000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:b504ea92-0083-4c7d-8887-f56a7b566249@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Musik baut Brücken Vorverkaufsstart 02.11.2026 ab 17\,- €
@@ -7062,7 +7079,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst mit Musik mit Chorgemeinschaft Wendezelle-Zweidorf
 DTSTART;TZID=Europe/Berlin:20261213T180000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:6f644c15-7f30-46dd-8124-65612a75d79d@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -7107,9 +7124,24 @@ STATUS:CONFIRMED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Weihnachtsstadt Peine 14.12.2026
+DTSTART;TZID=Europe/Berlin:20261214T110000
+DTEND;TZID=Europe/Berlin:20261214T200000
+DTSTAMP:20261208T142047Z
+UID:75152aea-0c4e-472c-b2d3-ce51ad212c0e@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 17:00 Uhr: Lebendig
+ er Adventskalender
+LAST-MODIFIED:20261208T142047Z
+LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
+ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sitzung des Ausschusses für Jugend\, Kultur und Sport
 DTSTART;TZID=Europe/Berlin:20261214T180000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:9ac06da2-0a9b-4318-b428-b2d5462badf3@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261122T111643Z
@@ -7147,6 +7179,22 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
 LAST-MODIFIED:20261207T131624Z
+LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
+ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weihnachtsstadt Peine 15.12.2026
+DTSTART;TZID=Europe/Berlin:20261215T110000
+DTEND;TZID=Europe/Berlin:20261215T200000
+DTSTAMP:20261208T142047Z
+UID:427d4bd2-8a6a-4b1d-985e-438df39e8142@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 16:00 Uhr: Bilderbu
+ chkino für Kinder ab 4 Jahre\, Stadtbücherei Peine 17:00 Uhr: Lebendiger
+  Adventskalender
+LAST-MODIFIED:20261208T142047Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
 STATUS:CONFIRMED
@@ -7235,9 +7283,24 @@ STATUS:CONFIRMED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Weihnachtsstadt Peine 16.12.2026
+DTSTART;TZID=Europe/Berlin:20261216T110000
+DTEND;TZID=Europe/Berlin:20261216T200000
+DTSTAMP:20261208T142047Z
+UID:686d9ff7-9e4e-4169-ac75-01912095c0f2@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 17:00 Uhr: Lebendig
+ er Adventskalender
+LAST-MODIFIED:20261208T142047Z
+LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
+ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Lebendiger Adventskalender
 DTSTART;TZID=Europe/Berlin:20261216T170000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:7b06731c-4fed-4e09-a328-e61f7102fc2b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Weihnachtsgeschichten zum Genießen Ein bisschen Weihnachtszau
@@ -7314,9 +7377,27 @@ STATUS:CONFIRMED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Weihnachtsstadt Peine 17.12.2026
+DTSTART;TZID=Europe/Berlin:20261217T110000
+DTEND;TZID=Europe/Berlin:20261217T200000
+DTSTAMP:20261208T142047Z
+UID:f9e44f8d-32e4-4203-acc0-d19156849e6b@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine – Familiendonners
+ tag mit vielen Vergünstigungen 15:00 bis 18:00 Uhr: Bunde Weihnachtsballo
+ nfiguren mit Anika in der Aktionspagode auf dem Historischen Marktplatz 16
+ :00 Uhr: „Pinocchio“ – Familienmusical für Kinder ab 5 Jahre\, Stad
+ ttheater Peiner Festsäle 17:00 Uhr: Lebendiger Adventskalender
+LAST-MODIFIED:20261208T142047Z
+LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
+ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Pinocchio
 DTSTART;TZID=Europe/Berlin:20261217T160000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:3d582ade-2cb8-419e-a715-c82a0095ab53@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Märchenhafte Begegnungen\, wilde Abenteuer und Hits für Kids
@@ -7395,7 +7476,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pinocchio
 DTSTART;TZID=Europe/Berlin:20261218T090000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:372bde6b-ef54-458d-a36b-7b514905b0f0@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Märchenhafte Begegnungen\, wilde Abenteuer und Hits für Kids
@@ -7512,9 +7593,24 @@ STATUS:CONFIRMED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Weihnachtsstadt Peine 18.12.2026
+DTSTART;TZID=Europe/Berlin:20261218T110000
+DTEND;TZID=Europe/Berlin:20261218T200000
+DTSTAMP:20261208T142047Z
+UID:79023b38-2e22-403d-9c18-e2b7b69bd6e8@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 17:00 Uhr: Lebendig
+ er Adventskalender
+LAST-MODIFIED:20261208T142047Z
+LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
+ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Pinocchio
 DTSTART;TZID=Europe/Berlin:20261218T113000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:03a550f6-90dc-443d-a4cc-9a45b2c7d593@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Märchenhafte Begegnungen\, wilde Abenteuer und Hits für Kids
@@ -7657,6 +7753,25 @@ STATUS:CONFIRMED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Weihnachtsstadt Peine 19.12.2026
+DTSTART;TZID=Europe/Berlin:20261219T110000
+DTEND;TZID=Europe/Berlin:20261219T200000
+DTSTAMP:20261208T142047Z
+UID:dafb921e-8b2d-4305-92ba-4d8f6a7e3cb1@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine – Schottische Wei
+ hnacht mit Hot Whisky 12:30 bis 17:00 Uhr: Jahrmarkt in der CityGalerie 14
+ :30 bis 17:30 Uhr: Walk Act Tannenbaumfee und Zimtsternfee 15:00 Uhr: Auft
+ ritt der Scottish Folk Singers am Brunnen auf dem Historischen Marktplatz 
+ 17:00 Uhr: Lebendiger Adventskalender bis 18:00 Uhr: Langer Adventssamstag
+  der Kaufmannsgilde zu Peine
+LAST-MODIFIED:20261208T142047Z
+LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
+ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:1. Broistedter Weihnachtsmarkt
 DTSTART;TZID=Europe/Berlin:20261219T130000
 DTEND;TZID=Europe/Berlin:20261219T210000
@@ -7745,9 +7860,26 @@ STATUS:CONFIRMED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Weihnachtsstadt Peine 20.12.2026
+DTSTART;TZID=Europe/Berlin:20261220T110000
+DTEND;TZID=Europe/Berlin:20261220T200000
+DTSTAMP:20261208T142047Z
+UID:b939b4fb-1049-46cf-9c3a-49d7df030bba@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine – Schottische Wei
+ hnacht mit Hot Whisky 15:00 bis 17:00 Uhr: Auftritt der Owl Town Pipe and 
+ Drum Band auf dem Historischen Marktplatz 17:00 Uhr: Lebendiger Adventskal
+ ender 17:00 Uhr: Weihnachtskonzert „Bach“\, St. Jakobi Kirche
+LAST-MODIFIED:20261208T142047Z
+LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
+ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Gottesdienst mit Musik Generalprobe Weihnachtsmusical
 DTSTART;TZID=Europe/Berlin:20261220T153000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:b190fcf1-2136-4948-a56c-15be30754c24@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -7758,9 +7890,25 @@ URL:https://www.kirche-wendeburg.de/aktuell/gottesdienste/details-gottesdi
  enste/199183/detail
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Johann Sebastian Bach
+DTSTART;TZID=Europe/Berlin:20261220T170000
+DTSTAMP:20261208T142105Z
+UID:43110a55-3a59-49bc-bc34-cd0f5045edd9@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Weihnachtskantaten Es musizieren: Kirchenkreiskantorei St. Jak
+ obi Peine Göttinger Barockorchester Christof Pannes ab 15\,-€
+LAST-MODIFIED:20261208T142105Z
+LOCATION:St. - Jakobi Kirche
+ORGANIZER;CN="Kirchenkreiskantorei St. Jakobi Peine":mailto:noreply@trsdn.
+ github.io
+STATUS:CONFIRMED
+URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
+ php?vDetail=2026-12-20-JSB-Weihnachtskantaten-Pannes
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Andacht Friedensgebet
 DTSTART;TZID=Europe/Berlin:20261220T190000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:ba704cae-c94f-4967-95c4-6c97a3dca4e4@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -7800,6 +7948,22 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
 LAST-MODIFIED:20261207T131624Z
+LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
+ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weihnachtsstadt Peine 21.12.2026
+DTSTART;TZID=Europe/Berlin:20261221T110000
+DTEND;TZID=Europe/Berlin:20261221T200000
+DTSTAMP:20261208T142047Z
+UID:0736a275-645e-40d5-a1b9-fea858a4383f@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 17:00 Uhr: Lebendig
+ er Adventskalender 20:00 Uhr: „Von wegen Stille Nacht“ – Weihnachtsk
+ omödie von Florian Battermann\, Stadttheater Peiner Festsäle
+LAST-MODIFIED:20261208T142047Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
 STATUS:CONFIRMED
@@ -7907,7 +8071,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Von wegen Stille Nacht
 DTSTART;TZID=Europe/Berlin:20261221T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:fec6cc4f-4c39-4498-aff0-95a488a85d9d@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Weihnachtskomödie von Florian Battermann Komödie am Altstadt
@@ -8099,7 +8263,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krippenspiel Krippenspiel für jüngere Kinder
 DTSTART;TZID=Europe/Berlin:20261224T150000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:2f4f4eab-c300-461b-a55c-4b97530bcdce@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8112,7 +8276,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krippenspiel Krippenmusical für Schulkinder
 DTSTART;TZID=Europe/Berlin:20261224T160000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:e2b09ec1-6df2-4288-a1eb-ac56fd72f7b1@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8125,7 +8289,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst Krippenspiel
 DTSTART;TZID=Europe/Berlin:20261224T163000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:d879abbb-8b10-4f19-95e0-1ff72b3f0d41@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8139,7 +8303,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krippenspiel Theaterstück der Konfirmanden
 DTSTART;TZID=Europe/Berlin:20261224T170000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:8a251577-e6a6-4139-be48-c6ce5969f171@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8152,7 +8316,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst Weihnachtsgottesdienst
 DTSTART;TZID=Europe/Berlin:20261224T180000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:a5fa519c-3d0d-4fda-a844-efb91db98a15@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8166,7 +8330,7 @@ BEGIN:VEVENT
 SUMMARY:Treffen AG nachhaltiges Wendeburg
 DTSTART;TZID=Europe/Berlin:20261229T190000
 DTEND;TZID=Europe/Berlin:20261229T210000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:7d7c36e4-fd34-4c6c-be9a-6b22573da949@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Jeden letzten Dienstag im Monat trifft sich die AG um über di
@@ -8180,7 +8344,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEST OF VARIETÉ
 DTSTART;TZID=Europe/Berlin:20261231T170000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:60bba9ef-ef19-430d-8b32-5ce4ec00741c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:by Maik M. Paulsen Eine Produktion von Paulsen & Consorten
@@ -8390,7 +8554,7 @@ BEGIN:VEVENT
 SUMMARY:Elterncafé
 DTSTART;TZID=Europe/Berlin:20270106T143000
 DTEND;TZID=Europe/Berlin:20270106T160000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:b41d1254-1701-41cd-ac40-5cad4ced4de8@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261125T124810Z
@@ -8404,7 +8568,7 @@ BEGIN:VEVENT
 SUMMARY:DRK Blutspende
 DTSTART;TZID=Europe/Berlin:20270106T160000
 DTEND;TZID=Europe/Berlin:20270106T193000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:13500950-8982-4415-bb21-22dfb5f50ba8@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115217Z
@@ -8416,7 +8580,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Multivisionsshow "Gärten der Welt"
 DTSTART;TZID=Europe/Berlin:20270106T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:59b35d3e-82c6-43b9-8954-c1dbf8890197@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine digitale Live-Reportage von Matthias Hanke Gärten sind m
@@ -8493,7 +8657,7 @@ BEGIN:VEVENT
 SUMMARY:Infovortrag Konzentrationstraining
 DTSTART;TZID=Europe/Berlin:20270108T170000
 DTEND;TZID=Europe/Berlin:20270108T180000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:937e144e-70c1-427f-b8b1-81f519e87add@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Der kostenlose Infovortrag über die body'n brain Methode rich
@@ -8560,7 +8724,7 @@ BEGIN:VEVENT
 SUMMARY:Anglühen
 DTSTART;TZID=Europe/Berlin:20270109T140000
 DTEND;TZID=Europe/Berlin:20270109T220000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:6d1a0b27-afc0-4d68-ac49-6a008f937509@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zum Beginn des neuen Jahres laden wir zu einem gemütlichen Be
@@ -8583,7 +8747,7 @@ BEGIN:VEVENT
 SUMMARY:Jahreshauptversammlung
 DTSTART;TZID=Europe/Berlin:20270109T180000
 DTEND;TZID=Europe/Berlin:20270109T235900
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:3a614652-024e-4e06-a43d-0d039b23ba79@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261203T020755Z
@@ -8624,7 +8788,7 @@ BEGIN:VEVENT
 SUMMARY:Monatsversammlung Theaterkreis Bortfeld e.V.
 DTSTART;TZID=Europe/Berlin:20270110T193000
 DTEND;TZID=Europe/Berlin:20270110T203000
-DTSTAMP:20261207T131523Z
+DTSTAMP:20261208T141946Z
 UID:d7ae9f0c-1c17-4468-8275-042e7285aadf@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Monatliche Versammlung für alle Mitglieder und Interessenten 
@@ -8716,7 +8880,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Achtsam morden durch bewusste Ernährung
 DTSTART;TZID=Europe/Berlin:20270114T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:42cbb797-f31e-4f2e-9e76-14393ad4ba34@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Krimikomödie nach Band 5 der Bestseller-Reihe von Karsten Dus
@@ -8734,9 +8898,9 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden durch bewusste Ernährung
 DTSTART;TZID=Europe/Berlin:20270114T200000
 DTEND;TZID=Europe/Berlin:20270114T223000
-DTSTAMP:20261121T105814Z
+DTSTAMP:20261208T142047Z
 UID:4d9c9815-f4dc-457b-8ade-7b7b7de69ce1@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, den 14.01.2027 um 2
  0:00 Uhr Achtsam morden durch bewusste Ernährung Krimikomödie nach Band 
  5 der Bestseller-Reihe von Karsten Dusse Bühnenbearbeitung von Bernd Schm
@@ -8765,11 +8929,11 @@ DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, den 14.01.2027 um 2
  nd Auszubildende bis 27 Jahre erhalten gegen Vorlage des entsprechenden Au
  sweises eine Ermäßigung. Rollstuhlfahrer bitte anmelden! Diese Plätze k
  önnen nur über das Servicebüro direkt gebucht werden!
-LAST-MODIFIED:20261116T111154Z
+LAST-MODIFIED:20261208T142047Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-01-14-AchtsamMord
  en3.php
 END:VEVENT
@@ -8886,7 +9050,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Neujahrskonzert
 DTSTART;TZID=Europe/Berlin:20270116T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:dda53ee1-ddcc-4831-aa00-da6389553b92@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:und jetzt alle ! Theater für Niedersachsen Das einzigartige K
@@ -8930,7 +9094,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimifrühstück #1 und #2
 DTSTART;TZID=Europe/Berlin:20270117T110000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:88d6dc6f-a41c-487a-8add-2fa43339d90b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Sparkassen-Krimitage Tickets Frühstück: 17\,- | Tickets Lesu
@@ -8968,7 +9132,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimi-Quiz
 DTSTART;TZID=Europe/Berlin:20270119T190000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:0b22e150-42c6-45af-9782-79fba3654c58@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Mit Rateteams und Moderation kostenfrei mit Anmeldung
@@ -9093,7 +9257,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tina Häussermann
 DTSTART;TZID=Europe/Berlin:20270121T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:b26c25d4-6eea-4b48-9905-37934273a850@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Happy Konfetti Die Kabarettistin und Comedienne Tina Häusserm
@@ -9174,7 +9338,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Konrad oder das Kind aus der Konservenbüchse
 DTSTART;TZID=Europe/Berlin:20270122T160000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:ef13a3ab-2fb9-4e84-9af9-39089cfdfeca@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:von Christine Nöstlinger Sprechwerk Hamburg | Regie und Textf
@@ -9339,7 +9503,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Auf Harz und Nieren
 DTSTART;TZID=Europe/Berlin:20270127T190000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:65d117be-8227-4169-950d-f531840ff5bc@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Krimi-Lesung von Autor Roland Lange 12\,- €
@@ -9390,7 +9554,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Alk oder nicht Alk - Das ist die Frage
 DTSTART;TZID=Europe/Berlin:20270129T190000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:c7ff1fb9-2cdd-4f2b-9f76-a49c63852ab6@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Lesung 35\,- € inkl. Getränke
@@ -9441,7 +9605,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimifrühstück #1 und #2
 DTSTART;TZID=Europe/Berlin:20270131T110000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:c28b1747-7c9b-4941-a9ef-7a6a4eddc01b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Sparkassen-Krimitage Tickets Frühstück: 17\,- | Tickets Lesu
@@ -9502,7 +9666,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Trennung für Feiglinge
 DTSTART;TZID=Europe/Berlin:20270205T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:e92fbc1f-ebea-4d3f-af6b-d28e701c3380@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Clément Michel Burghofbühne Dinslaken 34\,50 
@@ -9583,7 +9747,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Azzuro Due
 DTSTART;TZID=Europe/Berlin:20270206T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:12a465b6-b181-4b62-a100-dc25cd738221@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Das Italo-Pop-Abenteuer geht weiter Kramer Artists 34\,50 € 
@@ -9684,7 +9848,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elterndisco
 DTSTART;TZID=Europe/Berlin:20270213T190000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:3170e6e8-c5c7-451b-af74-85c1670327ab@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Wenn Mama und Papa die Tanzfläche übernehmen mit DJ Coolada 
@@ -9795,7 +9959,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der Froschkönig
 DTSTART;TZID=Europe/Berlin:20270227T143000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:bb65c625-b38e-460c-9ccd-94a1cc4fe320@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:oder versprochen ist versprochen Wolfsburger Figurentheater Co
@@ -9849,7 +10013,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ozzyfied
 DTSTART;TZID=Europe/Berlin:20270227T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:9fbecf1e-2221-44b6-8157-c73c0198576f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ozzy Tribute Eine Hommage an den unsterblichen Fürsten der Fi
@@ -9865,7 +10029,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der Enkeltrick
 DTSTART;TZID=Europe/Berlin:20270303T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:17c84495-93ec-49a7-8da9-60eb278db394@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Kriminalkomödie von Frank Piotraschke Bremer Kriminaltheater 
@@ -9922,7 +10086,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kirsten Lange
 DTSTART;TZID=Europe/Berlin:20270305T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:a8ced61d-8a99-4cc0-be3f-14b8acfae5e8@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Halbnackte Bauarbeiter Eine freche Komödie nach dem gleichnam
@@ -10006,7 +10170,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anouk
 DTSTART;TZID=Europe/Berlin:20270307T160000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:a1065807-e70f-46e9-9753-ab115dd28ae2@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Das Kindermusical Nach den gleichnamigen Kinderbuch-Bestseller
@@ -10023,7 +10187,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A pinch of salt
 DTSTART;TZID=Europe/Berlin:20270309T090000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:7ffb15f7-a9d4-4cc3-9065-8d923e0f4527@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Für die Unterstufe Von Peter Griffith 11\,– € Erwachsene 
@@ -10091,7 +10255,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Light fingers
 DTSTART;TZID=Europe/Berlin:20270309T113000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:9c12c5c4-d54a-42f9-939c-19f6eeaee989@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Für die Mittelstufe Von Peter Griffith 11\,– € Erwachsene
@@ -10135,7 +10299,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mcbeth
 DTSTART;TZID=Europe/Berlin:20270309T140000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:cc847378-b7ea-4d15-89db-350f3b4d63a4@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Für die Oberstufe Neue Adaption des Stücks von William Shake
@@ -10193,7 +10357,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Erhardt & Alexander
 DTSTART;TZID=Europe/Berlin:20270311T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:3055074d-e917-4504-8939-807d31eaa580@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine Show zu Ehren von Heinz Erhardt & Peter Alexander Unverge
@@ -10210,7 +10374,7 @@ BEGIN:VEVENT
 SUMMARY:Ozzyfied
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261130T133246Z
+DTSTAMP:20261208T142047Z
 UID:f06ba4be-4a28-459f-94eb-64d79f7df4af@trsdn.github.io
 SEQUENCE:2
 DESCRIPTION:Forum Peine Samstag\, den 13.03.2027 um 20:00 Uhr Ozzyfied - O
@@ -10250,7 +10414,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Orgelentdeckertag für Kinder
 DTSTART;TZID=Europe/Berlin:20270313T100000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:cb1b51db-10c0-4c1a-b6a5-2d19e9f111ee@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Einen Tag lang kannst du mit uns die Orgel entdecken. Wir erku
@@ -10289,7 +10453,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kreativwerkstatt Osterbasteln für Kinder
 DTSTART;TZID=Europe/Berlin:20270316T163000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:8b439e81-2bbb-4069-ab72-cf363c05a917@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Am 16. März 2027 wird’s bunt!Von 16:30bis 18:30 Uhr laden w
@@ -10335,7 +10499,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Das Geheimnis des roten Katers
 DTSTART;TZID=Europe/Berlin:20270317T160000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:c9db6979-42d1-4c85-b144-23036e5e5704@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zauberhaftes Abenteuer voller Überraschungen\, frei nach dem 
@@ -10351,7 +10515,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KIP-Frühjahrsausstellung 2027
 DTSTART;TZID=Europe/Berlin:20270318T180000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:6efacd1b-7835-435d-9735-cf90267486a7@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vernissage Die Künstlervereinigung KiP - Kunst im Peiner Land
@@ -10367,7 +10531,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mord im Schützenverein
 DTSTART;TZID=Europe/Berlin:20270319T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:9deaba2d-59f5-4136-b6d0-858e118ab6c5@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie mit Musik von David Gieselmann Rheinisches Landesthea
@@ -10471,7 +10635,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:K-POP LIVE!
 DTSTART;TZID=Europe/Berlin:20270407T180000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:4cd96964-1136-48f1-bb3c-493794f84155@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Die Hits. Die Moves. Die Show. Das K-Pop-Erlebnis\, auf das al
@@ -10486,7 +10650,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der eingebildete Kranke
 DTSTART;TZID=Europe/Berlin:20270408T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:10cbcf0f-5e89-46f7-b5a8-ac324554ffef@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Molière Komödie am Altstadtmarkt\, Braunschweig
@@ -10580,7 +10744,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Christoph Reuter
 DTSTART;TZID=Europe/Berlin:20270415T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:a75f96c8-7614-43c0-94c6-06c90cdda910@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Alle sind musikalisch! (Ausser manche) Die Regie führten unte
@@ -10626,7 +10790,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Herr Hase und Frau Bär
 DTSTART;TZID=Europe/Berlin:20270417T143000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:ffa42789-3174-4ab5-979d-401c209a8418@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine humorvolle Geschichte über eine außergewöhnliche Hausg
@@ -10642,7 +10806,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Die Schöne und das Biest - das Musical
 DTSTART;TZID=Europe/Berlin:20270417T150000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:7b33103d-b975-41c8-9371-130f9661d94c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Familienmusical ab 28\,- €
@@ -10674,7 +10838,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Yes\, we camp!
 DTSTART;TZID=Europe/Berlin:20270420T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:05f295a8-3e9a-4f3a-a231-bcbedca3ed8f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein Nachspiel von René Heinersdorff mit Willi Thomczyck\, Ant
@@ -10794,7 +10958,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Justitia geht schlafen
 DTSTART;TZID=Europe/Berlin:20270430T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:45bdaaa0-334c-4108-93d2-dc57c727441c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Briefe aus der Unwirklichkeit von Bettina Wilts und Stefan Hon
@@ -10810,7 +10974,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Justitia geht schlafen - Zusatztermin
 DTSTART;TZID=Europe/Berlin:20270502T180000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:52fa5e2a-36dd-435d-97f2-a7d7143e1a54@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Briefe aus der Unwirklichkeit von Bettina Wilts und Stefan Hon
@@ -10907,7 +11071,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Harold und Maude
 DTSTART;TZID=Europe/Berlin:20270513T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:ad3a8146-b2ff-4c51-8313-26e796f9b640@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Nach dem Film von Hal Ashby und dem Drehbuch von Colin Higgins
@@ -10957,7 +11121,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Treffpunkt: Kiosk
 DTSTART;TZID=Europe/Berlin:20270528T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:4c0e5dbd-f70b-4aa4-8890-f0cca4a59d4e@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Lieder und Erlebnisse rund um das Leben Landestheater Detmold 
@@ -11002,7 +11166,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Come together
 DTSTART;TZID=Europe/Berlin:20270604T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:f1032623-9c50-47dc-baab-a3c988cb8f4d@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein humoristisches Plädoyer von und mit Stephan Schad Ensembl
@@ -11017,7 +11181,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KinderCamp für Kinder von 6 bis 12 Jahren
 DTSTART;TZID=Europe/Berlin:20270605T100000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:ddae1224-ad01-4126-b233-15e6cb2421b2@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Packt die Schlafsäcke ein – wir starten ins Kindercamp! Ein
@@ -11078,7 +11242,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dancing Queens
 DTSTART;TZID=Europe/Berlin:20270612T200000
-DTSTAMP:20261207T131639Z
+DTSTAMP:20261208T142105Z
 UID:55f5bccb-2427-4962-9db6-c433799df363@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Kate Fletcher mit den schönsten Songs von ABBA u
@@ -11142,7 +11306,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kinderkirchenübernachtung für Kinder von 6 bis 12 Jahren
 DTSTART;TZID=Europe/Berlin:20270918T170000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:b545bc9f-1773-493e-bf7d-6e611678d34d@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Eine Nacht in der Kirche? Na klar! Bei unserer Kirchenübernac
@@ -11158,7 +11322,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Babysitter*innenkurs für Teenager und Jugendliche ab 12 Jahren
 DTSTART;TZID=Europe/Berlin:20271002T100000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:a9d42dff-3ee6-4800-ad99-024a3978f6d7@trsdn.github.io
 SEQUENCE:4
 DESCRIPTION:Was brauchen Kinder in welcher Entwicklungsstufe? Wie kannst d
@@ -11174,7 +11338,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kreativwerkstatt Herbstbasteln für Kinder
 DTSTART;TZID=Europe/Berlin:20271007T163000
-DTSTAMP:20261207T131654Z
+DTSTAMP:20261208T142123Z
 UID:49c48682-06a3-4be9-808a-2d9c237e56e8@trsdn.github.io
 SEQUENCE:2
 DESCRIPTION:Beim Herbstbasteln lassen wir es richtig bunt werden! Gemeinsa
