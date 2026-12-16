@@ -87,9 +87,9 @@ BEGIN:VEVENT
 SUMMARY:Lissi und Herr Timpe
 DTSTART;VALUE=DATE:20260605
 DTEND;VALUE=DATE:20260606
-DTSTAMP:20261205T115319Z
+DTSTAMP:20261216T141841Z
 UID:87dbf595-6fc0-41f5-bdfd-9288ec6f33ce@trsdn.github.io
-SEQUENCE:6
+SEQUENCE:7
 DESCRIPTION:Stadttheater Peiner Festsäle Freitag\, den 05.06.2026 um 20:0
  0 Uhr Lissi & Herr Timpe Veronika\, Advent ist da Gefördert durch die Aug
  ustin-Stiftung Plätzchenduft strömt aus dem Grammophon... Diese Winterre
@@ -115,11 +115,11 @@ DESCRIPTION:Stadttheater Peiner Festsäle Freitag\, den 05.06.2026 um 20:0
  bis 27 Jahre erhalten gegen Vorlage des entsprechenden Ausweises eine Erm
  äßigung. Rollstuhlfahrer bitte anmelden! Diese Plätze können nur über
   das Servicebüro direkt gebucht werden!
-LAST-MODIFIED:20261129T115323Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2026-11-28-LissiundHer
  rTimpe.php
 END:VEVENT
@@ -188,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Volksfest in Zweidorf
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260817
-DTSTAMP:20261215T230059Z
+DTSTAMP:20261216T141914Z
 UID:01dc5eeb-1885-486d-8478-de6f813f76ae@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:...immer im August Termin für 2026: 14.-16.August 2026
@@ -3297,7 +3297,7 @@ BEGIN:VEVENT
 SUMMARY:Drachenfest
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-DTSTAMP:20261215T230059Z
+DTSTAMP:20261216T141914Z
 UID:3ffda05b-b566-4ba0-aae7-565edfa35799@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:...immer am vorletzten Sonntag im Oktober Termin für 2024: 18
@@ -5656,9 +5656,9 @@ BEGIN:VEVENT
 SUMMARY:Vortrag "Gefährdung der Demokratie durch Extremismus"
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
-DTSTAMP:20261130T133246Z
+DTSTAMP:20261216T141841Z
 UID:94fa032b-e8c1-47e6-86b1-f78664d85bdd@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Im Rahmen des 100-jährigen Jubiläums des Peiner Logenhauses 
  an der Hindenburgstraße 16 lädt die Lessing-Loge im Jahr 2026 zu einer V
  ortragsreihe ein. Ziel der Veranstaltungsreihe ist es\, der Öffentlichkei
@@ -5671,10 +5671,10 @@ DESCRIPTION:Im Rahmen des 100-jährigen Jubiläums des Peiner Logenhauses
  Eintritt ist frei • ohne Anmeldung • um eine Spende zum Erhalt des Log
  enhauses wird gebeten. Bitte Beachten\, das Logenhaus ist nicht barrierefr
  ei (Treppe).
-LAST-MODIFIED:20261130T133246Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Haus der Lessing-Loge\, Hindenburgstr. 16\, 31224 Peine
 ORGANIZER;CN="Lessing-Loge e.V.":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/Vortrag-Gefaehrdung-de
  r-Demokratie-durch-Extremismus.php
 END:VEVENT
@@ -5710,9 +5710,9 @@ BEGIN:VEVENT
 SUMMARY:Geschichten am Kamin
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-DTSTAMP:20261205T115319Z
+DTSTAMP:20261216T141841Z
 UID:f367fe82-0b14-44d1-a553-8a6832c8ec07@trsdn.github.io
-SEQUENCE:3
+SEQUENCE:4
 DESCRIPTION:Geschichten am Kamin in der Alten Stellmacherei Ein gemütlich
  er Abend voller Geschichten erwartet die Besucherinnen und Besucher am 25.
   November 2026 in der Alten Stellmacherei in Gadenstedt. Die beliebte Vera
@@ -5723,10 +5723,10 @@ DESCRIPTION:Geschichten am Kamin in der Alten Stellmacherei Ein gemütlich
  Genießen im Mittelpunkt stehen. Eine schöne Gelegenheit\, dem Alltag fü
  r eine Weile zu entfliehen und sich auf die gemütliche Jahreszeit einzust
  immen.
-LAST-MODIFIED:20261126T122654Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Alte Stellmacherei\, Kattenhagen 1a\, 31246 Ilsede
 ORGANIZER;CN="Alte Stellmacherei":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/geschichten-am-kamin-101374
  746/?tx_toujoudestinationoneintegration_item%5Btype%5D=2&cHash=1cb72037c1f
  58b64a1979a730d85034f
@@ -5748,9 +5748,9 @@ BEGIN:VEVENT
 SUMMARY:Ewig jung
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-DTSTAMP:20261205T115319Z
+DTSTAMP:20261216T141841Z
 UID:53cd4809-8142-4b7c-9567-f1d9d30a9959@trsdn.github.io
-SEQUENCE:4
+SEQUENCE:5
 DESCRIPTION:Stadttheater Peiner Festsäle Freitag\, den 27.11.2026 um 20:0
  0 Uhr Ewig jung Songdrama von Erik Gedeon Theater für Niedersachsen Eine 
  turbulente Schauspiel-Komödie mit Musik Wir schreiben das Jahr 2070. Die 
@@ -5777,11 +5777,11 @@ DESCRIPTION:Stadttheater Peiner Festsäle Freitag\, den 27.11.2026 um 20:0
  Auszubildende bis 27 Jahre erhalten gegen Vorlage des entsprechenden Auswe
  ises eine Ermäßigung. Rollstuhlfahrer bitte anmelden! Diese Plätze kön
  nen nur über das Servicebüro direkt gebucht werden!
-LAST-MODIFIED:20261129T115323Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2026-11-27-EwigJung.ph
  p
 END:VEVENT
@@ -5859,19 +5859,19 @@ BEGIN:VEVENT
 SUMMARY:Gemeinsam kreativ für den guten Zweck
 DTSTART;TZID=Europe/Berlin:20261128T100000
 DTEND;TZID=Europe/Berlin:20261128T130000
-DTSTAMP:20261128T114149Z
+DTSTAMP:20261216T141841Z
 UID:e7a41f60-c4e5-495c-aa1b-8835752f9c3a@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Wir wollen gemeinsam kreativ sein und eine schöne Zeit verbri
  ngen. Material ist vorhanden zum nähen\, handarbeiten und Briefe schreibe
  n. Wr freuen uns auf Jeden der der mitmachen möchte! Ob klein oder groß
  \, alt oder jung\, Bastelqueen oder interessierter Mitmensch...wir finden 
  für alle eine Aufgabe. Kommt vorbei und lern uns kennen!
-LAST-MODIFIED:20261028T093745Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Terrassenraum Bürgerzentrum Vechelde\, Hildesheimer Straße 5a\,
   38159 Vechelde
 ORGANIZER;CN="Vechelde vereint":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/Gemeinsam-kreativ-fuer
  -den-guten-Zweck.php
 END:VEVENT
@@ -5929,9 +5929,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtliches Konzert mit dem Gospelchor Braunschweig
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-DTSTAMP:20261201T205842Z
+DTSTAMP:20261216T141841Z
 UID:09b09f90-891a-4e31-9f64-98bb52f1370b@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Der Gospelchor Braunschweig lädt am Sonntag\, den 29. Novembe
  r 2026\, um 18 Uhr herzlich zu einem stimmungsvollen und mitreißenden Wei
  hnachtskonzert in die Christuskirche in Peine ein. Im Rosenhagen 3-4 erwar
@@ -5956,10 +5956,10 @@ DESCRIPTION:Der Gospelchor Braunschweig lädt am Sonntag\, den 29. Novembe
  e Momente in einer festlichen Atmosphäre. Lassen Sie sich von der Begeist
  erung des Gospelchors anstecken und erleben Sie einen stimmungsvollen Konz
  ertabend voller Gospel\, Gefühl und weihnachtlicher Freude!
-LAST-MODIFIED:20261201T205842Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Christuskirche\, Rosenhagen 3-4\, 31224 Peine
 ORGANIZER;CN="Carolin Arlom":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/Weihnachtliches-Konzer
  t-mit-dem-Gospelchor-Braunschweig.php
 END:VEVENT
@@ -6102,17 +6102,17 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 01.12.2026
 DTSTART;TZID=Europe/Berlin:20261201T110000
 DTEND;TZID=Europe/Berlin:20261201T200000
-DTSTAMP:20261130T133246Z
+DTSTAMP:20261216T141841Z
 UID:36ba7427-d851-40fc-ab36-fbd18b0aa817@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 16:00 Uhr: Adventsk
  alendergeschichten – Figurentheater für Kinder ab 3 – Forum Peine 16:
  00 Uhr: Bilderbuchkino für Kinder ab 4 Jahren – Stadtbücherei 17:00 Uh
  r: Lebendiger Adventskalender
-LAST-MODIFIED:20261130T133246Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -6210,9 +6210,9 @@ BEGIN:VEVENT
 SUMMARY:THE REAL COMEDIAN HARMONISTS
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261205T115319Z
+DTSTAMP:20261216T141841Z
 UID:929a42c4-1455-4daf-8481-95adeb00e0a2@trsdn.github.io
-SEQUENCE:4
+SEQUENCE:5
 DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, 03.12.2026 um 19:30
   Uhr THE REAL COMEDIAN HARMONISTS Die Weihnachtsshow Hell ist die Nacht Re
  set Production In der besinnlichen Vorweihnachtszeit setzen The Real Comed
@@ -6240,11 +6240,11 @@ DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, 03.12.2026 um 19:30
  ihnachtsgeschenk. The Real Comedian Harmonists garantieren eine Konzertrev
  ue der Extraklasse und machen die Weihnachtszeit zu einem unvergesslichen 
  Erlebnis.
-LAST-MODIFIED:20261116T111154Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Reset Production":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2026-12-03-ComedianHar
  monistsRP.php
 END:VEVENT
@@ -6252,9 +6252,9 @@ BEGIN:VEVENT
 SUMMARY:Klangraum Peiner Land
 DTSTART;TZID=Europe/Berlin:20261203T190000
 DTEND;TZID=Europe/Berlin:20261203T220000
-DTSTAMP:20261128T114149Z
+DTSTAMP:20261216T141841Z
 UID:a17649a6-e1e2-443b-bb42-3bc3c8d9b778@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Der Klangraum bietet regionalen Musikschaffenden eine Bühne\,
   es treten mehrere Musiker und Musikerinnen hintereinander auf. In der let
  zten Stunde ist eine offene Jamsession mit allen\, die Lust haben geplant.
@@ -6267,11 +6267,11 @@ DESCRIPTION:Der Klangraum bietet regionalen Musikschaffenden eine Bühne\,
   im Vorfeld bei der Kontaktstelle Musik/ Servicestelle Kultur melden unter
   kultur@landkreis-peine.de. Ansprechpartnerin: Servicestelle Kultur\, Anna
  -Lisa Bister\, Tel: 05171-4012148 oder Email: kultur@landkreis-peine.de
-LAST-MODIFIED:20261121T105814Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Kulturscheune beim Cafe Duo\, Teichstr. 1\, 31228 Peine
 ORGANIZER;CN="Landkreis Peine - Servicestelle Kultur":mailto:noreply@trsdn
  .github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/Klangraum-Peiner-Land-
  1.php
 END:VEVENT
@@ -6379,18 +6379,18 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Christmas Rock im Härke Braustübchen
 DTSTART;TZID=Europe/Berlin:20261205T193000
-DTSTAMP:20261130T133246Z
+DTSTAMP:20261216T141841Z
 UID:6dbbec46-623e-4e5e-9038-e8e23f366657@trsdn.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Wann? Am Samstag\, den 05. Dezember Einlass ab 19:30 Uhr\, Beg
  inn ab 20 Uhr Wo? Im Härke Braustübchen\, Am Werderpark 5 in 31224 Peine
   Was? Die Hobbits Weihnachtsband live auf der Bühne\, zwischendrin und Af
  tershow mit DJ Patrick Eintritt an der Abendkasse 9€ Wir freuen uns auf 
  Euch!
-LAST-MODIFIED:20261130T133246Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Härke Braustübchen\, Am Werderpark 5\, 31224 Peine
 ORGANIZER;CN="Eixer Haus am See":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/Christmas-Rock-im-Haer
  ke-Braustuebchen.php
 END:VEVENT
@@ -6431,9 +6431,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261207T110000
 DTEND;TZID=Europe/Berlin:20261207T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:e9f0c78a-db24-4d3d-95d1-6d454335df57@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -6455,19 +6455,19 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261208T110000
 DTEND;TZID=Europe/Berlin:20261208T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:3df0daea-daaf-4801-9d84-42770879ac7e@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -6489,10 +6489,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -6524,9 +6524,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261209T110000
 DTEND;TZID=Europe/Berlin:20261209T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:700f56c5-b8fd-40e9-83ee-00567f0e21c9@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -6548,10 +6548,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -6626,9 +6626,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261210T110000
 DTEND;TZID=Europe/Berlin:20261210T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:7eba3bd6-3cee-4187-adf6-307dc453a05e@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -6650,10 +6650,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -6761,9 +6761,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261211T110000
 DTEND;TZID=Europe/Berlin:20261211T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:9b6dac37-a383-4586-adea-8720a33dccbd@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -6785,10 +6785,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -6823,9 +6823,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261212T110000
 DTEND;TZID=Europe/Berlin:20261212T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:b6d9fc90-53cc-4ece-9d01-f309edfbd3cc@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -6847,10 +6847,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -6919,17 +6919,17 @@ BEGIN:VEVENT
 SUMMARY:Jahreskonzert 2026 des Stadtorchester Peine
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261204T041249Z
+DTSTAMP:20261216T141841Z
 UID:ee8772ed-fa24-401d-92f7-e48eedca8fc1@trsdn.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Stadttheater Peiner Festsäle 13.12.2026 um 16:00 Uhr Jahresko
  nzert 2026 des Stadtorchester Peine Musik baut Brücken Der Ticketvorverka
  uf startet am 02.11.2026.
-LAST-MODIFIED:20261124T133920Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Stadtorchester Peinee.V.":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2026-12-13-Stadtorches
  ter-Jahreskonzert2026.php
 END:VEVENT
@@ -6979,9 +6979,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261213T110000
 DTEND;TZID=Europe/Berlin:20261213T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:ee7b9130-78ec-4e82-be00-17edf166ca64@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -7003,10 +7003,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7093,9 +7093,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261214T110000
 DTEND;TZID=Europe/Berlin:20261214T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:ef98ae93-082a-4811-a6ac-26bfbc9c64ea@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -7117,10 +7117,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7154,9 +7154,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261215T110000
 DTEND;TZID=Europe/Berlin:20261215T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:582d6cd0-c177-4c72-a272-c16d639ae4f3@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -7178,10 +7178,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7252,9 +7252,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261216T110000
 DTEND;TZID=Europe/Berlin:20261216T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:1379542b-7efa-463f-8b13-e64c7c944b3b@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -7276,10 +7276,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7300,7 +7300,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lebendiger Adventskalender
 DTSTART;TZID=Europe/Berlin:20261216T170000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:7b06731c-4fed-4e09-a328-e61f7102fc2b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Weihnachtsgeschichten zum Genießen Ein bisschen Weihnachtszau
@@ -7346,9 +7346,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261217T110000
 DTEND;TZID=Europe/Berlin:20261217T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:34b45e5a-6cfd-43b1-a94c-aa6aaf023be6@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -7370,10 +7370,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7397,7 +7397,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pinocchio
 DTSTART;TZID=Europe/Berlin:20261217T160000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:3d582ade-2cb8-419e-a715-c82a0095ab53@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Märchenhafte Begegnungen\, wilde Abenteuer und Hits für Kids
@@ -7415,9 +7415,9 @@ BEGIN:VEVENT
 SUMMARY:Pinocchio
 DTSTART;TZID=Europe/Berlin:20261217T160000
 DTEND;TZID=Europe/Berlin:20261217T180000
-DTSTAMP:20261204T041249Z
+DTSTAMP:20261216T141841Z
 UID:999f11e5-c9a0-4022-844b-d63ffbc72a59@trsdn.github.io
-SEQUENCE:4
+SEQUENCE:5
 DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, den 17.12.2026 um 1
  6:00 Uhr Pinocchio Familienmusical von Christian Berg mit der Musik von Ko
  nstantin Wecker Theater für Niedersachsen Gefördert durch die Stadtwerke
@@ -7443,11 +7443,11 @@ DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, den 17.12.2026 um 1
  orlage des entsprechenden Ausweises eine Ermäßigung. Rollstuhlfahrer bit
  te anmelden! Diese Plätze können nur über das Servicebüro direkt gebuc
  ht werden!
-LAST-MODIFIED:20261116T111154Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2026-12-17-Pinocchio16
  Uhr.php
 END:VEVENT
@@ -7476,7 +7476,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pinocchio
 DTSTART;TZID=Europe/Berlin:20261218T090000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:372bde6b-ef54-458d-a36b-7b514905b0f0@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Märchenhafte Begegnungen\, wilde Abenteuer und Hits für Kids
@@ -7562,9 +7562,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261218T110000
 DTEND;TZID=Europe/Berlin:20261218T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:6483852a-acfd-437a-9b1f-837ce8ac759e@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -7586,10 +7586,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7610,7 +7610,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pinocchio
 DTSTART;TZID=Europe/Berlin:20261218T113000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:03a550f6-90dc-443d-a4cc-9a45b2c7d593@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Märchenhafte Begegnungen\, wilde Abenteuer und Hits für Kids
@@ -7722,9 +7722,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:1c8f7beb-c673-4bd3-82dc-8fd60112f6fc@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -7746,10 +7746,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7829,9 +7829,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:e6a8c3c4-9aa3-4ed9-a527-84981dd5ae7f@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -7853,10 +7853,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7879,7 +7879,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst mit Musik Generalprobe Weihnachtsmusical
 DTSTART;TZID=Europe/Berlin:20261220T153000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:b190fcf1-2136-4948-a56c-15be30754c24@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -7892,7 +7892,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Johann Sebastian Bach
 DTSTART;TZID=Europe/Berlin:20261220T170000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:43110a55-3a59-49bc-bc34-cd0f5045edd9@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Weihnachtskantaten Es musizieren: Kirchenkreiskantorei St. Jak
@@ -7908,7 +7908,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Andacht Friedensgebet
 DTSTART;TZID=Europe/Berlin:20261220T190000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:ba704cae-c94f-4967-95c4-6c97a3dca4e4@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -7923,9 +7923,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261221T110000
 DTEND;TZID=Europe/Berlin:20261221T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:935f9247-98f2-449e-b75d-b4f4392e75f9@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -7947,10 +7947,10 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -8071,7 +8071,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Von wegen Stille Nacht
 DTSTART;TZID=Europe/Berlin:20261221T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:fec6cc4f-4c39-4498-aff0-95a488a85d9d@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Weihnachtskomödie von Florian Battermann Komödie am Altstadt
@@ -8088,9 +8088,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261222T110000
 DTEND;TZID=Europe/Berlin:20261222T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:dd5f7348-08d2-46df-a72f-9ecc8a1194b4@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -8112,26 +8112,43 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 22.12.2026
 DTSTART;TZID=Europe/Berlin:20261222T110000
 DTEND;TZID=Europe/Berlin:20261222T200000
-DTSTAMP:20261130T133246Z
+DTSTAMP:20261216T141841Z
 UID:ab102bfe-0eb7-4563-b17c-32ca77659787@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 17:00 Uhr: Lebendig
  er Adventskalender
-LAST-MODIFIED:20261130T133246Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Schach für Kinder und Jugendliche
+DTSTART;TZID=Europe/Berlin:20261222T160000
+DTEND;TZID=Europe/Berlin:20261222T200000
+DTSTAMP:20261216T141841Z
+UID:687afa8a-a2a0-44b0-bd07-d253e44ef665@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Mitglieder des Peiner Schachvereins geben Tipps zum königlich
+ en Spiel! Freies Spiel mit Freunden und gleichgesinnten am Schachbrett. We
+ r Lust hat kommt einfach spontan vorbei. Alter: 6 - 27 Jahre
+LAST-MODIFIED:20261216T141841Z
+LOCATION:Töpfers Mühle\, Wallstraße 58\, 31224 Peine
+ORGANIZER;CN="Stadtjugendpflege Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/Schach-fuer-Kinder-und
+ -Jugendliche.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
@@ -8165,9 +8182,9 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine
 DTSTART;TZID=Europe/Berlin:20261223T110000
 DTEND;TZID=Europe/Berlin:20261223T200000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:26b239c1-72c3-468d-8ed4-d1bfdf60c2d4@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
  r in eine stimmungsvolle Weihnachtsstadt. Täglich von 11 bis 20 Uhr lädt
   die Weihnachtsstadt Peine zum Bummeln\, Genießen und Verweilen ein. Von 
@@ -8189,27 +8206,27 @@ DESCRIPTION:Die Peiner Innenstadt verwandelt sich in der Adventszeit wiede
   Ausflug mit Familie und Freunden – die Weihnachtsstadt Peine bietet vie
  le Gelegenheiten\, die Adventszeit zu genießen. Alle Infos zum täglichen
   Programm: Weihnachtsstadt Peine 2026
-LAST-MODIFIED:20261207T131624Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 23.12.2026
 DTSTART;TZID=Europe/Berlin:20261223T110000
 DTEND;TZID=Europe/Berlin:20261223T180000
-DTSTAMP:20261130T133246Z
+DTSTAMP:20261216T141841Z
 UID:3c5298db-07d9-4671-93b8-6433d8078c9c@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 18:00 Uhr: Weihnachtsstadt Peine 17:00 Uhr: Lebendig
  er Adventskalender 18:00 Uhr: Ende der Weihnachtsstadt Peine mit der Tanne
  nbaum-Verschenk-Aktion vor der Tourist-Information (Breite Str. 58)\, frei
  willige Spenden für den guten Zweck sind gerne gesehen.
-LAST-MODIFIED:20261130T133246Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -8263,7 +8280,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krippenspiel Krippenspiel für jüngere Kinder
 DTSTART;TZID=Europe/Berlin:20261224T150000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:2f4f4eab-c300-461b-a55c-4b97530bcdce@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8276,7 +8293,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krippenspiel Krippenmusical für Schulkinder
 DTSTART;TZID=Europe/Berlin:20261224T160000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:e2b09ec1-6df2-4288-a1eb-ac56fd72f7b1@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8289,7 +8306,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst Krippenspiel
 DTSTART;TZID=Europe/Berlin:20261224T163000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:d879abbb-8b10-4f19-95e0-1ff72b3f0d41@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8303,7 +8320,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst Weihnachtsgottesdienst
 DTSTART;TZID=Europe/Berlin:20261224T170000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:b07037ca-ae97-45d2-b2fb-7abcde56821f@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261209T163548Z
@@ -8317,7 +8334,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krippenspiel Theaterstück der Konfirmanden
 DTSTART;TZID=Europe/Berlin:20261224T170000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:8a251577-e6a6-4139-be48-c6ce5969f171@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8330,7 +8347,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Christvesper
 DTSTART;TZID=Europe/Berlin:20261224T180000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:b47b9eaa-c5b9-4f99-819c-79ed1aee5ddd@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261213T173447Z
@@ -8344,7 +8361,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst Weihnachtsgottesdienst
 DTSTART;TZID=Europe/Berlin:20261224T180000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:a5fa519c-3d0d-4fda-a844-efb91db98a15@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8357,7 +8374,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst weihnachtl. Musik d. Männerschola Gregoriana
 DTSTART;TZID=Europe/Berlin:20261224T230000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:cad7b703-d832-41d5-bca9-3edbcb0803a3@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261213T173447Z
@@ -8371,7 +8388,7 @@ BEGIN:VEVENT
 SUMMARY:Treffen AG nachhaltiges Wendeburg
 DTSTART;TZID=Europe/Berlin:20261229T190000
 DTEND;TZID=Europe/Berlin:20261229T210000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:7d7c36e4-fd34-4c6c-be9a-6b22573da949@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Jeden letzten Dienstag im Monat trifft sich die AG um über di
@@ -8385,7 +8402,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEST OF VARIETÉ
 DTSTART;TZID=Europe/Berlin:20261231T170000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:60bba9ef-ef19-430d-8b32-5ce4ec00741c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:by Maik M. Paulsen Eine Produktion von Paulsen & Consorten
@@ -8595,7 +8612,7 @@ BEGIN:VEVENT
 SUMMARY:Elterncafé
 DTSTART;TZID=Europe/Berlin:20270106T143000
 DTEND;TZID=Europe/Berlin:20270106T160000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:b41d1254-1701-41cd-ac40-5cad4ced4de8@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261125T124810Z
@@ -8609,7 +8626,7 @@ BEGIN:VEVENT
 SUMMARY:DRK Blutspende
 DTSTART;TZID=Europe/Berlin:20270106T160000
 DTEND;TZID=Europe/Berlin:20270106T193000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:13500950-8982-4415-bb21-22dfb5f50ba8@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115217Z
@@ -8621,7 +8638,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Multivisionsshow "Gärten der Welt"
 DTSTART;TZID=Europe/Berlin:20270106T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:59b35d3e-82c6-43b9-8954-c1dbf8890197@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine digitale Live-Reportage von Matthias Hanke Gärten sind m
@@ -8698,7 +8715,7 @@ BEGIN:VEVENT
 SUMMARY:Infovortrag Konzentrationstraining
 DTSTART;TZID=Europe/Berlin:20270108T170000
 DTEND;TZID=Europe/Berlin:20270108T180000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:937e144e-70c1-427f-b8b1-81f519e87add@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Der kostenlose Infovortrag über die body'n brain Methode rich
@@ -8765,7 +8782,7 @@ BEGIN:VEVENT
 SUMMARY:Anglühen
 DTSTART;TZID=Europe/Berlin:20270109T140000
 DTEND;TZID=Europe/Berlin:20270109T220000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:6d1a0b27-afc0-4d68-ac49-6a008f937509@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zum Beginn des neuen Jahres laden wir zu einem gemütlichen Be
@@ -8788,7 +8805,7 @@ BEGIN:VEVENT
 SUMMARY:Jahreshauptversammlung
 DTSTART;TZID=Europe/Berlin:20270109T180000
 DTEND;TZID=Europe/Berlin:20270109T235900
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:3a614652-024e-4e06-a43d-0d039b23ba79@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261203T020755Z
@@ -8829,7 +8846,7 @@ BEGIN:VEVENT
 SUMMARY:Monatsversammlung Theaterkreis Bortfeld e.V.
 DTSTART;TZID=Europe/Berlin:20270110T193000
 DTEND;TZID=Europe/Berlin:20270110T203000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:d7ae9f0c-1c17-4468-8275-042e7285aadf@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Monatliche Versammlung für alle Mitglieder und Interessenten 
@@ -8842,7 +8859,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Denkmalstag in Wendezelle
 DTSTART;TZID=Europe/Berlin:20270112T180000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:0a08d79f-a1d2-4fc7-a689-a39f0288d8a8@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Berichtet wird aus der Geschichte des Ortes.
@@ -8934,7 +8951,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Achtsam morden durch bewusste Ernährung
 DTSTART;TZID=Europe/Berlin:20270114T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:42cbb797-f31e-4f2e-9e76-14393ad4ba34@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Krimikomödie nach Band 5 der Bestseller-Reihe von Karsten Dus
@@ -9104,7 +9121,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Neujahrskonzert
 DTSTART;TZID=Europe/Berlin:20270116T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:dda53ee1-ddcc-4831-aa00-da6389553b92@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:und jetzt alle ! Theater für Niedersachsen Das einzigartige K
@@ -9148,7 +9165,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimifrühstück #1 und #2
 DTSTART;TZID=Europe/Berlin:20270117T110000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:88d6dc6f-a41c-487a-8add-2fa43339d90b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Sparkassen-Krimitage Tickets Frühstück: 17\,- | Tickets Lesu
@@ -9186,7 +9203,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270119T150000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:fdc1d627-1a19-4922-8e1e-abf123d7e4b9@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -9201,7 +9218,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimi-Quiz
 DTSTART;TZID=Europe/Berlin:20270119T190000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:0b22e150-42c6-45af-9782-79fba3654c58@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Mit Rateteams und Moderation kostenfrei mit Anmeldung
@@ -9326,7 +9343,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tina Häussermann
 DTSTART;TZID=Europe/Berlin:20270121T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:b26c25d4-6eea-4b48-9905-37934273a850@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Happy Konfetti Die Kabarettistin und Comedienne Tina Häusserm
@@ -9407,7 +9424,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Konrad oder das Kind aus der Konservenbüchse
 DTSTART;TZID=Europe/Berlin:20270122T160000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:ef13a3ab-2fb9-4e84-9af9-39089cfdfeca@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:von Christine Nöstlinger Sprechwerk Hamburg | Regie und Textf
@@ -9424,9 +9441,9 @@ SUMMARY:Whisky-Tasting: Verborgene Schätze – Destillerien abseits des M
  ainstreams
 DTSTART;TZID=Europe/Berlin:20270122T190000
 DTEND;TZID=Europe/Berlin:20270122T213000
-DTSTAMP:20261130T133246Z
+DTSTAMP:20261216T141841Z
 UID:7166e194-bd8a-4d97-82a7-69a7f7708565@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Abseits der großen Namen der Whiskywelt entdecken wir Destill
  erien\, die mit Charakter\, Individualität und außergewöhnlichen Abfül
  lungen begeistern. Dieses Tasting führt durch spannende Regionen und zu B
@@ -9435,10 +9452,10 @@ DESCRIPTION:Abseits der großen Namen der Whiskywelt entdecken wir Destill
  borgene Schätze im Glas. Eintrittskarten erhalten Sie in der Tourist-Info
  rmation Peine\, Breite Straße 58 (dienstags bis freitags von 10 bis 16 Uh
  r\, samstags von 10 bis 15 Uhr).
-LAST-MODIFIED:20261130T133246Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Schwan\, Breite Straße 58\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/geniessen/whisky-tasting-im-schwan/
 END:VEVENT
 BEGIN:VEVENT
@@ -9501,9 +9518,9 @@ BEGIN:VEVENT
 SUMMARY:Finissage „Komm rein – ‘s schön hier!“
 DTSTART;TZID=Europe/Berlin:20270124T150000
 DTEND;TZID=Europe/Berlin:20270124T170000
-DTSTAMP:20261207T131624Z
+DTSTAMP:20261216T141841Z
 UID:5851c640-bedb-4d51-865e-ac23bf025bd7@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9513,11 +9530,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   hin\, lass dich darauf ein und bilde dir selbst eine Meinung.“ Die Fini
  ssage der Ausstellung am Sonntag um 15 Uhr wird musikalisch umrahmt von Du
  a Divina.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/finissage-komm-rein-s-schoe
  n-hier-101400627/?tx_toujoudestinationoneintegration_item%5Btype%5D=2&cHas
  h=1cb72037c1f58b64a1979a730d85034f
@@ -9526,7 +9543,7 @@ BEGIN:VEVENT
 SUMMARY:Literarischer Abend
 DTSTART;TZID=Europe/Berlin:20270124T163000
 DTEND;TZID=Europe/Berlin:20270124T190000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:9ebd6b5f-fedd-4788-8a67-665f9df52134@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein Dichterportrait\nSchon im Februar 2026 begeisterte der bek
@@ -9582,7 +9599,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sitzung des Ausschusses für Jugend\, Kultur und Sport
 DTSTART;TZID=Europe/Berlin:20270125T180000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:46afa4db-f809-433d-83c3-7f070727f11c@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261210T180239Z
@@ -9594,7 +9611,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sitzung des Bevölkerungsschutzausschusses
 DTSTART;TZID=Europe/Berlin:20270126T180000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:affc30e3-3324-48ec-949b-71cfbac542ed@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261210T180239Z
@@ -9607,7 +9624,7 @@ BEGIN:VEVENT
 SUMMARY:Treffen AG nachhaltiges Wendeburg
 DTSTART;TZID=Europe/Berlin:20270126T190000
 DTEND;TZID=Europe/Berlin:20270126T210000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:1a5b58a5-1620-4843-851a-5a7f882097a4@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Jeden letzten Dienstag im Monat trifft sich die AG um über di
@@ -9621,7 +9638,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Norwegen & Schweden
 DTSTART;TZID=Europe/Berlin:20270126T193000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:639f6878-8f55-4667-9d2f-94cc455ee616@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Multivisionsshow von Reinhard Pantke Über 4.000 km per Fahrra
@@ -9649,27 +9666,27 @@ BEGIN:VEVENT
 SUMMARY:Auf Harz und Nieren
 DTSTART;TZID=Europe/Berlin:20270127T190000
 DTEND;TZID=Europe/Berlin:20270127T203000
-DTSTAMP:20261203T020857Z
+DTSTAMP:20261216T141841Z
 UID:00d5a7ea-edb3-400e-9dea-5c4470666ed2@trsdn.github.io
-SEQUENCE:4
+SEQUENCE:5
 DESCRIPTION:Studio 99 im Stadttheater Peiner Festsäle Mittwoch\, den 27.0
  1.2027 um 19:00 Uhr Auf Harz und Nieren Krimi-Lesung von Autor Roland Lang
  e Im September 2026 erscheint der neue und inzwischen 16. Kriminalroman\, 
  der auch diesmal vor der Kulisse des Harzes\, in einem kleinen Örtchen na
  mens Bollenstedt\, spielt. Rollstuhlfahrer bitte anmelden! Diese Plätze k
  önnen nur über das Servicebüro direkt gebucht werden!
-LAST-MODIFIED:20261203T020857Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Studio 99 im Stadttheater Peiner Festsäle\, Friedrich-Ebert-Plat
  z 12\, 31226 Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-01-27-AufHarzundN
  ieren.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Auf Harz und Nieren
 DTSTART;TZID=Europe/Berlin:20270127T190000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:65d117be-8227-4169-950d-f531840ff5bc@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Krimi-Lesung von Autor Roland Lange 12\,- €
@@ -9685,7 +9702,7 @@ SUMMARY:Jahreshauptversammlung der Schweineweideinteressentschaft Wendezel
  le
 DTSTART;TZID=Europe/Berlin:20270127T190000
 DTEND;TZID=Europe/Berlin:20270127T210000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:3e9b2f5d-5021-4058-98d5-e54179b0847d@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261214T190427Z
@@ -9699,7 +9716,7 @@ BEGIN:VEVENT
 SUMMARY:Falco Spitz: „NIMBUS  - Glaub doch\, was ich will“
 DTSTART;TZID=Europe/Berlin:20270127T193000
 DTEND;TZID=Europe/Berlin:20270127T220000
-DTSTAMP:20261215T225908Z
+DTSTAMP:20261216T141740Z
 UID:29fa96f8-27f2-457b-9f01-b28658bd2438@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Comedy Mentalist aus Bielefeld\, nennt sich „Hellseher des J
@@ -9710,6 +9727,18 @@ LAST-MODIFIED:20261215T225908Z
 LOCATION:teatr dach\, Woltorfer Str. 16\, 38176 Meerdorf
 STATUS:CONFIRMED
 URL:https://www.teatr-dach.de
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sitzung des Planungs-\, Umwelt- und Klimaschutzausschusses
+DTSTART;TZID=Europe/Berlin:20270128T180000
+DTSTAMP:20261216T141740Z
+UID:daa8efdc-f45f-4ebb-b902-42cb79a74abc@trsdn.github.io
+SEQUENCE:0
+LAST-MODIFIED:20261216T141740Z
+LOCATION:Schulstraße 8\, 38176 Wendeburg\, Bürgerhaus Wendeburg
+STATUS:CONFIRMED
+URL:https://www.wendeburg.de/veranstaltungen/veranstaltung/sitzung-des-pla
+ nungs-umwelt-und-klimaschutzausschusses-900001454-26610.ical
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Schichtwechsel & Friends Lagerverkauf Gebläsehalle Ilsede
@@ -9751,7 +9780,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Alk oder nicht Alk - Das ist die Frage
 DTSTART;TZID=Europe/Berlin:20270129T190000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:c7ff1fb9-2cdd-4f2b-9f76-a49c63852ab6@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Lesung 30\,- € inkl. Getränke
@@ -9802,7 +9831,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimifrühstück #1 und #2
 DTSTART;TZID=Europe/Berlin:20270131T110000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:c28b1747-7c9b-4941-a9ef-7a6a4eddc01b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Sparkassen-Krimitage Tickets Frühstück: 17\,- | Tickets Lesu
@@ -9863,7 +9892,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Trennung für Feiglinge
 DTSTART;TZID=Europe/Berlin:20270205T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:e92fbc1f-ebea-4d3f-af6b-d28e701c3380@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Clément Michel Burghofbühne Dinslaken 34\,50 
@@ -9879,9 +9908,9 @@ BEGIN:VEVENT
 SUMMARY:Trennung für Feiglinge
 DTSTART;TZID=Europe/Berlin:20270205T200000
 DTEND;TZID=Europe/Berlin:20270205T223000
-DTSTAMP:20261203T020857Z
+DTSTAMP:20261216T141841Z
 UID:e942332a-5230-41fc-8d36-40080fc0692f@trsdn.github.io
-SEQUENCE:4
+SEQUENCE:5
 DESCRIPTION:Stadttheater Peiner Festsäle Freitag\, den 05.02.2027 um 20:0
  0 Uhr Trennung für Feiglinge Komödie von Clément Michel Burghofbühne D
  inslaken „Sie ist so sympathisch und nett … das ist ja gerade das Schl
@@ -9910,11 +9939,11 @@ DESCRIPTION:Stadttheater Peiner Festsäle Freitag\, den 05.02.2027 um 20:0
  zubildende bis 27 Jahre erhalten gegen Vorlage des entsprechenden Ausweise
  s eine Ermäßigung. Rollstuhlfahrer bitte anmelden! Diese Plätze können
   nur über das Servicebüro direkt gebucht werden!
-LAST-MODIFIED:20261107T100254Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-02-05-Trennungfue
  rFeiglinge.php
 END:VEVENT
@@ -9944,7 +9973,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Azzuro Due
 DTSTART;TZID=Europe/Berlin:20270206T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:12a465b6-b181-4b62-a100-dc25cd738221@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Das Italo-Pop-Abenteuer geht weiter Kramer Artists 34\,50 € 
@@ -9960,9 +9989,9 @@ BEGIN:VEVENT
 SUMMARY:Azzuro Due
 DTSTART;TZID=Europe/Berlin:20270206T200000
 DTEND;TZID=Europe/Berlin:20270206T223000
-DTSTAMP:20261203T020857Z
+DTSTAMP:20261216T141841Z
 UID:f8314b4b-d28e-4878-b41a-6ef09a534bfa@trsdn.github.io
-SEQUENCE:4
+SEQUENCE:5
 DESCRIPTION:Stadttheater Peiner Festsäle Samstag\, den 06.02.2027 um 20:0
  0 Uhr Azzuro Due Das Italo-Pop-Abenteuer geht weiter Kramer Artists Geför
  dert durch die Augustin-Stiftung Nach dem erfolgreichen Start von AZZURRO 
@@ -9986,11 +10015,11 @@ DESCRIPTION:Stadttheater Peiner Festsäle Samstag\, den 06.02.2027 um 20:0
  ten gegen Vorlage des entsprechenden Ausweises eine Ermäßigung. Rollstuh
  lfahrer bitte anmelden! Diese Plätze können nur über das Servicebüro d
  irekt gebucht werden!
-LAST-MODIFIED:20261107T100254Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-02-06-AzzurroDue.
  php
 END:VEVENT
@@ -10045,7 +10074,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elterndisco
 DTSTART;TZID=Europe/Berlin:20270213T190000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:3170e6e8-c5c7-451b-af74-85c1670327ab@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Wenn Mama und Papa die Tanzfläche übernehmen mit DJ Coolada 
@@ -10086,7 +10115,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270215T150000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:2efa0335-ba25-499a-a9dc-3e98045bbaef@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -10171,7 +10200,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der Froschkönig
 DTSTART;TZID=Europe/Berlin:20270227T143000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:bb65c625-b38e-460c-9ccd-94a1cc4fe320@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:oder versprochen ist versprochen Wolfsburger Figurentheater Co
@@ -10225,7 +10254,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ozzyfied
 DTSTART;TZID=Europe/Berlin:20270227T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:9fbecf1e-2221-44b6-8157-c73c0198576f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ozzy Tribute Eine Hommage an den unsterblichen Fürsten der Fi
@@ -10241,7 +10270,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der Enkeltrick
 DTSTART;TZID=Europe/Berlin:20270303T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:17c84495-93ec-49a7-8da9-60eb278db394@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Kriminalkomödie von Frank Piotraschke Bremer Kriminaltheater 
@@ -10298,7 +10327,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kirsten Lange
 DTSTART;TZID=Europe/Berlin:20270305T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:a8ced61d-8a99-4cc0-be3f-14b8acfae5e8@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Halbnackte Bauarbeiter Eine freche Komödie nach dem gleichnam
@@ -10382,7 +10411,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anouk
 DTSTART;TZID=Europe/Berlin:20270307T160000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:a1065807-e70f-46e9-9753-ab115dd28ae2@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Das Kindermusical Nach den gleichnamigen Kinderbuch-Bestseller
@@ -10399,7 +10428,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A pinch of salt
 DTSTART;TZID=Europe/Berlin:20270309T090000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:7ffb15f7-a9d4-4cc3-9065-8d923e0f4527@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Für die Unterstufe Von Peter Griffith 11\,– € Erwachsene 
@@ -10467,7 +10496,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Light fingers
 DTSTART;TZID=Europe/Berlin:20270309T113000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:9c12c5c4-d54a-42f9-939c-19f6eeaee989@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Für die Mittelstufe Von Peter Griffith 11\,– € Erwachsene
@@ -10478,6 +10507,22 @@ ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
 STATUS:CONFIRMED
 URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-03-09-LightFingers-WHT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Macbeth
+DTSTART;TZID=Europe/Berlin:20270309T140000
+DTSTAMP:20261216T141901Z
+UID:cc847378-b7ea-4d15-89db-350f3b4d63a4@trsdn.github.io
+SEQUENCE:1
+DESCRIPTION:Für die Oberstufe Neue Adaption des Stücks von William Shake
+ speare durch Peter Griffith 11\,50 € Erwachsene | ermäßigt 10\,50 € 
+ | Gruppe 9\,50 €/Person
+LAST-MODIFIED:20261216T141901Z
+LOCATION:Forum Peine
+ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
+ php?vDetail=2027-03-09-McBeth
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mcbeth
@@ -10507,22 +10552,6 @@ LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
 STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-03-09-McBeth.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mcbeth
-DTSTART;TZID=Europe/Berlin:20270309T140000
-DTSTAMP:20261215T230045Z
-UID:cc847378-b7ea-4d15-89db-350f3b4d63a4@trsdn.github.io
-SEQUENCE:0
-DESCRIPTION:Für die Oberstufe Neue Adaption des Stücks von William Shake
- speare durch Peter Griffith 11\,50 € Erwachsene | ermäßigt 10\,50 € 
- | Gruppe 9\,50 €/Person
-LAST-MODIFIED:20260919T080214Z
-LOCATION:Forum Peine
-ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
-URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
- php?vDetail=2027-03-09-McBeth
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Erhardt & Alexander
@@ -10569,7 +10598,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Erhardt & Alexander
 DTSTART;TZID=Europe/Berlin:20270311T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:3055074d-e917-4504-8939-807d31eaa580@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine Show zu Ehren von Heinz Erhardt & Peter Alexander Unverge
@@ -10626,7 +10655,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Orgelentdeckertag für Kinder
 DTSTART;TZID=Europe/Berlin:20270313T100000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:cb1b51db-10c0-4c1a-b6a5-2d19e9f111ee@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Einen Tag lang kannst du mit uns die Orgel entdecken. Wir erku
@@ -10665,7 +10694,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270315T150000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:57a7d7f7-9c3f-46f8-94c8-bf1633996c2f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -10680,7 +10709,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kreativwerkstatt Osterbasteln für Kinder
 DTSTART;TZID=Europe/Berlin:20270316T163000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:8b439e81-2bbb-4069-ab72-cf363c05a917@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Am 16. März 2027 wird’s bunt!Von 16:30bis 18:30 Uhr laden w
@@ -10726,7 +10755,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Das Geheimnis des roten Katers
 DTSTART;TZID=Europe/Berlin:20270317T160000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:c9db6979-42d1-4c85-b144-23036e5e5704@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zauberhaftes Abenteuer voller Überraschungen\, frei nach dem 
@@ -10742,7 +10771,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KIP-Frühjahrsausstellung 2027
 DTSTART;TZID=Europe/Berlin:20270318T180000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:6efacd1b-7835-435d-9735-cf90267486a7@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vernissage Die Künstlervereinigung KiP - Kunst im Peiner Land
@@ -10758,7 +10787,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mord im Schützenverein
 DTSTART;TZID=Europe/Berlin:20270319T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:9deaba2d-59f5-4136-b6d0-858e118ab6c5@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie mit Musik von David Gieselmann Rheinisches Landesthea
@@ -10862,7 +10891,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:K-POP LIVE!
 DTSTART;TZID=Europe/Berlin:20270407T180000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:4cd96964-1136-48f1-bb3c-493794f84155@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Die Hits. Die Moves. Die Show. Das K-Pop-Erlebnis\, auf das al
@@ -10877,7 +10906,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der eingebildete Kranke
 DTSTART;TZID=Europe/Berlin:20270408T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:10cbcf0f-5e89-46f7-b5a8-ac324554ffef@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Molière Komödie am Altstadtmarkt\, Braunschweig
@@ -10971,7 +11000,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Christoph Reuter
 DTSTART;TZID=Europe/Berlin:20270415T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:a75f96c8-7614-43c0-94c6-06c90cdda910@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Alle sind musikalisch! (Ausser manche) Die Regie führten unte
@@ -11017,7 +11046,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Herr Hase und Frau Bär
 DTSTART;TZID=Europe/Berlin:20270417T143000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:ffa42789-3174-4ab5-979d-401c209a8418@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine humorvolle Geschichte über eine außergewöhnliche Hausg
@@ -11033,7 +11062,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Die Schöne und das Biest - das Musical
 DTSTART;TZID=Europe/Berlin:20270417T150000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:7b33103d-b975-41c8-9371-130f9661d94c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Familienmusical ab 28\,- €
@@ -11065,7 +11094,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270419T150000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:7a3342b2-367b-424b-8f68-9b8fd2bcd94a@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -11080,7 +11109,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Yes\, we camp!
 DTSTART;TZID=Europe/Berlin:20270420T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:05f295a8-3e9a-4f3a-a231-bcbedca3ed8f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein Nachspiel von René Heinersdorff mit Willi Thomczyck\, Ant
@@ -11200,7 +11229,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Justitia geht schlafen
 DTSTART;TZID=Europe/Berlin:20270430T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:45bdaaa0-334c-4108-93d2-dc57c727441c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Briefe aus der Unwirklichkeit von Bettina Wilts und Stefan Hon
@@ -11216,7 +11245,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Justitia geht schlafen - Zusatztermin
 DTSTART;TZID=Europe/Berlin:20270502T180000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:52fa5e2a-36dd-435d-97f2-a7d7143e1a54@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Briefe aus der Unwirklichkeit von Bettina Wilts und Stefan Hon
@@ -11313,7 +11342,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Harold und Maude
 DTSTART;TZID=Europe/Berlin:20270513T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:ad3a8146-b2ff-4c51-8313-26e796f9b640@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Nach dem Film von Hal Ashby und dem Drehbuch von Colin Higgins
@@ -11329,7 +11358,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270518T150000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:7dba70ec-b414-4750-853e-997628f0f887@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -11378,7 +11407,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Treffpunkt: Kiosk
 DTSTART;TZID=Europe/Berlin:20270528T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:4c0e5dbd-f70b-4aa4-8890-f0cca4a59d4e@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Lieder und Erlebnisse rund um das Leben Landestheater Detmold 
@@ -11423,7 +11452,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Come together
 DTSTART;TZID=Europe/Berlin:20270604T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:f1032623-9c50-47dc-baab-a3c988cb8f4d@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein humoristisches Plädoyer von und mit Stephan Schad Ensembl
@@ -11438,7 +11467,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KinderCamp für Kinder von 6 bis 12 Jahren
 DTSTART;TZID=Europe/Berlin:20270605T100000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:ddae1224-ad01-4126-b233-15e6cb2421b2@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Packt die Schlafsäcke ein – wir starten ins Kindercamp! Ein
@@ -11455,9 +11484,9 @@ BEGIN:VEVENT
 SUMMARY:Dancing Queens
 DTSTART;TZID=Europe/Berlin:20270612T200000
 DTEND;TZID=Europe/Berlin:20270612T223000
-DTSTAMP:20261128T114149Z
+DTSTAMP:20261216T141841Z
 UID:3ee08e23-0ba8-4c06-8ffc-b457edb000ea@trsdn.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Stadttheater Peiner Festsäle Samstag\, den 12.06.2027 um 20:0
  0 Uhr Dancing Queens Komödie von Kate Fletcher mit den schönsten Songs v
  on ABBA und Co. Komödie am Altstadtmarkt Gefördert durch die Stadtwerke 
@@ -11488,18 +11517,18 @@ DESCRIPTION:Stadttheater Peiner Festsäle Samstag\, den 12.06.2027 um 20:0
  ten und Auszubildende bis 27 Jahre erhalten gegen Vorlage des entsprechend
  en Ausweises eine Ermäßigung. Rollstuhlfahrer bitte anmelden! Diese Plä
  tze können nur über das Servicebüro direkt gebucht werden!
-LAST-MODIFIED:20261128T114149Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-06-12-DancingQuee
  ns.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dancing Queens
 DTSTART;TZID=Europe/Berlin:20270612T200000
-DTSTAMP:20261215T230045Z
+DTSTAMP:20261216T141901Z
 UID:55f5bccb-2427-4962-9db6-c433799df363@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Kate Fletcher mit den schönsten Songs von ABBA u
@@ -11539,9 +11568,9 @@ BEGIN:VEVENT
 SUMMARY:175 Jahre Freiwillige Feuerwehr Peine-Kernstadt
 DTSTART;TZID=Europe/Berlin:20270828T100000
 DTEND;TZID=Europe/Berlin:20270828T170000
-DTSTAMP:20261204T041249Z
+DTSTAMP:20261216T141841Z
 UID:657ff8e4-3da8-4413-b22f-01310f87fd3c@trsdn.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:175 Jahre Freiwillige Feuerwehr Peine - Kernstadt Die Freiwill
  ige Feuerwehr Peine\, Ortsfeuerwehr Kernstadt feiert Ihr 175-jähriges Jub
  iläum mit einem besonderen Jubiläumswettkampf. Unter dem Motto „Tradit
@@ -11551,19 +11580,134 @@ DESCRIPTION:175 Jahre Freiwillige Feuerwehr Peine - Kernstadt Die Freiwill
  m 28.08.2027 - Beginn 10:00 Uhr - Werner-Nordmeyer Straße 21\, 31226 Pein
  e Wir freuen uns auf spannende Wettkämpfe\, gute Stimmung\, tolle Gesprä
  che und viele Gäste\, die mit uns 175 Jahre Feuerwehrgeschichte feiern.
-LAST-MODIFIED:20261124T133920Z
+LAST-MODIFIED:20261216T141841Z
 LOCATION:Freiwillige Feuerwehr Peine Kernstadt\, Werner-Nordmeyer Straße 
  21\, 31226 Peine
 ORGANIZER;CN="Freiwillige Feuerwehr Peine Kernstadt":mailto:noreply@trsdn.
  github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/175-Jahre-Freiwillige-
  Feuerwehr-Peine-Kernstadt.php
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wochenmarkt Peine
+DTSTART;TZID=Europe/Berlin:20270901T070000
+DTEND;TZID=Europe/Berlin:20270901T130000
+DTSTAMP:20261216T141841Z
+UID:891928d8-f388-4b37-a775-5f041ec78602@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
+ Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
+ tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
+  Uhr. An Feiertagen wird der Markt um einen Tag vorgezogen\; während des 
+ Peiner Freischießens findet der Wochenmarkt auf dem historischen Marktpla
+ tz statt. An einzelnen Terminen im Jahr werden neben den üblichen Waren a
+ uch Textilien\, Kurz- und Haushaltswaren und Modeschmuck durch sog. Kramma
+ rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
+ \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
+ h " Händlerverzeichnis ".
+LAST-MODIFIED:20261216T141841Z
+LOCATION:Hagenmarkt\, 31224 Peine
+ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-09-01.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wochenmarkt Peine
+DTSTART;TZID=Europe/Berlin:20270904T070000
+DTEND;TZID=Europe/Berlin:20270904T130000
+DTSTAMP:20261216T141841Z
+UID:314e9f90-efbb-42b8-b87d-47c017c7e97d@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
+ Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
+ tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
+  Uhr. An Feiertagen wird der Markt um einen Tag vorgezogen\; während des 
+ Peiner Freischießens findet der Wochenmarkt auf dem historischen Marktpla
+ tz statt. An einzelnen Terminen im Jahr werden neben den üblichen Waren a
+ uch Textilien\, Kurz- und Haushaltswaren und Modeschmuck durch sog. Kramma
+ rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
+ \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
+ h " Händlerverzeichnis ".
+LAST-MODIFIED:20261216T141841Z
+LOCATION:Hagenmarkt\, 31224 Peine
+ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-09-04.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wochenmarkt Peine
+DTSTART;TZID=Europe/Berlin:20270908T070000
+DTEND;TZID=Europe/Berlin:20270908T130000
+DTSTAMP:20261216T141841Z
+UID:079841e3-816f-4177-8418-1eb8fe6f315a@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
+ Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
+ tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
+  Uhr. An Feiertagen wird der Markt um einen Tag vorgezogen\; während des 
+ Peiner Freischießens findet der Wochenmarkt auf dem historischen Marktpla
+ tz statt. An einzelnen Terminen im Jahr werden neben den üblichen Waren a
+ uch Textilien\, Kurz- und Haushaltswaren und Modeschmuck durch sog. Kramma
+ rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
+ \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
+ h " Händlerverzeichnis ".
+LAST-MODIFIED:20261216T141841Z
+LOCATION:Hagenmarkt\, 31224 Peine
+ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-09-08.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wochenmarkt Peine
+DTSTART;TZID=Europe/Berlin:20270911T070000
+DTEND;TZID=Europe/Berlin:20270911T130000
+DTSTAMP:20261216T141841Z
+UID:9a9ba9da-4cf1-4bce-933b-f0d490afa749@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
+ Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
+ tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
+  Uhr. An Feiertagen wird der Markt um einen Tag vorgezogen\; während des 
+ Peiner Freischießens findet der Wochenmarkt auf dem historischen Marktpla
+ tz statt. An einzelnen Terminen im Jahr werden neben den üblichen Waren a
+ uch Textilien\, Kurz- und Haushaltswaren und Modeschmuck durch sog. Kramma
+ rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
+ \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
+ h " Händlerverzeichnis ".
+LAST-MODIFIED:20261216T141841Z
+LOCATION:Hagenmarkt\, 31224 Peine
+ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-09-11.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wochenmarkt Peine
+DTSTART;TZID=Europe/Berlin:20270915T070000
+DTEND;TZID=Europe/Berlin:20270915T130000
+DTSTAMP:20261216T141841Z
+UID:759ee24d-06e9-4fd9-b02e-35fddadca416@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
+ Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
+ tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
+  Uhr. An Feiertagen wird der Markt um einen Tag vorgezogen\; während des 
+ Peiner Freischießens findet der Wochenmarkt auf dem historischen Marktpla
+ tz statt. An einzelnen Terminen im Jahr werden neben den üblichen Waren a
+ uch Textilien\, Kurz- und Haushaltswaren und Modeschmuck durch sog. Kramma
+ rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
+ \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
+ h " Händlerverzeichnis ".
+LAST-MODIFIED:20261216T141841Z
+LOCATION:Hagenmarkt\, 31224 Peine
+ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-09-15.php
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Kinderkirchenübernachtung für Kinder von 6 bis 12 Jahren
 DTSTART;TZID=Europe/Berlin:20270918T170000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:b545bc9f-1773-493e-bf7d-6e611678d34d@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Eine Nacht in der Kirche? Na klar! Bei unserer Kirchenübernac
@@ -11579,7 +11723,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Babysitter*innenkurs für Teenager und Jugendliche ab 12 Jahren
 DTSTART;TZID=Europe/Berlin:20271002T100000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:a9d42dff-3ee6-4800-ad99-024a3978f6d7@trsdn.github.io
 SEQUENCE:4
 DESCRIPTION:Was brauchen Kinder in welcher Entwicklungsstufe? Wie kannst d
@@ -11595,7 +11739,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kreativwerkstatt Herbstbasteln für Kinder
 DTSTART;TZID=Europe/Berlin:20271007T163000
-DTSTAMP:20261215T230102Z
+DTSTAMP:20261216T141916Z
 UID:49c48682-06a3-4be9-808a-2d9c237e56e8@trsdn.github.io
 SEQUENCE:2
 DESCRIPTION:Beim Herbstbasteln lassen wir es richtig bunt werden! Gemeinsa
@@ -11653,6 +11797,98 @@ LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
 STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-10-14.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wochenmarkt Peine
+DTSTART;TZID=Europe/Berlin:20271117T080000
+DTEND;TZID=Europe/Berlin:20271117T130000
+DTSTAMP:20261216T141841Z
+UID:b50f47b2-e970-40cf-ac3c-b9bdae6f3cb1@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
+ Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
+ tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
+  Uhr. An Feiertagen wird der Markt um einen Tag vorgezogen\; während des 
+ Peiner Freischießens findet der Wochenmarkt auf dem historischen Marktpla
+ tz statt. An einzelnen Terminen im Jahr werden neben den üblichen Waren a
+ uch Textilien\, Kurz- und Haushaltswaren und Modeschmuck durch sog. Kramma
+ rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
+ \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
+ h " Händlerverzeichnis ".
+LAST-MODIFIED:20261216T141841Z
+LOCATION:Hagenmarkt\, 31224 Peine
+ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-11-17.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wochenmarkt Peine
+DTSTART;TZID=Europe/Berlin:20271120T080000
+DTEND;TZID=Europe/Berlin:20271120T130000
+DTSTAMP:20261216T141841Z
+UID:999e6ecc-c12b-419e-8fa9-63fc8fb972c2@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
+ Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
+ tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
+  Uhr. An Feiertagen wird der Markt um einen Tag vorgezogen\; während des 
+ Peiner Freischießens findet der Wochenmarkt auf dem historischen Marktpla
+ tz statt. An einzelnen Terminen im Jahr werden neben den üblichen Waren a
+ uch Textilien\, Kurz- und Haushaltswaren und Modeschmuck durch sog. Kramma
+ rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
+ \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
+ h " Händlerverzeichnis ".
+LAST-MODIFIED:20261216T141841Z
+LOCATION:Hagenmarkt\, 31224 Peine
+ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-11-20.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wochenmarkt Peine
+DTSTART;TZID=Europe/Berlin:20271124T080000
+DTEND;TZID=Europe/Berlin:20271124T130000
+DTSTAMP:20261216T141841Z
+UID:f5edfe2f-a69c-44e7-aa47-2cd169580e86@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
+ Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
+ tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
+  Uhr. An Feiertagen wird der Markt um einen Tag vorgezogen\; während des 
+ Peiner Freischießens findet der Wochenmarkt auf dem historischen Marktpla
+ tz statt. An einzelnen Terminen im Jahr werden neben den üblichen Waren a
+ uch Textilien\, Kurz- und Haushaltswaren und Modeschmuck durch sog. Kramma
+ rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
+ \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
+ h " Händlerverzeichnis ".
+LAST-MODIFIED:20261216T141841Z
+LOCATION:Hagenmarkt\, 31224 Peine
+ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-11-24.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wochenmarkt Peine
+DTSTART;TZID=Europe/Berlin:20271127T080000
+DTEND;TZID=Europe/Berlin:20271127T130000
+DTSTAMP:20261216T141841Z
+UID:6c85fcb0-024c-4cf4-94f9-14cc620cd697@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
+ Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
+ tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
+  Uhr. An Feiertagen wird der Markt um einen Tag vorgezogen\; während des 
+ Peiner Freischießens findet der Wochenmarkt auf dem historischen Marktpla
+ tz statt. An einzelnen Terminen im Jahr werden neben den üblichen Waren a
+ uch Textilien\, Kurz- und Haushaltswaren und Modeschmuck durch sog. Kramma
+ rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
+ \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
+ h " Händlerverzeichnis ".
+LAST-MODIFIED:20261216T141841Z
+LOCATION:Hagenmarkt\, 31224 Peine
+ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-11-27.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kreativwerkstatt Adventsbasteln für Kinder
