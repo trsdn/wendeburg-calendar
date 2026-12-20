@@ -188,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Volksfest in Zweidorf
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260817
-DTSTAMP:20261219T090930Z
+DTSTAMP:20261220T091857Z
 UID:01dc5eeb-1885-486d-8478-de6f813f76ae@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:...immer im August Termin für 2026: 14.-16.August 2026
@@ -3297,7 +3297,7 @@ BEGIN:VEVENT
 SUMMARY:Drachenfest
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-DTSTAMP:20261219T090930Z
+DTSTAMP:20261220T091857Z
 UID:3ffda05b-b566-4ba0-aae7-565edfa35799@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:...immer am vorletzten Sonntag im Oktober Termin für 2024: 18
@@ -6675,9 +6675,9 @@ SUMMARY:Vernissage der KiP-Ausstellung unter dem Titel „Komm rein –
  ‘s schön hier!“
 DTSTART;TZID=Europe/Berlin:20261210T180000
 DTEND;TZID=Europe/Berlin:20261210T220000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:4a220f09-1605-412e-8d42-e6cec14e86b8@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Ausstellung wird eröffnet von Erster Kreisrätin Bettina 
  Conrady\, dem neuen Leiter des Kreismuseums Benjamin Kryl und von Dr. Lars
   Peters\, der die Ausstellung von KiP kuratiert hat. „Ich möchte“\, s
@@ -6691,11 +6691,11 @@ DESCRIPTION:Die Ausstellung wird eröffnet von Erster Kreisrätin Bettina
  ür Sekt & Selters ist gesorgt! Dauer der Ausstellung: 11.12.2026 bis 24.1
  .2027 (Winterpause 24.12.2026 bis 1.1.2027) Mittwoch bis Sonntag 11 bis 17
   Uhr Eintritt frei
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/vernissage-der-kip-ausstell
  ung-unter-dem-titel-komm-rein-s-schoen-hier-101400518/?tx_toujoudestinatio
  noneintegration_item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -6734,9 +6734,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20261211T110000
 DTEND;TZID=Europe/Berlin:20261211T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:dea0456c-48ad-4d7a-811e-68c810b05dc6@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -6748,11 +6748,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -6840,9 +6840,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20261212T110000
 DTEND;TZID=Europe/Berlin:20261212T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:0aac9dfb-5166-4b85-8aed-d27b9486fd87@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -6854,11 +6854,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -6996,9 +6996,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20261213T110000
 DTEND;TZID=Europe/Berlin:20261213T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:b6fcb20b-42ad-414e-b448-a2d89ef062e2@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -7010,11 +7010,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -7057,17 +7057,17 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 13.12.2026
 DTSTART;TZID=Europe/Berlin:20261213T110000
 DTEND;TZID=Europe/Berlin:20261213T200000
-DTSTAMP:20261208T142047Z
+DTSTAMP:20261220T091827Z
 UID:f0b9ea79-92b6-4a34-89d2-a18041479601@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 19:00 Uhr: Kunsthandwerkermarkt im „Schwan“ und 
  auf dem Historischen Marktplatz 11:00 bis 20:00 Uhr: Weihnachtsstadt Peine
   12:00 bis 14:00 Uhr: Walk Act Eiskönigin 17:00 bis 19:00 Uhr: Walk Act E
  iskönigin (beleuchtet) 17:00 Uhr: Lebendiger Adventskalender
-LAST-MODIFIED:20261208T142047Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7171,15 +7171,15 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 14.12.2026
 DTSTART;TZID=Europe/Berlin:20261214T110000
 DTEND;TZID=Europe/Berlin:20261214T200000
-DTSTAMP:20261208T142047Z
+DTSTAMP:20261220T091827Z
 UID:75152aea-0c4e-472c-b2d3-ce51ad212c0e@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 17:00 Uhr: Lebendig
  er Adventskalender
-LAST-MODIFIED:20261208T142047Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7232,16 +7232,16 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 15.12.2026
 DTSTART;TZID=Europe/Berlin:20261215T110000
 DTEND;TZID=Europe/Berlin:20261215T200000
-DTSTAMP:20261208T142047Z
+DTSTAMP:20261220T091827Z
 UID:427d4bd2-8a6a-4b1d-985e-438df39e8142@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 16:00 Uhr: Bilderbu
  chkino für Kinder ab 4 Jahre\, Stadtbücherei Peine 17:00 Uhr: Lebendiger
   Adventskalender
-LAST-MODIFIED:20261208T142047Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7269,9 +7269,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20261216T110000
 DTEND;TZID=Europe/Berlin:20261216T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:4670ef33-9b13-401f-86a4-66f6d4601f1b@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -7283,11 +7283,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -7330,15 +7330,15 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 16.12.2026
 DTSTART;TZID=Europe/Berlin:20261216T110000
 DTEND;TZID=Europe/Berlin:20261216T200000
-DTSTAMP:20261208T142047Z
+DTSTAMP:20261220T091827Z
 UID:686d9ff7-9e4e-4169-ac75-01912095c0f2@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 17:00 Uhr: Lebendig
  er Adventskalender
-LAST-MODIFIED:20261208T142047Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7363,9 +7363,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20261217T110000
 DTEND;TZID=Europe/Berlin:20261217T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:390029dd-2f5c-405d-955c-b6829cf54190@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -7377,11 +7377,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -7424,18 +7424,18 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 17.12.2026
 DTSTART;TZID=Europe/Berlin:20261217T110000
 DTEND;TZID=Europe/Berlin:20261217T200000
-DTSTAMP:20261208T142047Z
+DTSTAMP:20261220T091827Z
 UID:f9e44f8d-32e4-4203-acc0-d19156849e6b@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine – Familiendonners
  tag mit vielen Vergünstigungen 15:00 bis 18:00 Uhr: Bunde Weihnachtsballo
  nfiguren mit Anika in der Aktionspagode auf dem Historischen Marktplatz 16
  :00 Uhr: „Pinocchio“ – Familienmusical für Kinder ab 5 Jahre\, Stad
  ttheater Peiner Festsäle 17:00 Uhr: Lebendiger Adventskalender
-LAST-MODIFIED:20261208T142047Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7579,9 +7579,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20261218T110000
 DTEND;TZID=Europe/Berlin:20261218T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:6de10c6b-6174-47af-90cb-71e5519ef8a0@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -7593,11 +7593,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -7640,15 +7640,15 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 18.12.2026
 DTSTART;TZID=Europe/Berlin:20261218T110000
 DTEND;TZID=Europe/Berlin:20261218T200000
-DTSTAMP:20261208T142047Z
+DTSTAMP:20261220T091827Z
 UID:79023b38-2e22-403d-9c18-e2b7b69bd6e8@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 17:00 Uhr: Lebendig
  er Adventskalender
-LAST-MODIFIED:20261208T142047Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7739,9 +7739,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:fc0fc4f6-0151-4114-88fc-2ab7d099aa48@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -7753,11 +7753,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -7800,19 +7800,19 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 19.12.2026
 DTSTART;TZID=Europe/Berlin:20261219T110000
 DTEND;TZID=Europe/Berlin:20261219T200000
-DTSTAMP:20261208T142047Z
+DTSTAMP:20261220T091827Z
 UID:dafb921e-8b2d-4305-92ba-4d8f6a7e3cb1@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine – Schottische Wei
  hnacht mit Hot Whisky 12:30 bis 17:00 Uhr: Jahrmarkt in der CityGalerie 14
  :30 bis 17:30 Uhr: Walk Act Tannenbaumfee und Zimtsternfee 15:00 Uhr: Auft
  ritt der Scottish Folk Singers am Brunnen auf dem Historischen Marktplatz 
  17:00 Uhr: Lebendiger Adventskalender bis 18:00 Uhr: Langer Adventssamstag
   der Kaufmannsgilde zu Peine
-LAST-MODIFIED:20261208T142047Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -7864,9 +7864,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:6f7e88a0-2a14-4b05-9e03-5ce2cfb728ff@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -7878,11 +7878,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -7925,23 +7925,23 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 20.12.2026
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T200000
-DTSTAMP:20261208T142047Z
+DTSTAMP:20261220T091827Z
 UID:b939b4fb-1049-46cf-9c3a-49d7df030bba@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine – Schottische Wei
  hnacht mit Hot Whisky 15:00 bis 17:00 Uhr: Auftritt der Owl Town Pipe and 
  Drum Band auf dem Historischen Marktplatz 17:00 Uhr: Lebendiger Adventskal
  ender 17:00 Uhr: Weihnachtskonzert „Bach“\, St. Jakobi Kirche
-LAST-MODIFIED:20261208T142047Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst mit Musik Generalprobe Weihnachtsmusical
 DTSTART;TZID=Europe/Berlin:20261220T153000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:b190fcf1-2136-4948-a56c-15be30754c24@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -7954,7 +7954,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Johann Sebastian Bach
 DTSTART;TZID=Europe/Berlin:20261220T170000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:43110a55-3a59-49bc-bc34-cd0f5045edd9@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Weihnachtskantaten Es musizieren: Kirchenkreiskantorei St. Jak
@@ -7970,7 +7970,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Andacht Friedensgebet
 DTSTART;TZID=Europe/Berlin:20261220T190000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:ba704cae-c94f-4967-95c4-6c97a3dca4e4@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8019,16 +8019,16 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsstadt Peine 21.12.2026
 DTSTART;TZID=Europe/Berlin:20261221T110000
 DTEND;TZID=Europe/Berlin:20261221T200000
-DTSTAMP:20261208T142047Z
+DTSTAMP:20261220T091827Z
 UID:0736a275-645e-40d5-a1b9-fea858a4383f@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:11:00 bis 20:00 Uhr: Weihnachtsstadt Peine 17:00 Uhr: Lebendig
  er Adventskalender 20:00 Uhr: „Von wegen Stille Nacht“ – Weihnachtsk
  omödie von Florian Battermann\, Stadttheater Peiner Festsäle
-LAST-MODIFIED:20261208T142047Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Historischer Marktplatz\, Am Markt\, 31224 Peine
 ORGANIZER;CN="Peine Marketing GmbH":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/erleben/events/weihnachtsstadt-peine/
 END:VEVENT
 BEGIN:VEVENT
@@ -8133,7 +8133,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Von wegen Stille Nacht
 DTSTART;TZID=Europe/Berlin:20261221T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:fec6cc4f-4c39-4498-aff0-95a488a85d9d@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Weihnachtskomödie von Florian Battermann Komödie am Altstadt
@@ -8217,9 +8217,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20261223T110000
 DTEND;TZID=Europe/Berlin:20261223T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:46cacf7e-dc5b-4d5f-a830-82d1944042a3@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -8231,11 +8231,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -8342,7 +8342,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krippenspiel Krippenspiel für jüngere Kinder
 DTSTART;TZID=Europe/Berlin:20261224T150000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:2f4f4eab-c300-461b-a55c-4b97530bcdce@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8355,7 +8355,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krippenspiel Krippenmusical für Schulkinder
 DTSTART;TZID=Europe/Berlin:20261224T160000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:e2b09ec1-6df2-4288-a1eb-ac56fd72f7b1@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8368,7 +8368,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst Krippenspiel
 DTSTART;TZID=Europe/Berlin:20261224T163000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:d879abbb-8b10-4f19-95e0-1ff72b3f0d41@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8382,7 +8382,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst Weihnachtsgottesdienst
 DTSTART;TZID=Europe/Berlin:20261224T170000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:b07037ca-ae97-45d2-b2fb-7abcde56821f@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261209T163548Z
@@ -8396,7 +8396,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krippenspiel Theaterstück der Konfirmanden
 DTSTART;TZID=Europe/Berlin:20261224T170000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:8a251577-e6a6-4139-be48-c6ce5969f171@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8409,7 +8409,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Christvesper
 DTSTART;TZID=Europe/Berlin:20261224T180000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:b47b9eaa-c5b9-4f99-819c-79ed1aee5ddd@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261213T173447Z
@@ -8423,7 +8423,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst Weihnachtsgottesdienst
 DTSTART;TZID=Europe/Berlin:20261224T180000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:a5fa519c-3d0d-4fda-a844-efb91db98a15@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115350Z
@@ -8436,7 +8436,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst weihnachtl. Musik d. Männerschola Gregoriana
 DTSTART;TZID=Europe/Berlin:20261224T230000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:cad7b703-d832-41d5-bca9-3edbcb0803a3@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261213T173447Z
@@ -8450,7 +8450,7 @@ BEGIN:VEVENT
 SUMMARY:Treffen AG nachhaltiges Wendeburg
 DTSTART;TZID=Europe/Berlin:20261229T190000
 DTEND;TZID=Europe/Berlin:20261229T210000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:7d7c36e4-fd34-4c6c-be9a-6b22573da949@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Jeden letzten Dienstag im Monat trifft sich die AG um über di
@@ -8464,7 +8464,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEST OF VARIETÉ
 DTSTART;TZID=Europe/Berlin:20261231T170000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:60bba9ef-ef19-430d-8b32-5ce4ec00741c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:by Maik M. Paulsen Eine Produktion von Paulsen & Consorten
@@ -8536,9 +8536,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270102T110000
 DTEND;TZID=Europe/Berlin:20270102T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:9a898c6c-a6e6-4a1e-b536-79481aef9cbf@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -8550,11 +8550,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -8564,9 +8564,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270103T110000
 DTEND;TZID=Europe/Berlin:20270103T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:13e92e1c-e0e1-433c-a7ad-182033599bb2@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -8578,11 +8578,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -8631,9 +8631,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270106T110000
 DTEND;TZID=Europe/Berlin:20270106T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:287e74da-0a9a-4dc0-a27c-62bb5db84c12@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -8645,11 +8645,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -8674,7 +8674,7 @@ BEGIN:VEVENT
 SUMMARY:Elterncafé
 DTSTART;TZID=Europe/Berlin:20270106T143000
 DTEND;TZID=Europe/Berlin:20270106T160000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:b41d1254-1701-41cd-ac40-5cad4ced4de8@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261125T124810Z
@@ -8688,7 +8688,7 @@ BEGIN:VEVENT
 SUMMARY:DRK Blutspende
 DTSTART;TZID=Europe/Berlin:20270106T160000
 DTEND;TZID=Europe/Berlin:20270106T193000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:13500950-8982-4415-bb21-22dfb5f50ba8@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115217Z
@@ -8733,7 +8733,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Multivisionsshow "Gärten der Welt"
 DTSTART;TZID=Europe/Berlin:20270106T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:59b35d3e-82c6-43b9-8954-c1dbf8890197@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine digitale Live-Reportage von Matthias Hanke Gärten sind m
@@ -8755,9 +8755,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270107T110000
 DTEND;TZID=Europe/Berlin:20270107T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:9f73cab8-e1a8-43e6-94d7-34d1623b3c92@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -8769,11 +8769,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -8783,9 +8783,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270108T110000
 DTEND;TZID=Europe/Berlin:20270108T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:aee69358-6c82-4006-b04d-8698186ac73e@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -8797,11 +8797,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -8810,7 +8810,7 @@ BEGIN:VEVENT
 SUMMARY:Infovortrag Konzentrationstraining
 DTSTART;TZID=Europe/Berlin:20270108T170000
 DTEND;TZID=Europe/Berlin:20270108T180000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:937e144e-70c1-427f-b8b1-81f519e87add@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Der kostenlose Infovortrag über die body'n brain Methode rich
@@ -8850,9 +8850,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270109T110000
 DTEND;TZID=Europe/Berlin:20270109T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:6334d067-e5fb-4225-be28-7764f7fe350c@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -8864,11 +8864,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -8877,7 +8877,7 @@ BEGIN:VEVENT
 SUMMARY:Anglühen
 DTSTART;TZID=Europe/Berlin:20270109T140000
 DTEND;TZID=Europe/Berlin:20270109T220000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:6d1a0b27-afc0-4d68-ac49-6a008f937509@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zum Beginn des neuen Jahres laden wir zu einem gemütlichen Be
@@ -8900,7 +8900,7 @@ BEGIN:VEVENT
 SUMMARY:Jahreshauptversammlung
 DTSTART;TZID=Europe/Berlin:20270109T180000
 DTEND;TZID=Europe/Berlin:20270109T235900
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:3a614652-024e-4e06-a43d-0d039b23ba79@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261203T020755Z
@@ -8914,9 +8914,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270110T110000
 DTEND;TZID=Europe/Berlin:20270110T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:fe28ffab-dac8-49b8-a228-d64c1c944405@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -8928,11 +8928,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -8941,7 +8941,7 @@ BEGIN:VEVENT
 SUMMARY:Monatsversammlung Theaterkreis Bortfeld e.V.
 DTSTART;TZID=Europe/Berlin:20270110T193000
 DTEND;TZID=Europe/Berlin:20270110T203000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:d7ae9f0c-1c17-4468-8275-042e7285aadf@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Monatliche Versammlung für alle Mitglieder und Interessenten 
@@ -8954,7 +8954,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Denkmalstag in Wendezelle
 DTSTART;TZID=Europe/Berlin:20270112T180000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:0a08d79f-a1d2-4fc7-a689-a39f0288d8a8@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Berichtet wird aus der Geschichte des Ortes.
@@ -8992,9 +8992,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270113T110000
 DTEND;TZID=Europe/Berlin:20270113T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:c2b45698-600b-445c-a561-9918e9df4ad6@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9006,11 +9006,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -9020,9 +9020,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270114T110000
 DTEND;TZID=Europe/Berlin:20270114T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:2b3882c4-8467-474e-9f36-741b03346ddc@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9034,11 +9034,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -9046,7 +9046,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hey Süße\, hast du heute noch Zeit?
 DTSTART;TZID=Europe/Berlin:20270114T180000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:ba066263-75e6-4cb6-876a-d0d33146056d@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Live Performance von und mit Lina Louise Spiegel Erfahrungen b
@@ -9064,7 +9064,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Achtsam morden durch bewusste Ernährung
 DTSTART;TZID=Europe/Berlin:20270114T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:42cbb797-f31e-4f2e-9e76-14393ad4ba34@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Krimikomödie nach Band 5 der Bestseller-Reihe von Karsten Dus
@@ -9082,9 +9082,9 @@ BEGIN:VEVENT
 SUMMARY:Achtsam morden durch bewusste Ernährung
 DTSTART;TZID=Europe/Berlin:20270114T200000
 DTEND;TZID=Europe/Berlin:20270114T223000
-DTSTAMP:20261211T192758Z
+DTSTAMP:20261220T091827Z
 UID:4d9c9815-f4dc-457b-8ade-7b7b7de69ce1@trsdn.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, den 14.01.2027 um 2
  0:00 Uhr Achtsam morden durch bewusste Ernährung Krimikomödie nach Band 
  5 der Bestseller-Reihe von Karsten Dusse Bühnenbearbeitung von Bernd Schm
@@ -9113,11 +9113,11 @@ DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, den 14.01.2027 um 2
  nd Auszubildende bis 27 Jahre erhalten gegen Vorlage des entsprechenden Au
  sweises eine Ermäßigung. Rollstuhlfahrer bitte anmelden! Diese Plätze k
  önnen nur über das Servicebüro direkt gebucht werden!
-LAST-MODIFIED:20261209T163513Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-01-14-AchtsamMord
  en3.php
 END:VEVENT
@@ -9126,9 +9126,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270115T110000
 DTEND;TZID=Europe/Berlin:20270115T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:e55f9f3b-5a5e-4594-a864-2764f9824801@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9140,11 +9140,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -9208,9 +9208,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270116T110000
 DTEND;TZID=Europe/Berlin:20270116T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:8dc6bee4-495c-401d-b37e-fd20ea2eb8ef@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9222,11 +9222,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -9234,7 +9234,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Neujahrskonzert
 DTSTART;TZID=Europe/Berlin:20270116T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:dda53ee1-ddcc-4831-aa00-da6389553b92@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:und jetzt alle ! Theater für Niedersachsen Das einzigartige K
@@ -9252,9 +9252,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270117T110000
 DTEND;TZID=Europe/Berlin:20270117T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:f26110c6-26b5-4ee0-bc0d-1de5aeb75ce8@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9266,11 +9266,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -9278,7 +9278,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimifrühstück #1 und #2
 DTSTART;TZID=Europe/Berlin:20270117T110000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:88d6dc6f-a41c-487a-8add-2fa43339d90b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Sparkassen-Krimitage Tickets Frühstück: 17\,- | Tickets Lesu
@@ -9316,7 +9316,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270119T150000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:fdc1d627-1a19-4922-8e1e-abf123d7e4b9@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -9331,7 +9331,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimi-Quiz
 DTSTART;TZID=Europe/Berlin:20270119T190000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:0b22e150-42c6-45af-9782-79fba3654c58@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Mit Rateteams und Moderation kostenfrei mit Anmeldung
@@ -9364,9 +9364,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270120T110000
 DTEND;TZID=Europe/Berlin:20270120T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:f44e98ed-d4ed-43d0-b716-db3fe918456e@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9378,11 +9378,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -9419,9 +9419,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270121T110000
 DTEND;TZID=Europe/Berlin:20270121T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:7c8df8fc-35e5-4775-b580-ad1d796685f3@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9433,14 +9433,44 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Webinar: "Reizvoll statt reizbar – alles spüren und trotzdem en
+ tspannt bleiben"
+DTSTART;TZID=Europe/Berlin:20270121T180000
+DTEND;TZID=Europe/Berlin:20270121T190000
+DTSTAMP:20261220T091827Z
+UID:08e41f6e-4b3d-40fd-b783-23dbf68bc02f@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Wie oft nehmen wir uns vor\, gelassener zu bleiben – und dan
+ n reicht eine Kleinigkeit\, um uns aus der Ruhe zu bringen? Wir reagieren
+ \, ärgern uns\, grübeln und fragen uns manchmal hinterher: Warum habe ic
+ h eigentlich so reagiert? Genau diesem Thema widmen wir uns bei unserem n
+ ächsten WOMEN in Business after work im Webtalk. Am Donnerstag\, 21. Janu
+ ar 2027\, von 18 bis 19 Uhr begrüßen wir Stephanie Kleinoscheg von kindS
+ kraft zu einem Online-Webinar. Ihr Impulsthema: „Reizvoll statt reizbar 
+ – alles spüren und trotzdem entspannt bleiben“ Stephanie ist psycholo
+ gische Beraterin und Pädagogin. Sie zeigt uns\, wie wir unsere wiederkehr
+ enden Reaktionsmuster besser verstehen\, welche Rolle unsere Gedanken und 
+ unser Gehirn dabei spielen und wie kleine Schritte im Alltag neue Handlung
+ smöglichkeiten eröffnen können. Ihr Grundsatz: Annehmen. Klarheit. Gren
+ zen. Freue dich auf eine Stunde mit spannenden Denkanstößen\, neuen Pers
+ pektiven und Impulsen\, die wir direkt mit in unseren Alltag nehmen könne
+ n. Sei dabei und melde dich jetzt an: https://eveeno.com/webinar_winb
+LAST-MODIFIED:20261220T091827Z
+LOCATION:online / wito gmbh\, Ilseder Hütte 10\, 31241 Ilsede
+ORGANIZER;CN="wito gmbh":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/Webinar-Reizvoll-statt
+ -reizbar-alles-spueren-und-trotzdem-entspannt-bleiben.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tina Häussermann
@@ -9483,7 +9513,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tina Häussermann
 DTSTART;TZID=Europe/Berlin:20270121T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:b26c25d4-6eea-4b48-9905-37934273a850@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Happy Konfetti Die Kabarettistin und Comedienne Tina Häusserm
@@ -9503,9 +9533,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270122T110000
 DTEND;TZID=Europe/Berlin:20270122T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:65020cbf-b4fd-44b6-9bcf-1078095cc450@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9517,11 +9547,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -9591,7 +9621,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Konrad oder das Kind aus der Konservenbüchse
 DTSTART;TZID=Europe/Berlin:20270122T160000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:ef13a3ab-2fb9-4e84-9af9-39089cfdfeca@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:von Christine Nöstlinger Sprechwerk Hamburg | Regie und Textf
@@ -9657,9 +9687,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270123T110000
 DTEND;TZID=Europe/Berlin:20270123T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:5014825f-408c-4bc8-abf1-098d25465e6b@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9671,11 +9701,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -9685,9 +9715,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270124T110000
 DTEND;TZID=Europe/Berlin:20270124T170000
-DTSTAMP:20261210T180339Z
+DTSTAMP:20261220T091827Z
 UID:134d3f8b-8db3-41ef-9a06-5eefbcb8abd0@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9699,11 +9729,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261127T121205Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP - Kunst im Peiner Land e.V.":mailto:noreply@trsdn.github
  .io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/kip-ausstellung-unter-dem-t
  itel-komm-rein-s-schoen-hier-101400590/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -9764,7 +9794,7 @@ BEGIN:VEVENT
 SUMMARY:Literarischer Abend
 DTSTART;TZID=Europe/Berlin:20270124T163000
 DTEND;TZID=Europe/Berlin:20270124T190000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:9ebd6b5f-fedd-4788-8a67-665f9df52134@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein Dichterportrait\nSchon im Februar 2026 begeisterte der bek
@@ -9820,7 +9850,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sitzung des Ausschusses für Jugend\, Kultur und Sport
 DTSTART;TZID=Europe/Berlin:20270125T180000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:46afa4db-f809-433d-83c3-7f070727f11c@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261210T180239Z
@@ -9832,7 +9862,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sitzung des Bevölkerungsschutzausschusses
 DTSTART;TZID=Europe/Berlin:20270126T180000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:affc30e3-3324-48ec-949b-71cfbac542ed@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261210T180239Z
@@ -9845,7 +9875,7 @@ BEGIN:VEVENT
 SUMMARY:Treffen AG nachhaltiges Wendeburg
 DTSTART;TZID=Europe/Berlin:20270126T190000
 DTEND;TZID=Europe/Berlin:20270126T210000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:1a5b58a5-1620-4843-851a-5a7f882097a4@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Jeden letzten Dienstag im Monat trifft sich die AG um über di
@@ -9859,7 +9889,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Norwegen & Schweden
 DTSTART;TZID=Europe/Berlin:20270126T193000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:639f6878-8f55-4667-9d2f-94cc455ee616@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Multivisionsshow von Reinhard Pantke Über 4.000 km per Fahrra
@@ -9907,7 +9937,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Auf Harz und Nieren
 DTSTART;TZID=Europe/Berlin:20270127T190000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:65d117be-8227-4169-950d-f531840ff5bc@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Krimi-Lesung von Autor Roland Lange 12\,- €
@@ -9923,7 +9953,7 @@ SUMMARY:Jahreshauptversammlung der Schweineweideinteressentschaft Wendezel
  le
 DTSTART;TZID=Europe/Berlin:20270127T190000
 DTEND;TZID=Europe/Berlin:20270127T210000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:3e9b2f5d-5021-4058-98d5-e54179b0847d@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261214T190427Z
@@ -9937,7 +9967,7 @@ BEGIN:VEVENT
 SUMMARY:Falco Spitz: „NIMBUS  - Glaub doch\, was ich will“
 DTSTART;TZID=Europe/Berlin:20270127T193000
 DTEND;TZID=Europe/Berlin:20270127T220000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:29fa96f8-27f2-457b-9f01-b28658bd2438@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Comedy Mentalist aus Bielefeld\, nennt sich „Hellseher des J
@@ -9950,9 +9980,42 @@ STATUS:CONFIRMED
 URL:https://www.teatr-dach.de
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Experten-Talk: "Werte hängen an der Wand. Und dann? Wie Klarheit 
+ in der Führung zum Wirtschaftsfaktor wird"
+DTSTART;TZID=Europe/Berlin:20270128T090000
+DTEND;TZID=Europe/Berlin:20270128T100000
+DTSTAMP:20261220T091827Z
+UID:0e0610b2-32cc-4ef1-890c-c6d894b99579@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Werte hängen an der Wand. Aber kommen sie auch im Arbeitsallt
+ ag an? Fast jedes Unternehmen hat Werte. Doch wenn Verlässlichkeit großg
+ eschrieben wird und das Montagsmeeting trotzdem regelmäßig zehn Minuten 
+ später beginnt\, wird es interessant. Denn Werte sind mehr als schöne Wo
+ rte im Leitbild. Sie zeigen sich im täglichen Miteinander\, in Entscheidu
+ ngen und vor allem in der Führung. Wie gelingt es\, Werte wirklich zu leb
+ en? Wie viel Orientierung brauchen Teams\, um Verantwortung zu übernehmen
+ ? Und warum ist Klarheit in der Führung ein echter Wirtschaftsfaktor? Dar
+ über sprechen wir beim nächsten wito-Experten-Talk mit Cornelius Scheier
+ . Freuen Sie sich auf praktische Impulse zu: - Klarheit und Wirtschaftlich
+ keit - einem wirksamen Führungsrahmen - Werten im Arbeitsalltag - Selbstb
+ estimmung und Eigenverantwortung - einer KI-gestützten Übung für schwie
+ rige Führungsgespräche 28. Januar 2027 ⏰ 09:00–10:00 Uhr Online-Webi
+ nar Für Unternehmerinnen und Unternehmer\, Geschäftsführende und Führu
+ ngskräfte\, die ihr Unternehmen erfolgreich und werteorientiert führen m
+ öchten. Jetzt anmelden: https://eveeno.com/WerteAlsWirtschaftsfaktor Wir 
+ freuen uns auf den Austausch!
+LAST-MODIFIED:20261220T091827Z
+LOCATION:online / wito gmbh\, Ilseder Hütte 10\, 31241 Ilsede
+ORGANIZER;CN="wito gmbh":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/Experten-Talk-Werte-ha
+ engen-an-der-Wand-Und-dann-Wie-Klarheit-in-der-Fuehrung-zum-Wirtschaftsfak
+ tor-wird.php
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sitzung des Planungs-\, Umwelt- und Klimaschutzausschusses
 DTSTART;TZID=Europe/Berlin:20270128T180000
-DTSTAMP:20261219T090758Z
+DTSTAMP:20261220T091727Z
 UID:daa8efdc-f45f-4ebb-b902-42cb79a74abc@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261216T141740Z
@@ -9965,7 +10028,7 @@ BEGIN:VEVENT
 SUMMARY:Schichtwechsel & Friends Lagerverkauf Gebläsehalle Ilsede
 DTSTART;TZID=Europe/Berlin:20270129T100000
 DTEND;TZID=Europe/Berlin:20270129T200000
-DTSTAMP:20261217T094456Z
+DTSTAMP:20261220T091827Z
 UID:4a4d62b0-6d2c-4a35-b778-12671faa8e18@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Schichtwechsel Lagerverkauf – Shopping\, Lifestyle & Design 
@@ -10001,7 +10064,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Alk oder nicht Alk - Das ist die Frage
 DTSTART;TZID=Europe/Berlin:20270129T190000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:c7ff1fb9-2cdd-4f2b-9f76-a49c63852ab6@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Lesung 30\,- € inkl. Getränke
@@ -10016,7 +10079,7 @@ BEGIN:VEVENT
 SUMMARY:Schichtwechsel & Friends Lagerverkauf Gebläsehalle Ilsede
 DTSTART;TZID=Europe/Berlin:20270130T100000
 DTEND;TZID=Europe/Berlin:20270130T180000
-DTSTAMP:20261217T094456Z
+DTSTAMP:20261220T091827Z
 UID:99918e27-9a8a-4bbf-a787-d502c8de1a64@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Schichtwechsel Lagerverkauf – Shopping\, Lifestyle & Design 
@@ -10052,7 +10115,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimifrühstück #1 und #2
 DTSTART;TZID=Europe/Berlin:20270131T110000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:c28b1747-7c9b-4941-a9ef-7a6a4eddc01b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Sparkassen-Krimitage Tickets Frühstück: 17\,- | Tickets Lesu
@@ -10088,6 +10151,81 @@ URL:https://www.peine.de/de/veranstaltungen/termine/2027-01-17-Krimifruehs
  tueck1.php
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ferienprogramm - Frischer Wind beim “Tier - Scout“ Schwerpunkt
+  Meerschweinchen
+DTSTART;TZID=Europe/Berlin:20270201T100000
+DTEND;TZID=Europe/Berlin:20270201T130000
+DTSTAMP:20261220T091827Z
+UID:628a5167-0e9f-4db3-86da-bfd7b81f23dd@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Lass dich zum Meerschweinchen-Scout ausbilden und unterstütze
+  uns an den Besuchersonntagen im Ökogarten. Wir bilden zum Tier-Scout Ök
+ ogarten\, Schwerpunkt Meerschweinchen sowie Ponys\, aus. Wenn du an mindes
+ tens zwei Terminen zum gleichen Schwerpunkt teilnimmst und eine kleine Pr
+ üfung bestehst\, erhältst du eine Urkunde sowie ein Ökogarten-Scout Nam
+ ensschild.
+LAST-MODIFIED:20261220T091827Z
+LOCATION:Tier- und Ökogarten Peine\, Herrenfeldstraße 67\, 31228 Peine
+ORGANIZER;CN="Tier- und Ökogarten Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/d1i-item-page/ferienprogramm-frischer-win
+ d-beim-tier-scout-schwerpunkt-meerschweinchen-101419653/?tx_toujoudestinat
+ iononeintegration_item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ferienprogramm - Spaß mit Ponys
+DTSTART;TZID=Europe/Berlin:20270201T140000
+DTEND;TZID=Europe/Berlin:20270201T170000
+DTSTAMP:20261220T091827Z
+UID:ec37e6ef-16ae-4c40-9881-9a8941f67ea6@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Teste dich und unsere Ponys auf dem Trimm - dich - Pfad. ab 8 
+ Jahren
+LAST-MODIFIED:20261220T091827Z
+LOCATION:Tier- und Ökogarten Peine\, Herrenfeldstraße 67\, 31228 Peine
+ORGANIZER;CN="Tier- und Ökogarten Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/d1i-item-page/ferienprogramm-spass-mit-po
+ nys-101419660/?tx_toujoudestinationoneintegration_item%5Btype%5D=2&cHash=1
+ cb72037c1f58b64a1979a730d85034f
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ferienprogramm - Tiere im Ökogarten Kaninchen\, Hühner & Co
+DTSTART;TZID=Europe/Berlin:20270202T140000
+DTEND;TZID=Europe/Berlin:20270202T170000
+DTSTAMP:20261220T091827Z
+UID:4b8a947c-7184-4be3-b620-7c0510f87453@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Bei einem Tierquiz lernen wir mehr über unsere Tiere im Ökog
+ arten. Wir bereiten ihnen das Futter vor\, Streicheleinheiten dürfen da n
+ icht fehlen.
+LAST-MODIFIED:20261220T091827Z
+LOCATION:Tier- und Ökogarten Peine\, Herrenfeldstraße 67\, 31228 Peine
+ORGANIZER;CN="Tier- und Ökogarten Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/d1i-item-page/ferienprogramm-tiere-im-oek
+ ogarten-kaninchen-huehner-co-101419673/?tx_toujoudestinationoneintegration
+ _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Leder-Workshop
+DTSTART;TZID=Europe/Berlin:20270202T180000
+DTEND;TZID=Europe/Berlin:20270202T210000
+DTSTAMP:20261220T091827Z
+UID:1e09ca1b-e1cf-4ad0-a8e8-2ea052fc6df1@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:DAS persönliche Unikat für Ihren Hund. Sie fertigen ein schi
+ ckes Hundehalsband aus Leder an\, das Sie mit individuellen Motiven punzie
+ ren (verzieren).
+LAST-MODIFIED:20261220T091827Z
+LOCATION:Tier- und Ökogarten Peine\, Herrenfeldstraße 67\, 31228 Peine
+ORGANIZER;CN="Tier- und Ökogarten Peine":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/d1i-item-page/leder-workshop-101419695/?t
+ x_toujoudestinationoneintegration_item%5Btype%5D=2&cHash=1cb72037c1f58b64a
+ 1979a730d85034f
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20270203T080000
 DTEND;TZID=Europe/Berlin:20270203T130000
@@ -10113,7 +10251,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Trennung für Feiglinge
 DTSTART;TZID=Europe/Berlin:20270205T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:e92fbc1f-ebea-4d3f-af6b-d28e701c3380@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Clément Michel Burghofbühne Dinslaken 34\,50 
@@ -10194,7 +10332,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Azzuro Due
 DTSTART;TZID=Europe/Berlin:20270206T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:12a465b6-b181-4b62-a100-dc25cd738221@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Das Italo-Pop-Abenteuer geht weiter Kramer Artists 34\,50 € 
@@ -10268,6 +10406,56 @@ STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-02-10.php
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Informationsveranstaltung zum EU-geförderten Projekt „Kreatives
+  Digitales Storytelling für die Sichtbarkeit von KMU“
+DTSTART;TZID=Europe/Berlin:20270211T160000
+DTEND;TZID=Europe/Berlin:20270211T180000
+DTSTAMP:20261220T091827Z
+UID:c7ed851b-1f45-4244-825e-f66c3001c82f@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Wie wird Ihr Unternehmen online sichtbar? Informationsveransta
+ ltung zum EU-geförderten Projekt „Kreatives Digitales Storytelling für
+  die Sichtbarkeit von KMU“ Ob Kundengewinnung\, Fachkräftesicherung ode
+ r Unternehmensimage – eine starke Online-Präsenz wird für kleine und m
+ ittlere Unternehmen immer wichtiger. Doch wie gelingt professionelle Unter
+ nehmenskommunikation\, wenn Zeit und Ressourcen knapp sind? Genau hier set
+ zt unser EU-gefördertes Projekt „Kreatives Digitales Storytelling für 
+ die Sichtbarkeit von KMU“ an. Gemeinsam mit der Ostfalia Hochschule unte
+ rstützen wir Unternehmen aus dem Landkreis Peine dabei\, ihre digitale Ko
+ mmunikation weiterzuentwickeln. In einer praxisnahen Workshop-Reihe lernen
+  Sie\, wie Sie Social Media strategisch einsetzen und mit einfachen Mittel
+ n authentische Fotos\, Videos und Beiträge für Ihr Unternehmen erstellen
+  – ganz ohne Vorkenntnisse oder teure Technik. Informationsveranstaltung
+ : Lernen Sie das Projekt unverbindlich kennen und erfahren Sie alles über
+  die Inhalte\, den Ablauf und die Teilnahme an der Workshop-Reihe. Donners
+ tag\, 11. Februar 2026 16:00 bis ca. 18:00 Uhr Hotel Schönau in Peine Sel
+ bstverständlich haben Sie ausreichend Zeit\, Ihre Fragen direkt mit dem P
+ rojektteam zu besprechen. Die Workshop-Reihe Die Teilnahme ist kostenfrei 
+ und umfasst drei aufeinander aufbauende Workshops: Donnerstag\, 11. März 
+ 2027 Donnerstag\, 08. April 2027 Donnerstag\, 22. April 2027 Die Workshops
+  finden im modernen Medienstudio der Ostfalia Hochschule am Campus Salzgit
+ ter-Calbecht statt. Das nehmen Sie mit: ✔ Eine klare Social-Media-Strate
+ gie für Ihr Unternehmen ✔ Authentisches Storytelling für mehr Sichtbar
+ keit ✔ Professionelle Fotos und Videos mit dem Smartphone erstellen ✔ 
+ Praktische Tipps für die Ansprache von Kundinnen\, Kunden und Fachkräfte
+ n ✔ Mehr Sicherheit in der digitalen Unternehmenskommunikation Für wen?
+  Die Workshop-Reihe richtet sich an kleine und mittlere Unternehmen (KMU) 
+ aus dem Landkreis Peine\, die ihre Sichtbarkeit steigern und ihre digitale
+  Kommunikation nachhaltig verbessern möchten. Ganz egal ob Inhaber\, Mark
+ etingspezialisten oder Assistenz. Jetzt kostenfrei zur Informationsveranst
+ altung anmelden: https://eveeno.com/digitalesstorytelling2027 Die Teilnahm
+ e an der Informationsveranstaltung ist unverbindlich. Die Plätze sind beg
+ renzt. Wir freuen uns darauf\, Sie kennenzulernen und gemeinsam mit Ihnen 
+ die digitale Sichtbarkeit Ihres Unternehmens zu stärken.
+LAST-MODIFIED:20261220T091827Z
+LOCATION:Hotel Schönau\, Peiner Strasse 17\, 31228 Peine
+ORGANIZER;CN="wito gmbh":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/Informationsveranstalt
+ ung-zum-EU-gefoerderten-Projekt-Kreatives-Digitales-Storytelling-fuer-die-
+ Sichtbarkeit-von-KMU.php
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Elterndisco
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -10295,7 +10483,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elterndisco
 DTSTART;TZID=Europe/Berlin:20270213T190000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:3170e6e8-c5c7-451b-af74-85c1670327ab@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Wenn Mama und Papa die Tanzfläche übernehmen mit DJ Coolada 
@@ -10336,7 +10524,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270215T150000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:2efa0335-ba25-499a-a9dc-3e98045bbaef@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -10393,9 +10581,9 @@ BEGIN:VEVENT
 SUMMARY:Der Froschkönig
 DTSTART;TZID=Europe/Berlin:20270227T143000
 DTEND;TZID=Europe/Berlin:20270227T153000
-DTSTAMP:20261209T163513Z
+DTSTAMP:20261220T091827Z
 UID:922404aa-9574-48ae-abc4-31d992210c1c@trsdn.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Ruheraum des P3 Samstag\, den 27.02.2027 um 14:30 Uhr Der Fros
  chkönig oder versprochen ist versprochen Wolfsburger Figurentheater Compa
  gnie Gefördert durch die Stadtwerke Peine Wohl jeder kennt dieses berühm
@@ -10410,18 +10598,18 @@ DESCRIPTION:Ruheraum des P3 Samstag\, den 27.02.2027 um 14:30 Uhr Der Fros
   Unsere Besucher können vor und nach der Aufführung den ganzen Tag im P3
   kostenlos baden. Gäste\, die nur zur Theateraufführung kommen wollen\, 
  bringen sich bitte Badeschuhe mit.
-LAST-MODIFIED:20261203T020857Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:P3 - Sport\, Spaß &amp\; Wellness\, Neustadtmühlendamm 11\, 312
  26 Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-02-27-DerFroschko
  enig.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der Froschkönig
 DTSTART;TZID=Europe/Berlin:20270227T143000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:bb65c625-b38e-460c-9ccd-94a1cc4fe320@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:oder versprochen ist versprochen Wolfsburger Figurentheater Co
@@ -10437,7 +10625,7 @@ BEGIN:VEVENT
 SUMMARY:Wein Winter | Euer Fest voller Vielfalt
 DTSTART;TZID=Europe/Berlin:20270227T173000
 DTEND;TZID=Europe/Berlin:20270228T023000
-DTSTAMP:20261217T094456Z
+DTSTAMP:20261220T091827Z
 UID:d3b0ff12-8a52-4944-8426-bacb51d46b39@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Am Samstag\, 27. Februar 2027\, wird die Gebläsehalle Ilsede 
@@ -10475,7 +10663,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ozzyfied
 DTSTART;TZID=Europe/Berlin:20270227T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:9fbecf1e-2221-44b6-8157-c73c0198576f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ozzy Tribute Eine Hommage an den unsterblichen Fürsten der Fi
@@ -10491,7 +10679,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der Enkeltrick
 DTSTART;TZID=Europe/Berlin:20270303T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:17c84495-93ec-49a7-8da9-60eb278db394@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Kriminalkomödie von Frank Piotraschke Bremer Kriminaltheater 
@@ -10507,9 +10695,9 @@ BEGIN:VEVENT
 SUMMARY:Der Enkeltrick
 DTSTART;TZID=Europe/Berlin:20270303T200000
 DTEND;TZID=Europe/Berlin:20270303T223000
-DTSTAMP:20261209T163513Z
+DTSTAMP:20261220T091827Z
 UID:3300bb5d-0504-4e3a-8f32-237910a62a9d@trsdn.github.io
-SEQUENCE:4
+SEQUENCE:5
 DESCRIPTION:Stadttheater Peiner Festsäle Mittwoch\, den 03.03.2027 um 20:
  00 Uhr Der Enkeltrick Kriminalkomödie von Frank Piotraschke Bremer Krimin
  altheater Der Enkeltrick ist gemeinhin bekannt und berüchtigt als eine pe
@@ -10537,18 +10725,18 @@ DESCRIPTION:Stadttheater Peiner Festsäle Mittwoch\, den 03.03.2027 um 20:
   gegen Vorlage des entsprechenden Ausweises eine Ermäßigung. Rollstuhlfa
  hrer bitte anmelden! Diese Plätze können nur über das Servicebüro dire
  kt gebucht werden!
-LAST-MODIFIED:20261121T105814Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-03-03-DerEnkeltri
  ck.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kirsten Lange
 DTSTART;TZID=Europe/Berlin:20270305T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:a8ced61d-8a99-4cc0-be3f-14b8acfae5e8@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Halbnackte Bauarbeiter Eine freche Komödie nach dem gleichnam
@@ -10632,7 +10820,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anouk
 DTSTART;TZID=Europe/Berlin:20270307T160000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:a1065807-e70f-46e9-9753-ab115dd28ae2@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Das Kindermusical Nach den gleichnamigen Kinderbuch-Bestseller
@@ -10649,7 +10837,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A pinch of salt
 DTSTART;TZID=Europe/Berlin:20270309T090000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:7ffb15f7-a9d4-4cc3-9065-8d923e0f4527@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Für die Unterstufe Von Peter Griffith 11\,– € Erwachsene 
@@ -10717,7 +10905,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Light fingers
 DTSTART;TZID=Europe/Berlin:20270309T113000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:9c12c5c4-d54a-42f9-939c-19f6eeaee989@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Für die Mittelstufe Von Peter Griffith 11\,– € Erwachsene
@@ -10732,7 +10920,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Macbeth
 DTSTART;TZID=Europe/Berlin:20270309T140000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:cc847378-b7ea-4d15-89db-350f3b4d63a4@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Für die Oberstufe Neue Adaption des Stücks von William Shake
@@ -10778,9 +10966,9 @@ BEGIN:VEVENT
 SUMMARY:Erhardt & Alexander
 DTSTART;TZID=Europe/Berlin:20270311T200000
 DTEND;TZID=Europe/Berlin:20270311T223000
-DTSTAMP:20261209T163513Z
+DTSTAMP:20261220T091827Z
 UID:1724eefb-515d-4666-8cc0-a1a6ee1aa859@trsdn.github.io
-SEQUENCE:4
+SEQUENCE:5
 DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, den 11.03.2027 um 2
  0:00 Uhr Erhardt & Alexander Eine Show zu Ehren von Heinz Erhardt & Peter 
  Alexander Unvergessene Hits und Gedichte am laufenden Band Sie waren die S
@@ -10808,18 +10996,18 @@ DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, den 11.03.2027 um 2
  ten und Auszubildende bis 27 Jahre erhalten gegen Vorlage des entsprechend
  en Ausweises eine Ermäßigung. Rollstuhlfahrer bitte anmelden! Diese Plä
  tze können nur über das Servicebüro direkt gebucht werden!
-LAST-MODIFIED:20261122T111746Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-03-11-ErhardtundA
  lexander.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Erhardt & Alexander
 DTSTART;TZID=Europe/Berlin:20270311T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:3055074d-e917-4504-8939-807d31eaa580@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine Show zu Ehren von Heinz Erhardt & Peter Alexander Unverge
@@ -10876,7 +11064,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Orgelentdeckertag für Kinder
 DTSTART;TZID=Europe/Berlin:20270313T100000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:cb1b51db-10c0-4c1a-b6a5-2d19e9f111ee@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Einen Tag lang kannst du mit uns die Orgel entdecken. Wir erku
@@ -10915,7 +11103,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270315T150000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:57a7d7f7-9c3f-46f8-94c8-bf1633996c2f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -10930,7 +11118,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kreativwerkstatt Osterbasteln für Kinder
 DTSTART;TZID=Europe/Berlin:20270316T163000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:8b439e81-2bbb-4069-ab72-cf363c05a917@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Am 16. März 2027 wird’s bunt!Von 16:30bis 18:30 Uhr laden w
@@ -10976,7 +11164,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Das Geheimnis des roten Katers
 DTSTART;TZID=Europe/Berlin:20270317T160000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:c9db6979-42d1-4c85-b144-23036e5e5704@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zauberhaftes Abenteuer voller Überraschungen\, frei nach dem 
@@ -10992,7 +11180,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KIP-Frühjahrsausstellung 2027
 DTSTART;TZID=Europe/Berlin:20270318T180000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:6efacd1b-7835-435d-9735-cf90267486a7@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vernissage Die Künstlervereinigung KiP - Kunst im Peiner Land
@@ -11008,7 +11196,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mord im Schützenverein
 DTSTART;TZID=Europe/Berlin:20270319T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:9deaba2d-59f5-4136-b6d0-858e118ab6c5@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie mit Musik von David Gieselmann Rheinisches Landesthea
@@ -11112,7 +11300,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:K-POP LIVE!
 DTSTART;TZID=Europe/Berlin:20270407T180000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:4cd96964-1136-48f1-bb3c-493794f84155@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Die Hits. Die Moves. Die Show. Das K-Pop-Erlebnis\, auf das al
@@ -11127,7 +11315,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der eingebildete Kranke
 DTSTART;TZID=Europe/Berlin:20270408T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:10cbcf0f-5e89-46f7-b5a8-ac324554ffef@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Molière Komödie am Altstadtmarkt\, Braunschweig
@@ -11221,7 +11409,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Christoph Reuter
 DTSTART;TZID=Europe/Berlin:20270415T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:a75f96c8-7614-43c0-94c6-06c90cdda910@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Alle sind musikalisch! (Ausser manche) Die Regie führten unte
@@ -11238,9 +11426,9 @@ BEGIN:VEVENT
 SUMMARY:Herr Hase und Frau Bär
 DTSTART;TZID=Europe/Berlin:20270417T143000
 DTEND;TZID=Europe/Berlin:20270417T153000
-DTSTAMP:20261209T163513Z
+DTSTAMP:20261220T091827Z
 UID:13aaafa8-f8c7-4911-84ba-7d5e1a0a6bd3@trsdn.github.io
-SEQUENCE:6
+SEQUENCE:7
 DESCRIPTION:Ruheraum des P3 Samstag\, den 17.04.2027 um 14:30 Uhr Herr Has
  e und Frau Bär Eine humorvolle Geschichte über eine außergewöhnliche H
  ausgemeinschaft Nach dem Bilderbuch von Christa Kempter & Frauke Weldin Wo
@@ -11256,18 +11444,18 @@ DESCRIPTION:Ruheraum des P3 Samstag\, den 17.04.2027 um 14:30 Uhr Herr Has
  Besucher können vor und nach der Aufführung den ganzen Tag im P3 kostenl
  os baden. Gäste\, die nur zur Theateraufführung kommen wollen\, bringen 
  sich bitte Badeschuhe mit.
-LAST-MODIFIED:20261122T111746Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:P3 - Sport\, Spaß &amp\; Wellness\, Neustadtmühlendamm 11\, 312
  26 Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-04-17-HerrHaseund
  FrauBaer.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Herr Hase und Frau Bär
 DTSTART;TZID=Europe/Berlin:20270417T143000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:ffa42789-3174-4ab5-979d-401c209a8418@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine humorvolle Geschichte über eine außergewöhnliche Hausg
@@ -11283,7 +11471,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Die Schöne und das Biest - das Musical
 DTSTART;TZID=Europe/Berlin:20270417T150000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:7b33103d-b975-41c8-9371-130f9661d94c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Familienmusical ab 28\,- €
@@ -11315,7 +11503,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270419T150000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:7a3342b2-367b-424b-8f68-9b8fd2bcd94a@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -11330,7 +11518,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Yes\, we camp!
 DTSTART;TZID=Europe/Berlin:20270420T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:05f295a8-3e9a-4f3a-a231-bcbedca3ed8f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein Nachspiel von René Heinersdorff mit Willi Thomczyck\, Ant
@@ -11347,9 +11535,9 @@ BEGIN:VEVENT
 SUMMARY:Yes\, we camp!
 DTSTART;TZID=Europe/Berlin:20270420T200000
 DTEND;TZID=Europe/Berlin:20270420T223000
-DTSTAMP:20261209T163513Z
+DTSTAMP:20261220T091827Z
 UID:8fe9297f-877d-48b4-a82a-0b5152e3920b@trsdn.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Stadttheater Peiner Festsäle Dienstag\, den 20.04.2027 um 20:
  00 Uhr Yes\, we camp! Ein Nachspiel von René Heinersdorff mit Willi Thomc
  zyck\, Antje Lewald\, Dana Golombeck und René Heinersdorff Landesbühne R
@@ -11374,11 +11562,11 @@ DESCRIPTION:Stadttheater Peiner Festsäle Dienstag\, den 20.04.2027 um 20:
  d Auszubildende bis 27 Jahre erhalten gegen Vorlage des entsprechenden Aus
  weises eine Ermäßigung. Rollstuhlfahrer bitte anmelden! Diese Plätze k
  önnen nur über das Servicebüro direkt gebucht werden!
-LAST-MODIFIED:20261122T111746Z
+LAST-MODIFIED:20261220T091827Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-04-20-Yeswecamp.p
  hp
 END:VEVENT
@@ -11450,7 +11638,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Justitia geht schlafen
 DTSTART;TZID=Europe/Berlin:20270430T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:45bdaaa0-334c-4108-93d2-dc57c727441c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Briefe aus der Unwirklichkeit von Bettina Wilts und Stefan Hon
@@ -11466,7 +11654,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Justitia geht schlafen - Zusatztermin
 DTSTART;TZID=Europe/Berlin:20270502T180000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:52fa5e2a-36dd-435d-97f2-a7d7143e1a54@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Briefe aus der Unwirklichkeit von Bettina Wilts und Stefan Hon
@@ -11563,7 +11751,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Harold und Maude
 DTSTART;TZID=Europe/Berlin:20270513T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:ad3a8146-b2ff-4c51-8313-26e796f9b640@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Nach dem Film von Hal Ashby und dem Drehbuch von Colin Higgins
@@ -11579,7 +11767,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270518T150000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:7dba70ec-b414-4750-853e-997628f0f887@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -11590,6 +11778,32 @@ ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
 STATUS:CONFIRMED
 URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-Blutspende
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Offene Pforte Landkreis Peine - Garten Heineke
+DTSTART;TZID=Europe/Berlin:20270523T110000
+DTEND;TZID=Europe/Berlin:20270523T170000
+DTSTAMP:20261220T091827Z
+UID:2da105df-b645-49b0-9889-8c8b958f3c59@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Im Vorgarten dominiert eine Holzterrasse mit einem natürliche
+ n Blätterdach von vier Dachplatanen\, umrahmt von Gräsern und Lavendel u
+ nd vielen Insektenfreundlichen Stauden. Der 2016 liebevoll angelegte Garte
+ n mit vielen Frühblühern\, verschiedensten Bienenstauden\, großblättri
+ gen Magnolien\, Gehölzen und vielen Hortensien lädt zum Verweilen ein. I
+ m Sommer verbreiten beeindruckende gefüllte Lilien ihren Duft. Ein kleine
+ r Teich mit fleischfressenden Pflanzen\, angrenzendem Mammutblatt und wint
+ erharten Bananen befindet sich im hinteren Teil des Gartens. Ein besondere
+ s Highlight\, sind die tropischen Pflanzen mit beeindruckenden Blättern\,
+  die im Sommer prachtvoll einen Teil des Gartens einnehmen. Neu sind ein B
+ ienenbaum\, angrenzender Totholzecke und Nistkästen für Fledermäuse.
+LAST-MODIFIED:20261220T091827Z
+LOCATION:Garten Heineke\, Herderstr. 17\, 31241 Ilsede
+ORGANIZER;CN="Garten Heineke":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/d1i-item-page/offene-pforte-landkreis-pei
+ ne-garten-heineke-101205862/?tx_toujoudestinationoneintegration_item%5Btyp
+ e%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Treffpunkt: Kiosk
@@ -11628,7 +11842,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Treffpunkt: Kiosk
 DTSTART;TZID=Europe/Berlin:20270528T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:4c0e5dbd-f70b-4aa4-8890-f0cca4a59d4e@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Lieder und Erlebnisse rund um das Leben Landestheater Detmold 
@@ -11696,7 +11910,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Come together
 DTSTART;TZID=Europe/Berlin:20270604T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:f1032623-9c50-47dc-baab-a3c988cb8f4d@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein humoristisches Plädoyer von und mit Stephan Schad Ensembl
@@ -11734,7 +11948,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KinderCamp für Kinder von 6 bis 12 Jahren
 DTSTART;TZID=Europe/Berlin:20270605T100000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:ddae1224-ad01-4126-b233-15e6cb2421b2@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Packt die Schlafsäcke ein – wir starten ins Kindercamp! Ein
@@ -11841,7 +12055,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dancing Queens
 DTSTART;TZID=Europe/Berlin:20270612T200000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:55f5bccb-2427-4962-9db6-c433799df363@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Kate Fletcher mit den schönsten Songs von ABBA u
@@ -11901,9 +12115,35 @@ STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-06-19.php
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Offene Pforte Landkreis Peine - Garten Heineke
+DTSTART;TZID=Europe/Berlin:20270620T110000
+DTEND;TZID=Europe/Berlin:20270620T170000
+DTSTAMP:20261220T091827Z
+UID:e318738c-ee8c-42ae-b7e8-b9a8f619d7ab@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Im Vorgarten dominiert eine Holzterrasse mit einem natürliche
+ n Blätterdach von vier Dachplatanen\, umrahmt von Gräsern und Lavendel u
+ nd vielen Insektenfreundlichen Stauden. Der 2016 liebevoll angelegte Garte
+ n mit vielen Frühblühern\, verschiedensten Bienenstauden\, großblättri
+ gen Magnolien\, Gehölzen und vielen Hortensien lädt zum Verweilen ein. I
+ m Sommer verbreiten beeindruckende gefüllte Lilien ihren Duft. Ein kleine
+ r Teich mit fleischfressenden Pflanzen\, angrenzendem Mammutblatt und wint
+ erharten Bananen befindet sich im hinteren Teil des Gartens. Ein besondere
+ s Highlight\, sind die tropischen Pflanzen mit beeindruckenden Blättern\,
+  die im Sommer prachtvoll einen Teil des Gartens einnehmen. Neu sind ein B
+ ienenbaum\, angrenzender Totholzecke und Nistkästen für Fledermäuse.
+LAST-MODIFIED:20261220T091827Z
+LOCATION:Garten Heineke\, Herderstr. 17\, 31241 Ilsede
+ORGANIZER;CN="Garten Heineke":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/d1i-item-page/offene-pforte-landkreis-pei
+ ne-garten-heineke-101205862/?tx_toujoudestinationoneintegration_item%5Btyp
+ e%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270621T150000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:b5536c74-706e-4965-8594-1d38a3bd8eca@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -11916,9 +12156,35 @@ URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-Blutspende
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Offene Pforte Landkreis Peine - Garten Heineke
+DTSTART;TZID=Europe/Berlin:20270704T110000
+DTEND;TZID=Europe/Berlin:20270704T170000
+DTSTAMP:20261220T091827Z
+UID:fbc321fb-3c59-442c-bd90-d75488449b86@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Im Vorgarten dominiert eine Holzterrasse mit einem natürliche
+ n Blätterdach von vier Dachplatanen\, umrahmt von Gräsern und Lavendel u
+ nd vielen Insektenfreundlichen Stauden. Der 2016 liebevoll angelegte Garte
+ n mit vielen Frühblühern\, verschiedensten Bienenstauden\, großblättri
+ gen Magnolien\, Gehölzen und vielen Hortensien lädt zum Verweilen ein. I
+ m Sommer verbreiten beeindruckende gefüllte Lilien ihren Duft. Ein kleine
+ r Teich mit fleischfressenden Pflanzen\, angrenzendem Mammutblatt und wint
+ erharten Bananen befindet sich im hinteren Teil des Gartens. Ein besondere
+ s Highlight\, sind die tropischen Pflanzen mit beeindruckenden Blättern\,
+  die im Sommer prachtvoll einen Teil des Gartens einnehmen. Neu sind ein B
+ ienenbaum\, angrenzender Totholzecke und Nistkästen für Fledermäuse.
+LAST-MODIFIED:20261220T091827Z
+LOCATION:Garten Heineke\, Herderstr. 17\, 31241 Ilsede
+ORGANIZER;CN="Garten Heineke":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/d1i-item-page/offene-pforte-landkreis-pei
+ ne-garten-heineke-101205862/?tx_toujoudestinationoneintegration_item%5Btyp
+ e%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270719T150000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:d6a8428b-baa2-4b56-a0f5-2e95964328e3@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -11931,9 +12197,35 @@ URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-Blutspende
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Offene Pforte Landkreis Peine - Garten Heineke
+DTSTART;TZID=Europe/Berlin:20270815T110000
+DTEND;TZID=Europe/Berlin:20270815T170000
+DTSTAMP:20261220T091827Z
+UID:9bf5a5be-368a-4635-9d6f-3602b76eca66@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Im Vorgarten dominiert eine Holzterrasse mit einem natürliche
+ n Blätterdach von vier Dachplatanen\, umrahmt von Gräsern und Lavendel u
+ nd vielen Insektenfreundlichen Stauden. Der 2016 liebevoll angelegte Garte
+ n mit vielen Frühblühern\, verschiedensten Bienenstauden\, großblättri
+ gen Magnolien\, Gehölzen und vielen Hortensien lädt zum Verweilen ein. I
+ m Sommer verbreiten beeindruckende gefüllte Lilien ihren Duft. Ein kleine
+ r Teich mit fleischfressenden Pflanzen\, angrenzendem Mammutblatt und wint
+ erharten Bananen befindet sich im hinteren Teil des Gartens. Ein besondere
+ s Highlight\, sind die tropischen Pflanzen mit beeindruckenden Blättern\,
+  die im Sommer prachtvoll einen Teil des Gartens einnehmen. Neu sind ein B
+ ienenbaum\, angrenzender Totholzecke und Nistkästen für Fledermäuse.
+LAST-MODIFIED:20261220T091827Z
+LOCATION:Garten Heineke\, Herderstr. 17\, 31241 Ilsede
+ORGANIZER;CN="Garten Heineke":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/d1i-item-page/offene-pforte-landkreis-pei
+ ne-garten-heineke-101205862/?tx_toujoudestinationoneintegration_item%5Btyp
+ e%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270816T150000
-DTSTAMP:20261219T090917Z
+DTSTAMP:20261220T091844Z
 UID:eea3d669-a631-4991-b2fc-3d7060f44851@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -12088,7 +12380,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kinderkirchenübernachtung für Kinder von 6 bis 12 Jahren
 DTSTART;TZID=Europe/Berlin:20270918T170000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:b545bc9f-1773-493e-bf7d-6e611678d34d@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Eine Nacht in der Kirche? Na klar! Bei unserer Kirchenübernac
@@ -12104,7 +12396,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Babysitter*innenkurs für Teenager und Jugendliche ab 12 Jahren
 DTSTART;TZID=Europe/Berlin:20271002T100000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:a9d42dff-3ee6-4800-ad99-024a3978f6d7@trsdn.github.io
 SEQUENCE:4
 DESCRIPTION:Was brauchen Kinder in welcher Entwicklungsstufe? Wie kannst d
@@ -12139,7 +12431,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kreativwerkstatt Herbstbasteln für Kinder
 DTSTART;TZID=Europe/Berlin:20271007T163000
-DTSTAMP:20261219T090933Z
+DTSTAMP:20261220T091900Z
 UID:49c48682-06a3-4be9-808a-2d9c237e56e8@trsdn.github.io
 SEQUENCE:2
 DESCRIPTION:Beim Herbstbasteln lassen wir es richtig bunt werden! Gemeinsa
