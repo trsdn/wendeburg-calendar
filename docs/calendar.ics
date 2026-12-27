@@ -188,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Volksfest in Zweidorf
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260817
-DTSTAMP:20261226T095334Z
+DTSTAMP:20261227T101340Z
 UID:01dc5eeb-1885-486d-8478-de6f813f76ae@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:...immer im August Termin für 2026: 14.-16.August 2026
@@ -3297,7 +3297,7 @@ BEGIN:VEVENT
 SUMMARY:Drachenfest
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-DTSTAMP:20261226T095334Z
+DTSTAMP:20261227T101340Z
 UID:3ffda05b-b566-4ba0-aae7-565edfa35799@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:...immer am vorletzten Sonntag im Oktober Termin für 2024: 18
@@ -5629,18 +5629,6 @@ URL:https://www.kirche-wendeburg.de/aktuell/gottesdienste/details-gottesdi
  enste/195762/detail
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ewigkeitssonntag auf dem Friedhof
-DTSTART;TZID=Europe/Berlin:20261122T110000
-DTSTAMP:20261201T205915Z
-UID:38ce7b65-1d84-4968-b089-6a628b835c57@trsdn.github.io
-SEQUENCE:0
-LAST-MODIFIED:20261027T085802Z
-LOCATION:St. Georg\, Bortfeld
-ORGANIZER;CN="Kirchengemeinde Bortfeld":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
-URL:https://www.kirche-bortfeld.de/aktuell/gottesdienste-in-bortfeld
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Andacht Friedhofsandacht Ewigkeitssonntag Zweidorf
 DTSTART;TZID=Europe/Berlin:20261122T120000
 DTSTAMP:20261205T115350Z
@@ -6585,9 +6573,9 @@ BEGIN:VEVENT
 SUMMARY:Es war die Lerche
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261217T094456Z
+DTSTAMP:20261227T101308Z
 UID:4d306598-c5ed-4b65-b94d-7b5351557048@trsdn.github.io
-SEQUENCE:3
+SEQUENCE:4
 DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, den 10.12.2026 um 2
  0:00 Uhr Es war die Lerche Komödie von Ephraim Kishon Neues Globe Theater
   Gefördert durch die Augustin-Stiftung Der ursprünglich aus Ungarn stamm
@@ -6614,11 +6602,11 @@ DESCRIPTION:Stadttheater Peiner Festsäle Donnerstag\, den 10.12.2026 um 2
  orlage des entsprechenden Ausweises eine Ermäßigung. Rollstuhlfahrer bit
  te anmelden! Diese Plätze können nur über das Servicebüro direkt gebuc
  ht werden!
-LAST-MODIFIED:20261213T173414Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Kulturring Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2026-12-10-EswardieLer
  che.php
 END:VEVENT
@@ -6796,9 +6784,9 @@ SUMMARY:DON’T CARE! – Das Comeback geht weiter - 12.12.2026 Garage Pei
  ne
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261218T093122Z
+DTSTAMP:20261227T101308Z
 UID:aae519be-9b77-415c-baf2-1c7a09c16f01@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:DON’T CARE! – Das Comeback geht weiter Braunschweiger Band
   spielt gemeinsam mit Kommando P. in der Garage Peine. Nach fast 30 Jahren
   Pause sind DON’T CARE! zurück. Mit ihrem Comeback-Konzert im Braunschw
@@ -6828,10 +6816,10 @@ DESCRIPTION:DON’T CARE! – Das Comeback geht weiter Braunschweiger Band
  er Bands\, unterschiedliche musikalische Ansätze und gemeinsame Wurzeln i
  n der Independent- und Rockszene: Ein Konzertabend\, der Vergangenheit und
   Gegenwart miteinander verbindet.
-LAST-MODIFIED:20261218T093122Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Garage Peine\, Pulverturmwall 68\, 31224 Peine
 ORGANIZER;CN="Garage Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/DON-T-CARE-Das-Comebac
  k-geht-weiter-12-12-2026-Garage-Peine.php
 END:VEVENT
@@ -7985,7 +7973,7 @@ BEGIN:VEVENT
 SUMMARY:Von wegen Stille Nacht
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261226T095307Z
+DTSTAMP:20261227T101308Z
 UID:95d241fa-ef86-441d-8503-a0ce1f33e9a3@trsdn.github.io
 SEQUENCE:6
 DESCRIPTION:Stadttheater Peiner Festsäle Montag\, den 21.12.2026 um 20:00
@@ -8082,15 +8070,15 @@ BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20261221T150000
 DTEND;TZID=Europe/Berlin:20261221T190000
-DTSTAMP:20261218T093122Z
+DTSTAMP:20261227T101308Z
 UID:20daba2b-3968-49fa-9948-fb612c18448d@trsdn.github.io
-SEQUENCE:6
+SEQUENCE:7
 DESCRIPTION:Blutspender retten Leben! Bist du dabei?
-LAST-MODIFIED:20261130T133246Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
 ORGANIZER;CN="DRK Blutspendedienste NSTOP gGmbH der Landesvebände des DRK
  ":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/Blutspende-2026.php
 END:VEVENT
 BEGIN:VEVENT
@@ -8199,16 +8187,16 @@ BEGIN:VEVENT
 SUMMARY:Schach für Kinder und Jugendliche
 DTSTART;TZID=Europe/Berlin:20261222T160000
 DTEND;TZID=Europe/Berlin:20261222T200000
-DTSTAMP:20261216T141841Z
+DTSTAMP:20261227T101308Z
 UID:687afa8a-a2a0-44b0-bd07-d253e44ef665@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Mitglieder des Peiner Schachvereins geben Tipps zum königlich
  en Spiel! Freies Spiel mit Freunden und gleichgesinnten am Schachbrett. We
  r Lust hat kommt einfach spontan vorbei. Alter: 6 - 27 Jahre
-LAST-MODIFIED:20261216T141841Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Töpfers Mühle\, Wallstraße 58\, 31224 Peine
 ORGANIZER;CN="Stadtjugendpflege Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/Schach-fuer-Kinder-und
  -Jugendliche.php
 END:VEVENT
@@ -8491,7 +8479,7 @@ BEGIN:VEVENT
 SUMMARY:Treffen AG nachhaltiges Wendeburg
 DTSTART;TZID=Europe/Berlin:20261229T190000
 DTEND;TZID=Europe/Berlin:20261229T210000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:7d7c36e4-fd34-4c6c-be9a-6b22573da949@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Jeden letzten Dienstag im Monat trifft sich die AG um über di
@@ -8505,7 +8493,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jahresschlussgottesdienst mit Abendmahl
 DTSTART;TZID=Europe/Berlin:20261231T164500
-DTSTAMP:20261226T095336Z
+DTSTAMP:20261227T101342Z
 UID:676c1bd7-eedf-4d43-89fc-a61bd6ce8d5d@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261225T102640Z
@@ -8519,7 +8507,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEST OF VARIETÉ
 DTSTART;TZID=Europe/Berlin:20261231T170000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:60bba9ef-ef19-430d-8b32-5ce4ec00741c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:by Maik M. Paulsen Eine Produktion von Paulsen & Consorten
@@ -8568,7 +8556,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jahresschlussgottesdienst mit Abendmahl
 DTSTART;TZID=Europe/Berlin:20261231T180000
-DTSTAMP:20261226T095336Z
+DTSTAMP:20261227T101342Z
 UID:bee73ea0-3d6d-4913-84cd-4991075c1b9b@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261225T102640Z
@@ -8582,7 +8570,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jahresschlussgottesdienst mit Abendmahl
 DTSTART;TZID=Europe/Berlin:20261231T180000
-DTSTAMP:20261226T095336Z
+DTSTAMP:20261227T101342Z
 UID:efd744fe-224d-4def-a011-bc8683a7e0fc@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261225T102640Z
@@ -8756,7 +8744,7 @@ BEGIN:VEVENT
 SUMMARY:Elterncafé
 DTSTART;TZID=Europe/Berlin:20270106T143000
 DTEND;TZID=Europe/Berlin:20270106T160000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:b41d1254-1701-41cd-ac40-5cad4ced4de8@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261125T124810Z
@@ -8770,7 +8758,7 @@ BEGIN:VEVENT
 SUMMARY:DRK Blutspende
 DTSTART;TZID=Europe/Berlin:20270106T160000
 DTEND;TZID=Europe/Berlin:20270106T193000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:13500950-8982-4415-bb21-22dfb5f50ba8@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115217Z
@@ -8782,7 +8770,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst
 DTSTART;TZID=Europe/Berlin:20270106T180000
-DTSTAMP:20261226T095336Z
+DTSTAMP:20261227T101342Z
 UID:754f7b1b-c0c8-46df-8e6d-00ab311fc8c0@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261225T102640Z
@@ -8796,9 +8784,9 @@ BEGIN:VEVENT
 SUMMARY:Multivisionsshow "Gärten der Welt"
 DTSTART;TZID=Europe/Berlin:20270106T200000
 DTEND;TZID=Europe/Berlin:20270106T220000
-DTSTAMP:20261219T090859Z
+DTSTAMP:20261227T101308Z
 UID:40c48b42-a153-4aea-ac2e-9504693d122e@trsdn.github.io
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Gärten sind mehr als die Summe ihrer Pflanzen. Sie erzählen 
  von Menschen\, Kulturen und Landschaften – und überall auf der Welt ent
  stehen daraus ganz eigene Gartenwelten. Der Reisefotograf Matthias Hanke h
@@ -8818,17 +8806,17 @@ DESCRIPTION:Gärten sind mehr als die Summe ihrer Pflanzen. Sie erzählen
   Kultur ihrer jeweiligen Region geprägt sind. Lassen Sie sich mitnehmen a
  uf eine abwechslungsreiche Bilderreise zu überraschenden Einblicken in di
  e Gärten dieser Welt.
-LAST-MODIFIED:20261219T090859Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
 ORGANIZER;CN="Matthias Hanke":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-01-06-Gaerten-der
  -Welt.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Multivisionsshow "Gärten der Welt"
 DTSTART;TZID=Europe/Berlin:20270106T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:59b35d3e-82c6-43b9-8954-c1dbf8890197@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine digitale Live-Reportage von Matthias Hanke Gärten sind m
@@ -8905,7 +8893,7 @@ BEGIN:VEVENT
 SUMMARY:Infovortrag Konzentrationstraining
 DTSTART;TZID=Europe/Berlin:20270108T170000
 DTEND;TZID=Europe/Berlin:20270108T180000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:937e144e-70c1-427f-b8b1-81f519e87add@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Der kostenlose Infovortrag über die body'n brain Methode rich
@@ -8972,7 +8960,7 @@ BEGIN:VEVENT
 SUMMARY:Anglühen
 DTSTART;TZID=Europe/Berlin:20270109T140000
 DTEND;TZID=Europe/Berlin:20270109T220000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:6d1a0b27-afc0-4d68-ac49-6a008f937509@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zum Beginn des neuen Jahres laden wir zu einem gemütlichen Be
@@ -8995,7 +8983,7 @@ BEGIN:VEVENT
 SUMMARY:Jahreshauptversammlung
 DTSTART;TZID=Europe/Berlin:20270109T180000
 DTEND;TZID=Europe/Berlin:20270109T235900
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:3a614652-024e-4e06-a43d-0d039b23ba79@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261203T020755Z
@@ -9003,6 +8991,18 @@ LOCATION:Mehrzweckhalle Meerdorf\, Opferstraße 19\, 38176 Wendeburg
 STATUS:CONFIRMED
 URL:https://www.wendeburg.de/veranstaltungen/veranstaltung/jahreshauptvers
  ammlung-900001427-26610.ical
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gottesdienst
+DTSTART;TZID=Europe/Berlin:20270110T093000
+DTSTAMP:20261227T101343Z
+UID:38ce7b65-1d84-4968-b089-6a628b835c57@trsdn.github.io
+SEQUENCE:1
+LAST-MODIFIED:20261227T101343Z
+LOCATION:St. Georg\, Bortfeld
+ORGANIZER;CN="Kirchengemeinde Bortfeld":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.kirche-bortfeld.de/aktuell/gottesdienste-in-bortfeld
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
@@ -9036,7 +9036,7 @@ BEGIN:VEVENT
 SUMMARY:Monatsversammlung Theaterkreis Bortfeld e.V.
 DTSTART;TZID=Europe/Berlin:20270110T193000
 DTEND;TZID=Europe/Berlin:20270110T203000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:d7ae9f0c-1c17-4468-8275-042e7285aadf@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Monatliche Versammlung für alle Mitglieder und Interessenten 
@@ -9049,7 +9049,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Denkmalstag in Wendezelle
 DTSTART;TZID=Europe/Berlin:20270112T180000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:0a08d79f-a1d2-4fc7-a689-a39f0288d8a8@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Berichtet wird aus der Geschichte des Ortes.
@@ -9168,7 +9168,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hey Süße\, hast du heute noch Zeit?
 DTSTART;TZID=Europe/Berlin:20270114T180000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:ba066263-75e6-4cb6-876a-d0d33146056d@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Live Performance von und mit Lina Louise Spiegel Erfahrungen b
@@ -9210,7 +9210,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Achtsam morden durch bewusste Ernährung
 DTSTART;TZID=Europe/Berlin:20270114T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:42cbb797-f31e-4f2e-9e76-14393ad4ba34@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Krimikomödie nach Band 5 der Bestseller-Reihe von Karsten Dus
@@ -9434,7 +9434,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Neujahrskonzert
 DTSTART;TZID=Europe/Berlin:20270116T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:dda53ee1-ddcc-4831-aa00-da6389553b92@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:und jetzt alle ! Theater für Niedersachsen Das einzigartige K
@@ -9478,7 +9478,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimifrühstück #1 und #2
 DTSTART;TZID=Europe/Berlin:20270117T110000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:88d6dc6f-a41c-487a-8add-2fa43339d90b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Sparkassen-Krimitage Tickets Frühstück: 17\,- | Tickets Lesu
@@ -9514,9 +9514,21 @@ URL:https://www.peine.de/de/veranstaltungen/termine/2027-01-17-Krimifruehs
  tueck1.php
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Friedensgebet
+DTSTART;TZID=Europe/Berlin:20270117T190000
+DTSTAMP:20261227T101343Z
+UID:38fe8187-4e6a-4a95-a82f-e6ccb0c3b3ae@trsdn.github.io
+SEQUENCE:0
+LAST-MODIFIED:20261227T101343Z
+LOCATION:St. Georg\, Bortfeld
+ORGANIZER;CN="Kirchengemeinde Bortfeld":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.kirche-bortfeld.de/aktuell/gottesdienste-in-bortfeld
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270119T150000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:fdc1d627-1a19-4922-8e1e-abf123d7e4b9@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -9531,7 +9543,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimi-Quiz
 DTSTART;TZID=Europe/Berlin:20270119T190000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:0b22e150-42c6-45af-9782-79fba3654c58@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Mit Rateteams und Moderation kostenfrei mit Anmeldung
@@ -9592,9 +9604,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270121T110000
 DTEND;TZID=Europe/Berlin:20270121T170000
-DTSTAMP:20261219T090859Z
+DTSTAMP:20261227T101308Z
 UID:6dfc1cbb-f758-47f1-81ac-acf79b040257@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9606,11 +9618,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261219T090859Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP – Kunst im Peiner Land e.V.":mailto:noreply@trsdn.gith
  ub.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/KiP-Ausstellung-unter-
  dem-Titel-Komm-rein-s-schoen-hier-20270121.php
 END:VEVENT
@@ -9647,7 +9659,7 @@ SUMMARY:Webinar: "Reizvoll statt reizbar – alles spüren und trotzdem en
  tspannt bleiben"
 DTSTART;TZID=Europe/Berlin:20270121T180000
 DTEND;TZID=Europe/Berlin:20270121T190000
-DTSTAMP:20261225T102610Z
+DTSTAMP:20261227T101308Z
 UID:08e41f6e-4b3d-40fd-b783-23dbf68bc02f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Wie oft nehmen wir uns vor\, gelassener zu bleiben – und dan
@@ -9713,7 +9725,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tina Häussermann
 DTSTART;TZID=Europe/Berlin:20270121T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:b26c25d4-6eea-4b48-9905-37934273a850@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Happy Konfetti Die Kabarettistin und Comedienne Tina Häusserm
@@ -9761,9 +9773,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270122T110000
 DTEND;TZID=Europe/Berlin:20270122T170000
-DTSTAMP:20261219T090859Z
+DTSTAMP:20261227T101308Z
 UID:c08f42cd-4f19-42e3-a8c8-96378bfc1abc@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9775,11 +9787,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261219T090859Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP – Kunst im Peiner Land e.V.":mailto:noreply@trsdn.gith
  ub.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/KiP-Ausstellung-unter-
  dem-Titel-Komm-rein-s-schoen-hier-20270122.php
 END:VEVENT
@@ -9821,7 +9833,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Konrad oder das Kind aus der Konservenbüchse
 DTSTART;TZID=Europe/Berlin:20270122T160000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:ef13a3ab-2fb9-4e84-9af9-39089cfdfeca@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:von Christine Nöstlinger Sprechwerk Hamburg | Regie und Textf
@@ -9860,9 +9872,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270123T110000
 DTEND;TZID=Europe/Berlin:20270123T170000
-DTSTAMP:20261219T090859Z
+DTSTAMP:20261227T101308Z
 UID:46cc0699-d263-4ec3-ade8-1e0fc8aca6a1@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9874,11 +9886,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261219T090859Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP – Kunst im Peiner Land e.V.":mailto:noreply@trsdn.gith
  ub.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/KiP-Ausstellung-unter-
  dem-Titel-Komm-rein-s-schoen-hier-20270123.php
 END:VEVENT
@@ -9994,7 +10006,7 @@ BEGIN:VEVENT
 SUMMARY:Literarischer Abend
 DTSTART;TZID=Europe/Berlin:20270124T163000
 DTEND;TZID=Europe/Berlin:20270124T190000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:9ebd6b5f-fedd-4788-8a67-665f9df52134@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein Dichterportrait\nSchon im Februar 2026 begeisterte der bek
@@ -10026,7 +10038,7 @@ SUMMARY:Literarischer Abend -  Frank Suchland liest JOACHIM RINGELNATZ: "M
  ein richtiges Herz. Das ist anderwärts!"
 DTSTART;TZID=Europe/Berlin:20270124T170000
 DTEND;TZID=Europe/Berlin:20270124T190000
-DTSTAMP:20261226T095307Z
+DTSTAMP:20261227T101308Z
 UID:84c5abbd-891c-4aa4-868c-4baf12350973@trsdn.github.io
 SEQUENCE:2
 DESCRIPTION:Ein Dichterportrait. Der Abend zeichnet ein lebendiges Porträ
@@ -10050,7 +10062,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sitzung des Ausschusses für Jugend\, Kultur und Sport
 DTSTART;TZID=Europe/Berlin:20270125T180000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:46afa4db-f809-433d-83c3-7f070727f11c@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261210T180239Z
@@ -10062,7 +10074,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sitzung des Bevölkerungsschutzausschusses
 DTSTART;TZID=Europe/Berlin:20270126T180000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:affc30e3-3324-48ec-949b-71cfbac542ed@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261210T180239Z
@@ -10075,7 +10087,7 @@ BEGIN:VEVENT
 SUMMARY:Treffen AG nachhaltiges Wendeburg
 DTSTART;TZID=Europe/Berlin:20270126T190000
 DTEND;TZID=Europe/Berlin:20270126T210000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:1a5b58a5-1620-4843-851a-5a7f882097a4@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Jeden letzten Dienstag im Monat trifft sich die AG um über di
@@ -10089,7 +10101,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Norwegen & Schweden
 DTSTART;TZID=Europe/Berlin:20270126T193000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:639f6878-8f55-4667-9d2f-94cc455ee616@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Multivisionsshow von Reinhard Pantke Über 4.000 km per Fahrra
@@ -10137,7 +10149,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Auf Harz und Nieren
 DTSTART;TZID=Europe/Berlin:20270127T190000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:65d117be-8227-4169-950d-f531840ff5bc@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Krimi-Lesung von Autor Roland Lange 12\,- €
@@ -10153,7 +10165,7 @@ SUMMARY:Jahreshauptversammlung der Schweineweideinteressentschaft Wendezel
  le
 DTSTART;TZID=Europe/Berlin:20270127T190000
 DTEND;TZID=Europe/Berlin:20270127T210000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:3e9b2f5d-5021-4058-98d5-e54179b0847d@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261214T190427Z
@@ -10167,7 +10179,7 @@ BEGIN:VEVENT
 SUMMARY:Falco Spitz: „NIMBUS  - Glaub doch\, was ich will“
 DTSTART;TZID=Europe/Berlin:20270127T193000
 DTEND;TZID=Europe/Berlin:20270127T220000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:29fa96f8-27f2-457b-9f01-b28658bd2438@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Comedy Mentalist aus Bielefeld\, nennt sich „Hellseher des J
@@ -10184,7 +10196,7 @@ SUMMARY:Experten-Talk: "Werte hängen an der Wand. Und dann? Wie Klarheit
  in der Führung zum Wirtschaftsfaktor wird"
 DTSTART;TZID=Europe/Berlin:20270128T090000
 DTEND;TZID=Europe/Berlin:20270128T100000
-DTSTAMP:20261225T102610Z
+DTSTAMP:20261227T101308Z
 UID:0e0610b2-32cc-4ef1-890c-c6d894b99579@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Werte hängen an der Wand. Aber kommen sie auch im Arbeitsallt
@@ -10215,7 +10227,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sitzung des Planungs-\, Umwelt- und Klimaschutzausschusses
 DTSTART;TZID=Europe/Berlin:20270128T180000
-DTSTAMP:20261226T095206Z
+DTSTAMP:20261227T101208Z
 UID:daa8efdc-f45f-4ebb-b902-42cb79a74abc@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261216T141740Z
@@ -10228,7 +10240,7 @@ BEGIN:VEVENT
 SUMMARY:Schichtwechsel & Friends Lagerverkauf Gebläsehalle Ilsede
 DTSTART;TZID=Europe/Berlin:20270129T100000
 DTEND;TZID=Europe/Berlin:20270129T200000
-DTSTAMP:20261225T102610Z
+DTSTAMP:20261227T101308Z
 UID:4a4d62b0-6d2c-4a35-b778-12671faa8e18@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Schichtwechsel Lagerverkauf – Shopping\, Lifestyle & Design 
@@ -10264,7 +10276,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Alk oder nicht Alk - Das ist die Frage
 DTSTART;TZID=Europe/Berlin:20270129T190000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:c7ff1fb9-2cdd-4f2b-9f76-a49c63852ab6@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Lesung 30\,- € inkl. Getränke
@@ -10279,7 +10291,7 @@ BEGIN:VEVENT
 SUMMARY:Schichtwechsel & Friends Lagerverkauf Gebläsehalle Ilsede
 DTSTART;TZID=Europe/Berlin:20270130T100000
 DTEND;TZID=Europe/Berlin:20270130T180000
-DTSTAMP:20261225T102610Z
+DTSTAMP:20261227T101308Z
 UID:99918e27-9a8a-4bbf-a787-d502c8de1a64@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Schichtwechsel Lagerverkauf – Shopping\, Lifestyle & Design 
@@ -10315,7 +10327,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimifrühstück #1 und #2
 DTSTART;TZID=Europe/Berlin:20270131T110000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:c28b1747-7c9b-4941-a9ef-7a6a4eddc01b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Sparkassen-Krimitage Tickets Frühstück: 17\,- | Tickets Lesu
@@ -10451,7 +10463,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Trennung für Feiglinge
 DTSTART;TZID=Europe/Berlin:20270205T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:e92fbc1f-ebea-4d3f-af6b-d28e701c3380@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Clément Michel Burghofbühne Dinslaken 34\,50 
@@ -10532,7 +10544,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Azzuro Due
 DTSTART;TZID=Europe/Berlin:20270206T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:12a465b6-b181-4b62-a100-dc25cd738221@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Das Italo-Pop-Abenteuer geht weiter Kramer Artists 34\,50 € 
@@ -10702,7 +10714,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elterndisco
 DTSTART;TZID=Europe/Berlin:20270213T190000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:3170e6e8-c5c7-451b-af74-85c1670327ab@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Wenn Mama und Papa die Tanzfläche übernehmen mit DJ Coolada 
@@ -10743,7 +10755,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270215T150000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:2efa0335-ba25-499a-a9dc-3e98045bbaef@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -10886,7 +10898,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der Froschkönig
 DTSTART;TZID=Europe/Berlin:20270227T143000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:bb65c625-b38e-460c-9ccd-94a1cc4fe320@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:oder versprochen ist versprochen Wolfsburger Figurentheater Co
@@ -10902,7 +10914,7 @@ BEGIN:VEVENT
 SUMMARY:Wein Winter | Euer Fest voller Vielfalt
 DTSTART;TZID=Europe/Berlin:20270227T173000
 DTEND;TZID=Europe/Berlin:20270228T023000
-DTSTAMP:20261225T102610Z
+DTSTAMP:20261227T101308Z
 UID:d3b0ff12-8a52-4944-8426-bacb51d46b39@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Am Samstag\, 27. Februar 2027\, wird die Gebläsehalle Ilsede 
@@ -10940,7 +10952,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ozzyfied
 DTSTART;TZID=Europe/Berlin:20270227T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:9fbecf1e-2221-44b6-8157-c73c0198576f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ozzy Tribute Eine Hommage an den unsterblichen Fürsten der Fi
@@ -10956,7 +10968,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der Enkeltrick
 DTSTART;TZID=Europe/Berlin:20270303T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:17c84495-93ec-49a7-8da9-60eb278db394@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Kriminalkomödie von Frank Piotraschke Bremer Kriminaltheater 
@@ -11013,7 +11025,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kirsten Lange
 DTSTART;TZID=Europe/Berlin:20270305T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:a8ced61d-8a99-4cc0-be3f-14b8acfae5e8@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Halbnackte Bauarbeiter Eine freche Komödie nach dem gleichnam
@@ -11097,7 +11109,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anouk
 DTSTART;TZID=Europe/Berlin:20270307T160000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:a1065807-e70f-46e9-9753-ab115dd28ae2@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Das Kindermusical Nach den gleichnamigen Kinderbuch-Bestseller
@@ -11114,7 +11126,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A pinch of salt
 DTSTART;TZID=Europe/Berlin:20270309T090000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:7ffb15f7-a9d4-4cc3-9065-8d923e0f4527@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Für die Unterstufe Von Peter Griffith 11\,– € Erwachsene 
@@ -11182,7 +11194,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Light fingers
 DTSTART;TZID=Europe/Berlin:20270309T113000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:9c12c5c4-d54a-42f9-939c-19f6eeaee989@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Für die Mittelstufe Von Peter Griffith 11\,– € Erwachsene
@@ -11197,7 +11209,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Macbeth
 DTSTART;TZID=Europe/Berlin:20270309T140000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:cc847378-b7ea-4d15-89db-350f3b4d63a4@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Für die Oberstufe Neue Adaption des Stücks von William Shake
@@ -11284,7 +11296,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Erhardt & Alexander
 DTSTART;TZID=Europe/Berlin:20270311T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:3055074d-e917-4504-8939-807d31eaa580@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine Show zu Ehren von Heinz Erhardt & Peter Alexander Unverge
@@ -11341,7 +11353,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Orgelentdeckertag für Kinder
 DTSTART;TZID=Europe/Berlin:20270313T100000
-DTSTAMP:20261226T095336Z
+DTSTAMP:20261227T101342Z
 UID:cb1b51db-10c0-4c1a-b6a5-2d19e9f111ee@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Einen Tag lang kannst du mit uns die Orgel entdecken. Wir erku
@@ -11358,7 +11370,7 @@ BEGIN:VEVENT
 SUMMARY:Frühjahrskonzert des Musikzug Vallstedt e.V.
 DTSTART;TZID=Europe/Berlin:20270313T150000
 DTEND;TZID=Europe/Berlin:20270313T170000
-DTSTAMP:20261226T095307Z
+DTSTAMP:20261227T101308Z
 UID:ccf5072e-f4ba-4f57-82b7-a0c1a06ca8fc@trsdn.github.io
 SEQUENCE:2
 DESCRIPTION:Der Musikzug Vallstedt e.V. lädt alle Musikbegeisterten\, Fre
@@ -11380,7 +11392,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270315T150000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:57a7d7f7-9c3f-46f8-94c8-bf1633996c2f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -11395,7 +11407,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kreativwerkstatt Osterbasteln für Kinder
 DTSTART;TZID=Europe/Berlin:20270316T163000
-DTSTAMP:20261226T095336Z
+DTSTAMP:20261227T101342Z
 UID:8b439e81-2bbb-4069-ab72-cf363c05a917@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Am 16. März 2027 wird’s bunt!Von 16:30bis 18:30 Uhr laden w
@@ -11441,7 +11453,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Das Geheimnis des roten Katers
 DTSTART;TZID=Europe/Berlin:20270317T160000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:c9db6979-42d1-4c85-b144-23036e5e5704@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zauberhaftes Abenteuer voller Überraschungen\, frei nach dem 
@@ -11457,7 +11469,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KIP-Frühjahrsausstellung 2027
 DTSTART;TZID=Europe/Berlin:20270318T180000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:6efacd1b-7835-435d-9735-cf90267486a7@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vernissage Die Künstlervereinigung KiP - Kunst im Peiner Land
@@ -11473,7 +11485,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mord im Schützenverein
 DTSTART;TZID=Europe/Berlin:20270319T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:9deaba2d-59f5-4136-b6d0-858e118ab6c5@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie mit Musik von David Gieselmann Rheinisches Landesthea
@@ -11577,7 +11589,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:K-POP LIVE!
 DTSTART;TZID=Europe/Berlin:20270407T180000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:4cd96964-1136-48f1-bb3c-493794f84155@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Die Hits. Die Moves. Die Show. Das K-Pop-Erlebnis\, auf das al
@@ -11592,7 +11604,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der eingebildete Kranke
 DTSTART;TZID=Europe/Berlin:20270408T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:10cbcf0f-5e89-46f7-b5a8-ac324554ffef@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Molière Komödie am Altstadtmarkt\, Braunschweig
@@ -11656,7 +11668,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:5. Peiner Rudelsingen - Live Hits von A-Z - Alle singen mit!
 DTSTART;TZID=Europe/Berlin:20270413T193000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:884313b5-d404-465a-ae78-b2c4fbe128a1@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zum fünften Mal in Peine! Das beliebte Rudelsingen bekommt au
@@ -11701,7 +11713,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Christoph Reuter
 DTSTART;TZID=Europe/Berlin:20270415T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:a75f96c8-7614-43c0-94c6-06c90cdda910@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Alle sind musikalisch! (Ausser manche) Die Regie führten unte
@@ -11747,7 +11759,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Herr Hase und Frau Bär
 DTSTART;TZID=Europe/Berlin:20270417T143000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:ffa42789-3174-4ab5-979d-401c209a8418@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine humorvolle Geschichte über eine außergewöhnliche Hausg
@@ -11763,7 +11775,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Die Schöne und das Biest - das Musical
 DTSTART;TZID=Europe/Berlin:20270417T150000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:7b33103d-b975-41c8-9371-130f9661d94c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Familienmusical ab 28\,- €
@@ -11778,7 +11790,7 @@ BEGIN:VEVENT
 SUMMARY:Die Schöne und das Biest - das Musical
 DTSTART;TZID=Europe/Berlin:20270417T150000
 DTEND;TZID=Europe/Berlin:20270417T170000
-DTSTAMP:20261226T095307Z
+DTSTAMP:20261227T101308Z
 UID:b7cb92bf-0f91-41b2-b740-f36d759209a9@trsdn.github.io
 SEQUENCE:2
 DESCRIPTION:Stadttheater Peiner Festsäle Samstag\, 17.04.2027 um 15 Uhr D
@@ -11795,7 +11807,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270419T150000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:7a3342b2-367b-424b-8f68-9b8fd2bcd94a@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -11810,7 +11822,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Yes\, we camp!
 DTSTART;TZID=Europe/Berlin:20270420T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:05f295a8-3e9a-4f3a-a231-bcbedca3ed8f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein Nachspiel von René Heinersdorff mit Willi Thomczyck\, Ant
@@ -11930,7 +11942,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Justitia geht schlafen
 DTSTART;TZID=Europe/Berlin:20270430T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:45bdaaa0-334c-4108-93d2-dc57c727441c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Briefe aus der Unwirklichkeit von Bettina Wilts und Stefan Hon
@@ -11946,7 +11958,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Justitia geht schlafen - Zusatztermin
 DTSTART;TZID=Europe/Berlin:20270502T180000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:52fa5e2a-36dd-435d-97f2-a7d7143e1a54@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Briefe aus der Unwirklichkeit von Bettina Wilts und Stefan Hon
@@ -12043,7 +12055,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Harold und Maude
 DTSTART;TZID=Europe/Berlin:20270513T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:ad3a8146-b2ff-4c51-8313-26e796f9b640@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Nach dem Film von Hal Ashby und dem Drehbuch von Colin Higgins
@@ -12057,9 +12069,32 @@ URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-05-13-HaroldundMaude
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Offene Pforte Landkreis Peine - Garten Lodahl
+DTSTART;TZID=Europe/Berlin:20270516T110000
+DTEND;TZID=Europe/Berlin:20270516T170000
+DTSTAMP:20261227T101308Z
+UID:1379a6e0-634c-4330-9feb-c509dc707cbc@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Auf 3.300 Quadratmetern bietet dieser weitläufige Garten viel
+  Raum zum Entdecken und Genießen. Ein Bachlauf mit angrenzendem Naturteic
+ h\, ein Gemüsegarten sowie zahlreiche Blumen\, Stauden und Obstbäume pr
+ ägen das abwechslungsreiche Gartenbild. Eine Grotte und mehrere gemütlic
+ he Sitzecken laden dazu ein\, den Garten aus unterschiedlichen Perspektive
+ n zu betrachten und die Atmosphäre zu genießen. Bei der Pflege des groß
+ zügigen Gartens unterstützen eine Beregnungsanlage und ein Mähroboter.
+LAST-MODIFIED:20261227T101308Z
+LOCATION:Garten Lodahl\, Triftstraße 26\, 38176 Wendeburg
+ORGANIZER;CN="Offene Pforte Landkreis Peine":mailto:noreply@trsdn.github.i
+ o
+STATUS:CONFIRMED
+URL:https://www.peine-erleben.de/d1i-item-page/offene-pforte-landkreis-pei
+ ne-garten-lodahl-101419875/?tx_toujoudestinationoneintegration_item%5Btype
+ %5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270518T150000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:7dba70ec-b414-4750-853e-997628f0f887@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -12075,7 +12110,7 @@ BEGIN:VEVENT
 SUMMARY:Offene Pforte Landkreis Peine - Garten Heineke
 DTSTART;TZID=Europe/Berlin:20270523T110000
 DTEND;TZID=Europe/Berlin:20270523T170000
-DTSTAMP:20261223T095518Z
+DTSTAMP:20261227T101308Z
 UID:2da105df-b645-49b0-9889-8c8b958f3c59@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Im Vorgarten dominiert eine Holzterrasse mit einem natürliche
@@ -12134,7 +12169,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Treffpunkt: Kiosk
 DTSTART;TZID=Europe/Berlin:20270528T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:4c0e5dbd-f70b-4aa4-8890-f0cca4a59d4e@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Lieder und Erlebnisse rund um das Leben Landestheater Detmold 
@@ -12150,9 +12185,9 @@ BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20270602T070000
 DTEND;TZID=Europe/Berlin:20270602T130000
-DTSTAMP:20261218T093122Z
+DTSTAMP:20261227T101308Z
 UID:b339d48d-7c4b-4409-9e07-4c9771a6299f@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12163,10 +12198,10 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261218T093122Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-06-02.php
 END:VEVENT
 BEGIN:VEVENT
@@ -12202,7 +12237,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Come together
 DTSTART;TZID=Europe/Berlin:20270604T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:f1032623-9c50-47dc-baab-a3c988cb8f4d@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein humoristisches Plädoyer von und mit Stephan Schad Ensembl
@@ -12218,9 +12253,9 @@ BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20270605T070000
 DTEND;TZID=Europe/Berlin:20270605T130000
-DTSTAMP:20261218T093122Z
+DTSTAMP:20261227T101308Z
 UID:abcf11ed-7f0a-4c25-a986-afea102d8df9@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12231,16 +12266,16 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261218T093122Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-06-05.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KinderCamp für Kinder von 6 bis 12 Jahren
 DTSTART;TZID=Europe/Berlin:20270605T100000
-DTSTAMP:20261226T095336Z
+DTSTAMP:20261227T101342Z
 UID:ddae1224-ad01-4126-b233-15e6cb2421b2@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Packt die Schlafsäcke ein – wir starten ins Kindercamp! Ein
@@ -12257,9 +12292,9 @@ BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20270609T070000
 DTEND;TZID=Europe/Berlin:20270609T130000
-DTSTAMP:20261218T093122Z
+DTSTAMP:20261227T101308Z
 UID:bf4fa0c7-7abb-40ef-b457-4382ae828189@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12270,19 +12305,19 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261218T093122Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-06-09.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20270612T070000
 DTEND;TZID=Europe/Berlin:20270612T130000
-DTSTAMP:20261218T093122Z
+DTSTAMP:20261227T101308Z
 UID:0693fb91-2e64-4efd-8257-c9a1cb2f2f57@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12293,10 +12328,10 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261218T093122Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-06-12.php
 END:VEVENT
 BEGIN:VEVENT
@@ -12347,7 +12382,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dancing Queens
 DTSTART;TZID=Europe/Berlin:20270612T200000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:55f5bccb-2427-4962-9db6-c433799df363@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Kate Fletcher mit den schönsten Songs von ABBA u
@@ -12364,9 +12399,9 @@ BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20270616T070000
 DTEND;TZID=Europe/Berlin:20270616T130000
-DTSTAMP:20261218T093122Z
+DTSTAMP:20261227T101308Z
 UID:b1a041ad-d476-46fc-970e-3fc02480a90b@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12377,10 +12412,10 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261218T093122Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-06-17.php
 END:VEVENT
 BEGIN:VEVENT
@@ -12410,7 +12445,7 @@ BEGIN:VEVENT
 SUMMARY:Offene Pforte Landkreis Peine - Garten Heineke
 DTSTART;TZID=Europe/Berlin:20270620T110000
 DTEND;TZID=Europe/Berlin:20270620T170000
-DTSTAMP:20261223T095518Z
+DTSTAMP:20261227T101308Z
 UID:e318738c-ee8c-42ae-b7e8-b9a8f619d7ab@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Im Vorgarten dominiert eine Holzterrasse mit einem natürliche
@@ -12435,7 +12470,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270621T150000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:b5536c74-706e-4965-8594-1d38a3bd8eca@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -12451,7 +12486,7 @@ BEGIN:VEVENT
 SUMMARY:Offene Pforte Landkreis Peine - Garten Heineke
 DTSTART;TZID=Europe/Berlin:20270704T110000
 DTEND;TZID=Europe/Berlin:20270704T170000
-DTSTAMP:20261223T095518Z
+DTSTAMP:20261227T101308Z
 UID:fbc321fb-3c59-442c-bd90-d75488449b86@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Im Vorgarten dominiert eine Holzterrasse mit einem natürliche
@@ -12476,7 +12511,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270719T150000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:d6a8428b-baa2-4b56-a0f5-2e95964328e3@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -12492,7 +12527,7 @@ BEGIN:VEVENT
 SUMMARY:Offene Pforte Landkreis Peine - Garten Heineke
 DTSTART;TZID=Europe/Berlin:20270815T110000
 DTEND;TZID=Europe/Berlin:20270815T170000
-DTSTAMP:20261223T095518Z
+DTSTAMP:20261227T101308Z
 UID:9bf5a5be-368a-4635-9d6f-3602b76eca66@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Im Vorgarten dominiert eine Holzterrasse mit einem natürliche
@@ -12517,7 +12552,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270816T150000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:eea3d669-a631-4991-b2fc-3d7060f44851@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -12558,9 +12593,9 @@ BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20270901T070000
 DTEND;TZID=Europe/Berlin:20270901T130000
-DTSTAMP:20261216T141841Z
+DTSTAMP:20261227T101308Z
 UID:891928d8-f388-4b37-a775-5f041ec78602@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12571,19 +12606,19 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261216T141841Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-09-01.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20270904T070000
 DTEND;TZID=Europe/Berlin:20270904T130000
-DTSTAMP:20261216T141841Z
+DTSTAMP:20261227T101308Z
 UID:314e9f90-efbb-42b8-b87d-47c017c7e97d@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12594,19 +12629,19 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261216T141841Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-09-04.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20270908T070000
 DTEND;TZID=Europe/Berlin:20270908T130000
-DTSTAMP:20261216T141841Z
+DTSTAMP:20261227T101308Z
 UID:079841e3-816f-4177-8418-1eb8fe6f315a@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12617,19 +12652,19 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261216T141841Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-09-08.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20270911T070000
 DTEND;TZID=Europe/Berlin:20270911T130000
-DTSTAMP:20261216T141841Z
+DTSTAMP:20261227T101308Z
 UID:9a9ba9da-4cf1-4bce-933b-f0d490afa749@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12640,19 +12675,19 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261216T141841Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-09-11.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20270915T070000
 DTEND;TZID=Europe/Berlin:20270915T130000
-DTSTAMP:20261216T141841Z
+DTSTAMP:20261227T101308Z
 UID:759ee24d-06e9-4fd9-b02e-35fddadca416@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12663,16 +12698,16 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261216T141841Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-09-15.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kinderkirchenübernachtung für Kinder von 6 bis 12 Jahren
 DTSTART;TZID=Europe/Berlin:20270918T170000
-DTSTAMP:20261226T095336Z
+DTSTAMP:20261227T101342Z
 UID:b545bc9f-1773-493e-bf7d-6e611678d34d@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Eine Nacht in der Kirche? Na klar! Bei unserer Kirchenübernac
@@ -12688,7 +12723,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270920T150000
-DTSTAMP:20261226T095321Z
+DTSTAMP:20261227T101327Z
 UID:8b47fd18-338b-474d-b5da-433bee841c25@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -12703,7 +12738,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Babysitter*innenkurs für Teenager und Jugendliche ab 12 Jahren
 DTSTART;TZID=Europe/Berlin:20271002T100000
-DTSTAMP:20261226T095336Z
+DTSTAMP:20261227T101342Z
 UID:a9d42dff-3ee6-4800-ad99-024a3978f6d7@trsdn.github.io
 SEQUENCE:4
 DESCRIPTION:Was brauchen Kinder in welcher Entwicklungsstufe? Wie kannst d
@@ -12738,7 +12773,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kreativwerkstatt Herbstbasteln für Kinder
 DTSTART;TZID=Europe/Berlin:20271007T163000
-DTSTAMP:20261226T095336Z
+DTSTAMP:20261227T101342Z
 UID:49c48682-06a3-4be9-808a-2d9c237e56e8@trsdn.github.io
 SEQUENCE:2
 DESCRIPTION:Beim Herbstbasteln lassen wir es richtig bunt werden! Gemeinsa
@@ -12815,29 +12850,29 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SeitenWeise
 DTSTART;TZID=Europe/Berlin:20271103T170000
-DTSTAMP:20261219T090859Z
+DTSTAMP:20261227T101308Z
 UID:4c8bb970-1abe-4962-80e0-6557e45a204c@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Unser offener Gesprächskreis schafft einen Freiraum für Geda
  nken und Ideen - frei von Berwertung \, frei für neue Sichtweisen. Wir\, 
  Kirsten Josel und Katharina Schiller moderieren diese Rude. Wenn ihr neugi
  erig seid\, den Austausch mit anderen Frauen mögt\, dann seid ihr herzlic
  h eingeladen.Jeden 1. Mittwoch im Monat treffen wir uns im Mephisto am Hag
  enmarkt in Peine.
-LAST-MODIFIED:20261219T090859Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Mephisto\, Hagenstr. 26\, 31224 Peine
 ORGANIZER;CN="Kirsten Josel, Katharina Schiller":mailto:noreply@trsdn.gith
  ub.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/SeitenWeise-27-11.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20271117T080000
 DTEND;TZID=Europe/Berlin:20271117T130000
-DTSTAMP:20261216T141841Z
+DTSTAMP:20261227T101308Z
 UID:b50f47b2-e970-40cf-ac3c-b9bdae6f3cb1@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12848,19 +12883,19 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261216T141841Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-11-17.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20271120T080000
 DTEND;TZID=Europe/Berlin:20271120T130000
-DTSTAMP:20261216T141841Z
+DTSTAMP:20261227T101308Z
 UID:999e6ecc-c12b-419e-8fa9-63fc8fb972c2@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12871,19 +12906,19 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261216T141841Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-11-20.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20271124T080000
 DTEND;TZID=Europe/Berlin:20271124T130000
-DTSTAMP:20261216T141841Z
+DTSTAMP:20261227T101308Z
 UID:f5edfe2f-a69c-44e7-aa47-2cd169580e86@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12894,19 +12929,19 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261216T141841Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-11-24.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
 DTSTART;TZID=Europe/Berlin:20271127T080000
 DTEND;TZID=Europe/Berlin:20271127T130000
-DTSTAMP:20261216T141841Z
+DTSTAMP:20261227T101308Z
 UID:6c85fcb0-024c-4cf4-94f9-14cc620cd697@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem 
  Hagenmarkt in Peine\, jeweils in der Zeit von 7.00 Uhr bis 13.00 Uhr\, sta
  tt. In der Zeit vom 01.10. bis 31.03. beginnt der Wochenmarkt erst um 8.00
@@ -12917,10 +12952,10 @@ DESCRIPTION:Die Wochenmärkte finden jeden Mittwoch und Sonnabend auf dem
  rkthändler angeboten. Hinweise bzw. Informationen über die Markthändler
  \, die dauerhaft auf dem Wochenmarkt vertreten sind\, finden Sie im Bereic
  h " Händlerverzeichnis ".
-LAST-MODIFIED:20261216T141841Z
+LAST-MODIFIED:20261227T101308Z
 LOCATION:Hagenmarkt\, 31224 Peine
 ORGANIZER;CN="Stadt Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-11-27.php
 END:VEVENT
 BEGIN:VEVENT
