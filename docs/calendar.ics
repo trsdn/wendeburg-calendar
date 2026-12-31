@@ -188,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Volksfest in Zweidorf
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260817
-DTSTAMP:20261230T104149Z
+DTSTAMP:20261231T104842Z
 UID:01dc5eeb-1885-486d-8478-de6f813f76ae@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:...immer im August Termin für 2026: 14.-16.August 2026
@@ -3297,7 +3297,7 @@ BEGIN:VEVENT
 SUMMARY:Drachenfest
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-DTSTAMP:20261230T104149Z
+DTSTAMP:20261231T104842Z
 UID:3ffda05b-b566-4ba0-aae7-565edfa35799@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:...immer am vorletzten Sonntag im Oktober Termin für 2024: 18
@@ -7833,17 +7833,17 @@ BEGIN:VEVENT
 SUMMARY:Johann Sebastian Bach
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261230T104119Z
+DTSTAMP:20261231T104808Z
 UID:cb3827b8-c7d9-475e-aa13-271cf5f3b305@trsdn.github.io
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:St.-Jakobi Sonntag\, den 20.12.2026 um 17:00 Uhr Johann Sebast
  ian Bach - Weihnachtskantaten Es musizieren: Kirchenkreiskantorei St. Jako
  bi Peine Göttinger Barockorchester Christof Pannes
-LAST-MODIFIED:20261230T104119Z
+LAST-MODIFIED:20261231T104808Z
 LOCATION:St. - Jakobi Kirche\, Breite Straße\, 31224 Peine
 ORGANIZER;CN="Kirchenkreiskantorei St. Jakobi Peine":mailto:noreply@trsdn.
  github.io
-STATUS:CANCELLED
+STATUS:CONFIRMED
 URL:https://www.peine.de/de/veranstaltungen/termine/2026-12-20-JSB-Weihnac
  htskantaten-Pannes.php
 END:VEVENT
@@ -8493,7 +8493,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jahresschlussgottesdienst mit Abendmahl
 DTSTART;TZID=Europe/Berlin:20261231T164500
-DTSTAMP:20261230T104152Z
+DTSTAMP:20261231T104844Z
 UID:676c1bd7-eedf-4d43-89fc-a61bd6ce8d5d@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261225T102640Z
@@ -8507,7 +8507,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BEST OF VARIETÉ
 DTSTART;TZID=Europe/Berlin:20261231T170000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:60bba9ef-ef19-430d-8b32-5ce4ec00741c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:by Maik M. Paulsen Eine Produktion von Paulsen & Consorten
@@ -8556,7 +8556,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jahresschlussgottesdienst mit Abendmahl
 DTSTART;TZID=Europe/Berlin:20261231T180000
-DTSTAMP:20261230T104152Z
+DTSTAMP:20261231T104844Z
 UID:bee73ea0-3d6d-4913-84cd-4991075c1b9b@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261225T102640Z
@@ -8570,7 +8570,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jahresschlussgottesdienst mit Abendmahl
 DTSTART;TZID=Europe/Berlin:20261231T180000
-DTSTAMP:20261230T104152Z
+DTSTAMP:20261231T104844Z
 UID:efd744fe-224d-4def-a011-bc8683a7e0fc@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261225T102640Z
@@ -8744,7 +8744,7 @@ BEGIN:VEVENT
 SUMMARY:Elterncafé
 DTSTART;TZID=Europe/Berlin:20270106T143000
 DTEND;TZID=Europe/Berlin:20270106T160000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:b41d1254-1701-41cd-ac40-5cad4ced4de8@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261125T124810Z
@@ -8758,7 +8758,7 @@ BEGIN:VEVENT
 SUMMARY:DRK Blutspende
 DTSTART;TZID=Europe/Berlin:20270106T160000
 DTEND;TZID=Europe/Berlin:20270106T193000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:13500950-8982-4415-bb21-22dfb5f50ba8@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261205T115217Z
@@ -8770,7 +8770,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst
 DTSTART;TZID=Europe/Berlin:20270106T180000
-DTSTAMP:20261230T104152Z
+DTSTAMP:20261231T104844Z
 UID:754f7b1b-c0c8-46df-8e6d-00ab311fc8c0@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261225T102640Z
@@ -8784,9 +8784,9 @@ BEGIN:VEVENT
 SUMMARY:Multivisionsshow "Gärten der Welt"
 DTSTART;TZID=Europe/Berlin:20270106T200000
 DTEND;TZID=Europe/Berlin:20270106T220000
-DTSTAMP:20261227T101308Z
+DTSTAMP:20261231T104808Z
 UID:40c48b42-a153-4aea-ac2e-9504693d122e@trsdn.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Gärten sind mehr als die Summe ihrer Pflanzen. Sie erzählen 
  von Menschen\, Kulturen und Landschaften – und überall auf der Welt ent
  stehen daraus ganz eigene Gartenwelten. Der Reisefotograf Matthias Hanke h
@@ -8806,17 +8806,17 @@ DESCRIPTION:Gärten sind mehr als die Summe ihrer Pflanzen. Sie erzählen
   Kultur ihrer jeweiligen Region geprägt sind. Lassen Sie sich mitnehmen a
  uf eine abwechslungsreiche Bilderreise zu überraschenden Einblicken in di
  e Gärten dieser Welt.
-LAST-MODIFIED:20261227T101308Z
+LAST-MODIFIED:20261231T104808Z
 LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
 ORGANIZER;CN="Matthias Hanke":mailto:noreply@trsdn.github.io
-STATUS:CANCELLED
+STATUS:CONFIRMED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-01-06-Gaerten-der
  -Welt.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Multivisionsshow "Gärten der Welt"
 DTSTART;TZID=Europe/Berlin:20270106T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:59b35d3e-82c6-43b9-8954-c1dbf8890197@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine digitale Live-Reportage von Matthias Hanke Gärten sind m
@@ -8893,7 +8893,7 @@ BEGIN:VEVENT
 SUMMARY:Infovortrag Konzentrationstraining
 DTSTART;TZID=Europe/Berlin:20270108T170000
 DTEND;TZID=Europe/Berlin:20270108T180000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:937e144e-70c1-427f-b8b1-81f519e87add@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Der kostenlose Infovortrag über die body'n brain Methode rich
@@ -8960,7 +8960,7 @@ BEGIN:VEVENT
 SUMMARY:Anglühen
 DTSTART;TZID=Europe/Berlin:20270109T140000
 DTEND;TZID=Europe/Berlin:20270109T220000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:6d1a0b27-afc0-4d68-ac49-6a008f937509@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zum Beginn des neuen Jahres laden wir zu einem gemütlichen Be
@@ -8983,7 +8983,7 @@ BEGIN:VEVENT
 SUMMARY:Jahreshauptversammlung
 DTSTART;TZID=Europe/Berlin:20270109T180000
 DTEND;TZID=Europe/Berlin:20270109T235900
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:3a614652-024e-4e06-a43d-0d039b23ba79@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261203T020755Z
@@ -8995,7 +8995,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gottesdienst
 DTSTART;TZID=Europe/Berlin:20270110T093000
-DTSTAMP:20261230T104153Z
+DTSTAMP:20261231T104845Z
 UID:38ce7b65-1d84-4968-b089-6a628b835c57@trsdn.github.io
 SEQUENCE:1
 LAST-MODIFIED:20261227T101343Z
@@ -9036,7 +9036,7 @@ BEGIN:VEVENT
 SUMMARY:Monatsversammlung Theaterkreis Bortfeld e.V.
 DTSTART;TZID=Europe/Berlin:20270110T193000
 DTEND;TZID=Europe/Berlin:20270110T203000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:d7ae9f0c-1c17-4468-8275-042e7285aadf@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Monatliche Versammlung für alle Mitglieder und Interessenten 
@@ -9049,7 +9049,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Denkmalstag in Wendezelle
 DTSTART;TZID=Europe/Berlin:20270112T180000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:0a08d79f-a1d2-4fc7-a689-a39f0288d8a8@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Berichtet wird aus der Geschichte des Ortes.
@@ -9168,7 +9168,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hey Süße\, hast du heute noch Zeit?
 DTSTART;TZID=Europe/Berlin:20270114T180000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:ba066263-75e6-4cb6-876a-d0d33146056d@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Live Performance von und mit Lina Louise Spiegel Erfahrungen b
@@ -9187,9 +9187,9 @@ BEGIN:VEVENT
 SUMMARY:Hey Süße\, hast du heute noch Zeit?
 DTSTART;TZID=Europe/Berlin:20270114T180000
 DTEND;TZID=Europe/Berlin:20270114T200000
-DTSTAMP:20261230T104119Z
+DTSTAMP:20261231T104808Z
 UID:f4dc9d21-12bc-4edd-8c62-20bdefd5db39@trsdn.github.io
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:In der heutigen digitalen Welt spielt das Internet eine immer 
  größere Rolle\, auch wenn es um die Partnersuche geht. Onlinedating biet
  et die Möglichkeit\, neue Menschen kennenzulernen und vielleicht sogar di
@@ -9199,18 +9199,18 @@ DESCRIPTION:In der heutigen digitalen Welt spielt das Internet eine immer
  he Chancen und Herausforderungen bringt diese Art der Partnersuche mit sic
  h? In ihrer Live-Performance teilt Lina Louise Spiegel ihre Erfahrungen al
  s Nutzerin des Onlinedatings mit dem Publikum.
-LAST-MODIFIED:20261230T104119Z
+LAST-MODIFIED:20261231T104808Z
 LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
 ORGANIZER;CN="Gleichstellungsbüro des Landkreis Peine":mailto:noreply@trs
  dn.github.io
-STATUS:CANCELLED
+STATUS:CONFIRMED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-01-14-GB-LAndkrei
  s.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Achtsam morden durch bewusste Ernährung
 DTSTART;TZID=Europe/Berlin:20270114T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:42cbb797-f31e-4f2e-9e76-14393ad4ba34@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Krimikomödie nach Band 5 der Bestseller-Reihe von Karsten Dus
@@ -9434,7 +9434,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Neujahrskonzert
 DTSTART;TZID=Europe/Berlin:20270116T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:dda53ee1-ddcc-4831-aa00-da6389553b92@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:und jetzt alle ! Theater für Niedersachsen Das einzigartige K
@@ -9478,7 +9478,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimifrühstück #1 und #2
 DTSTART;TZID=Europe/Berlin:20270117T110000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:88d6dc6f-a41c-487a-8add-2fa43339d90b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Sparkassen-Krimitage Tickets Frühstück: 17\,- | Tickets Lesu
@@ -9516,7 +9516,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Friedensgebet
 DTSTART;TZID=Europe/Berlin:20270117T190000
-DTSTAMP:20261230T104153Z
+DTSTAMP:20261231T104845Z
 UID:38fe8187-4e6a-4a95-a82f-e6ccb0c3b3ae@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261227T101343Z
@@ -9528,7 +9528,21 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270119T150000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104808Z
+UID:549d6e81-07b7-469e-b081-9942075fdfad@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20270119T150000
+DTSTAMP:20261231T104827Z
 UID:fdc1d627-1a19-4922-8e1e-abf123d7e4b9@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -9543,7 +9557,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimi-Quiz
 DTSTART;TZID=Europe/Berlin:20270119T190000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:0b22e150-42c6-45af-9782-79fba3654c58@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Mit Rateteams und Moderation kostenfrei mit Anmeldung
@@ -9725,7 +9739,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tina Häussermann
 DTSTART;TZID=Europe/Berlin:20270121T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:b26c25d4-6eea-4b48-9905-37934273a850@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Happy Konfetti Die Kabarettistin und Comedienne Tina Häusserm
@@ -9833,7 +9847,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Konrad oder das Kind aus der Konservenbüchse
 DTSTART;TZID=Europe/Berlin:20270122T160000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:ef13a3ab-2fb9-4e84-9af9-39089cfdfeca@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:von Christine Nöstlinger Sprechwerk Hamburg | Regie und Textf
@@ -9955,9 +9969,9 @@ SUMMARY:KiP-Ausstellung unter dem Titel „Komm rein – ‘s schön hier!
  “
 DTSTART;TZID=Europe/Berlin:20270124T110000
 DTEND;TZID=Europe/Berlin:20270124T170000
-DTSTAMP:20261230T104119Z
+DTSTAMP:20261231T104808Z
 UID:e8ab3441-7a3b-4b1b-b3d4-898c42072d6b@trsdn.github.io
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
   Ausstellung eine gemeinsame Erzählung und auch eine gesellschaftliche Fr
  agestellung geben. Wir erleben eine Zeit von Veränderungen\, Verunsicheru
@@ -9969,11 +9983,11 @@ DESCRIPTION:„Ich möchte“\, so Bürgerkurator Dr. Lars Peters\, „der
  2027) Mittwoch bis Sonntag 11 bis 17 Uhr Die Finissage der Ausstellung ist
   am 24. Januar 2027 um 15 Uhr – musikalische Untermalung von „Dua Divi
  na“.
-LAST-MODIFIED:20261230T104119Z
+LAST-MODIFIED:20261231T104808Z
 LOCATION:Kreismuseum Peine\, Stederdorfer Straße 17\, 31224 Peine
 ORGANIZER;CN="KiP – Kunst im Peiner Land e.V.":mailto:noreply@trsdn.gith
  ub.io
-STATUS:CANCELLED
+STATUS:CONFIRMED
 URL:https://www.peine.de/de/veranstaltungen/termine/KiP-Ausstellung-unter-
  dem-Titel-Komm-rein-s-schoen-hier-20270124.php
 END:VEVENT
@@ -10006,7 +10020,7 @@ BEGIN:VEVENT
 SUMMARY:Literarischer Abend
 DTSTART;TZID=Europe/Berlin:20270124T163000
 DTEND;TZID=Europe/Berlin:20270124T190000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:9ebd6b5f-fedd-4788-8a67-665f9df52134@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein Dichterportrait\nSchon im Februar 2026 begeisterte der bek
@@ -10062,7 +10076,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sitzung des Ausschusses für Jugend\, Kultur und Sport
 DTSTART;TZID=Europe/Berlin:20270125T180000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:46afa4db-f809-433d-83c3-7f070727f11c@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261210T180239Z
@@ -10074,7 +10088,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sitzung des Bevölkerungsschutzausschusses
 DTSTART;TZID=Europe/Berlin:20270126T180000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:affc30e3-3324-48ec-949b-71cfbac542ed@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261210T180239Z
@@ -10087,7 +10101,7 @@ BEGIN:VEVENT
 SUMMARY:Treffen AG nachhaltiges Wendeburg
 DTSTART;TZID=Europe/Berlin:20270126T190000
 DTEND;TZID=Europe/Berlin:20270126T210000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:1a5b58a5-1620-4843-851a-5a7f882097a4@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Jeden letzten Dienstag im Monat trifft sich die AG um über di
@@ -10101,7 +10115,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Norwegen & Schweden
 DTSTART;TZID=Europe/Berlin:20270126T193000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:639f6878-8f55-4667-9d2f-94cc455ee616@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Multivisionsshow von Reinhard Pantke Über 4.000 km per Fahrra
@@ -10112,6 +10126,37 @@ ORGANIZER;CN="Reinhard Pantke":mailto:noreply@trsdn.github.io
 STATUS:CONFIRMED
 URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-01-26-Multivisionsshow-R.Pantke
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Norwegen & Schweden
+DTSTART;TZID=Europe/Berlin:20270126T193000
+DTSTAMP:20261231T104808Z
+UID:64eb522a-2a48-4ab5-bf43-e4b8cfca211d@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Der Braunschweiger Globetrotter war in den Jahren 2024 und 202
+ 6 über fünf Monate per Fahrrad und per Schiff und Bahn in Norwegen und S
+ chweden unterwegs und zeigt die abwechslungsreichen Landschaften beider L
+ änder. Über 4.000 km legte der Journalist in zwei Reisen allein per Fahr
+ rad von Frühling bis Herbst zurück. Durch das frühlingshafte\, wald- un
+ d seenreiche Südschweden geht es mit Abstechern zum Götakanal\, zur Inse
+ l Öland\, zu den großen Seen und zur Schärenküste nordwärts. In Norwe
+ gen radelte er unter anderem abseits der Hauptstraßen auf Wegen wie dem R
+ allarvegen\, dem Mjølkevegen und dem Aursjøvegen durch herrliche Landsch
+ aften zwischen Fjord und Fjell. In Norwegen spannt sich der Bogen von Oslo
+  durch das Fjordland hinauf zu den Vesterålen und der Insel Senja bis nac
+ h Tromsø. Mit der schwedischen Inlandsbahn geht es südwärts ins schwedi
+ sche Jämtland und wieder in den Osten Norwegens\, wo die Reise im farbgew
+ altigen Herbst endet. Außer den urgewaltigen Naturlandschaften werden auc
+ h Bilder der grünen und quirligen Metropolen Oslo\, Stockholm und Trondhe
+ im präsentiert. Wie immer wird die Multivisionsshow live und locker moder
+ iert\, die Zuschauer bekommen zudem viele Tipps und Informationen für eig
+ ene Reisen.
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="Reinhard Pantke":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-01-26-Multivision
+ sshow-R.Pantke.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bürgerversammlung Meerdorf
@@ -10149,7 +10194,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Auf Harz und Nieren
 DTSTART;TZID=Europe/Berlin:20270127T190000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:65d117be-8227-4169-950d-f531840ff5bc@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Krimi-Lesung von Autor Roland Lange 12\,- €
@@ -10165,7 +10210,7 @@ SUMMARY:Jahreshauptversammlung der Schweineweideinteressentschaft Wendezel
  le
 DTSTART;TZID=Europe/Berlin:20270127T190000
 DTEND;TZID=Europe/Berlin:20270127T210000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:3e9b2f5d-5021-4058-98d5-e54179b0847d@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261214T190427Z
@@ -10179,7 +10224,7 @@ BEGIN:VEVENT
 SUMMARY:Falco Spitz: „NIMBUS  - Glaub doch\, was ich will“
 DTSTART;TZID=Europe/Berlin:20270127T193000
 DTEND;TZID=Europe/Berlin:20270127T220000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:29fa96f8-27f2-457b-9f01-b28658bd2438@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Comedy Mentalist aus Bielefeld\, nennt sich „Hellseher des J
@@ -10227,7 +10272,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sitzung des Planungs-\, Umwelt- und Klimaschutzausschusses
 DTSTART;TZID=Europe/Berlin:20270128T180000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:daa8efdc-f45f-4ebb-b902-42cb79a74abc@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261216T141740Z
@@ -10276,7 +10321,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Alk oder nicht Alk - Das ist die Frage
 DTSTART;TZID=Europe/Berlin:20270129T190000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:c7ff1fb9-2cdd-4f2b-9f76-a49c63852ab6@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Lesung 30\,- € inkl. Getränke
@@ -10290,7 +10335,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bürgerversammlung Rüper
 DTSTART;TZID=Europe/Berlin:20270130T000000
-DTSTAMP:20261230T104019Z
+DTSTAMP:20261231T104707Z
 UID:b120f4e1-2dc4-413b-8d9f-2eec08d564ac@trsdn.github.io
 SEQUENCE:0
 LAST-MODIFIED:20261230T104019Z
@@ -10339,7 +10384,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Krimifrühstück #1 und #2
 DTSTART;TZID=Europe/Berlin:20270131T110000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:c28b1747-7c9b-4941-a9ef-7a6a4eddc01b@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Sparkassen-Krimitage Tickets Frühstück: 17\,- | Tickets Lesu
@@ -10379,19 +10424,19 @@ SUMMARY:Ferienprogramm - Frischer Wind beim “Tier - Scout“ Schwerpunkt
   Meerschweinchen
 DTSTART;TZID=Europe/Berlin:20270201T100000
 DTEND;TZID=Europe/Berlin:20270201T130000
-DTSTAMP:20261223T095518Z
+DTSTAMP:20261231T104808Z
 UID:628a5167-0e9f-4db3-86da-bfd7b81f23dd@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Lass dich zum Meerschweinchen-Scout ausbilden und unterstütze
   uns an den Besuchersonntagen im Ökogarten. Wir bilden zum Tier-Scout Ök
  ogarten\, Schwerpunkt Meerschweinchen sowie Ponys\, aus. Wenn du an mindes
  tens zwei Terminen zum gleichen Schwerpunkt teilnimmst und eine kleine Pr
  üfung bestehst\, erhältst du eine Urkunde sowie ein Ökogarten-Scout Nam
  ensschild.
-LAST-MODIFIED:20261220T091827Z
+LAST-MODIFIED:20261231T104808Z
 LOCATION:Tier- und Ökogarten Peine\, Herrenfeldstraße 67\, 31228 Peine
 ORGANIZER;CN="Tier- und Ökogarten Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/ferienprogramm-frischer-win
  d-beim-tier-scout-schwerpunkt-meerschweinchen-101419653/?tx_toujoudestinat
  iononeintegration_item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -10400,15 +10445,15 @@ BEGIN:VEVENT
 SUMMARY:Ferienprogramm - Spaß mit Ponys
 DTSTART;TZID=Europe/Berlin:20270201T140000
 DTEND;TZID=Europe/Berlin:20270201T170000
-DTSTAMP:20261223T095518Z
+DTSTAMP:20261231T104808Z
 UID:ec37e6ef-16ae-4c40-9881-9a8941f67ea6@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Teste dich und unsere Ponys auf dem Trimm - dich - Pfad. ab 8 
  Jahren
-LAST-MODIFIED:20261220T091827Z
+LAST-MODIFIED:20261231T104808Z
 LOCATION:Tier- und Ökogarten Peine\, Herrenfeldstraße 67\, 31228 Peine
 ORGANIZER;CN="Tier- und Ökogarten Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/ferienprogramm-spass-mit-po
  nys-101419660/?tx_toujoudestinationoneintegration_item%5Btype%5D=2&cHash=1
  cb72037c1f58b64a1979a730d85034f
@@ -10417,16 +10462,16 @@ BEGIN:VEVENT
 SUMMARY:Ferienprogramm - Tiere im Ökogarten Kaninchen\, Hühner & Co
 DTSTART;TZID=Europe/Berlin:20270202T140000
 DTEND;TZID=Europe/Berlin:20270202T170000
-DTSTAMP:20261223T095518Z
+DTSTAMP:20261231T104808Z
 UID:4b8a947c-7184-4be3-b620-7c0510f87453@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Bei einem Tierquiz lernen wir mehr über unsere Tiere im Ökog
  arten. Wir bereiten ihnen das Futter vor\, Streicheleinheiten dürfen da n
  icht fehlen.
-LAST-MODIFIED:20261220T091827Z
+LAST-MODIFIED:20261231T104808Z
 LOCATION:Tier- und Ökogarten Peine\, Herrenfeldstraße 67\, 31228 Peine
 ORGANIZER;CN="Tier- und Ökogarten Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/ferienprogramm-tiere-im-oek
  ogarten-kaninchen-huehner-co-101419673/?tx_toujoudestinationoneintegration
  _item%5Btype%5D=2&cHash=1cb72037c1f58b64a1979a730d85034f
@@ -10435,16 +10480,16 @@ BEGIN:VEVENT
 SUMMARY:Leder-Workshop
 DTSTART;TZID=Europe/Berlin:20270202T180000
 DTEND;TZID=Europe/Berlin:20270202T210000
-DTSTAMP:20261223T095518Z
+DTSTAMP:20261231T104808Z
 UID:1e09ca1b-e1cf-4ad0-a8e8-2ea052fc6df1@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:DAS persönliche Unikat für Ihren Hund. Sie fertigen ein schi
  ckes Hundehalsband aus Leder an\, das Sie mit individuellen Motiven punzie
  ren (verzieren).
-LAST-MODIFIED:20261220T091827Z
+LAST-MODIFIED:20261231T104808Z
 LOCATION:Tier- und Ökogarten Peine\, Herrenfeldstraße 67\, 31228 Peine
 ORGANIZER;CN="Tier- und Ökogarten Peine":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine-erleben.de/d1i-item-page/leder-workshop-101419695/?t
  x_toujoudestinationoneintegration_item%5Btype%5D=2&cHash=1cb72037c1f58b64a
  1979a730d85034f
@@ -10473,9 +10518,28 @@ STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-02-03.php
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SeitenWeise
+DTSTART;TZID=Europe/Berlin:20270203T170000
+DTSTAMP:20261231T104808Z
+UID:12df899d-ccc6-4fdb-a5a5-e45aa0ddd4e3@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Unser offener Gesprächskreis schafft einen Freiraum für Geda
+ nken und Ideen - frei von Berwertung \, frei für neue Sichtweisen. Wir\, 
+ Kirsten Josel und Katharina Schiller moderieren diese Rude. Wenn ihr neugi
+ erig seid\, den Austausch mit anderen Frauen mögt\, dann seid ihr herzlic
+ h eingeladen.Jeden 1. Mittwoch im Monat treffen wir uns im Mephisto am Hag
+ enmarkt in Peine.
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Mephisto\, Hagenstr. 26\, 31224 Peine
+ORGANIZER;CN="Kirsten Josel, Katharina Schiller":mailto:noreply@trsdn.gith
+ ub.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/SeitenWeise-27-02.php
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Trennung für Feiglinge
 DTSTART;TZID=Europe/Berlin:20270205T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:e92fbc1f-ebea-4d3f-af6b-d28e701c3380@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Clément Michel Burghofbühne Dinslaken 34\,50 
@@ -10554,9 +10618,72 @@ STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/wochenmarkt-02-06.php
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Jobmesse: Karriere im öffentlichen Dienst
+DTSTART;TZID=Europe/Berlin:20270206T100000
+DTEND;TZID=Europe/Berlin:20270206T150000
+DTSTAMP:20261231T104808Z
+UID:9ca8edcf-6640-45bb-8876-1da8eae65e31@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Vielfältige Berufe\, sichere Perspektiven und spannende Karri
+ erewege: Der öffentliche Dienst hat mehr zu bieten\, als du vielleicht de
+ nkst! Ob Ausbildung\, duales Studium\, Berufseinstieg oder berufliche Neuo
+ rientierung – der öffentliche Dienst bietet zahlreiche Möglichkeiten\,
+  die eigene berufliche Zukunft zu gestalten. Wer einen abwechslungsreichen
+  Beruf mit gesellschaftlicher Bedeutung\, langfristigen Perspektiven und a
+ ttraktiven Rahmenbedingungen sucht\, sollte sich die Jobmesse „Karriere 
+ im öffentlichen Dienst“ nicht entgehen lassen. Am Samstag\, 6. Februar 
+ 2027\, von 10 bis 15 Uhr laden kommunale Arbeitgeber und öffentliche Inst
+ itutionen aus dem Landkreis Peine ins Forum Peine\, in 31224 Peine\, ein. 
+ Mehr als Verwaltung: Entdecke die Vielfalt! Öffentlicher Dienst bedeutet 
+ längst nicht nur Schreibtisch und Akten. Dahinter stehen zahlreiche Beruf
+ sbilder und spannende Aufgabenbereiche: von Verwaltung\, Finanzen und Rech
+ t über Polizei\, Gesundheit und Pflege bis hin zu Technik\, Handwerk\, so
+ zialen Berufen und vielen weiteren Tätigkeitsfeldern. Auf der Jobmesse pr
+ äsentieren sich die beteiligten Arbeitgeber mit ihren vielfältigen Ausbi
+ ldungs- und Studienangeboten\, Berufsbildern und Karrierechancen. Besucher
+ innen und Besucher können direkt mit Ausbilderinnen und Ausbildern\, Pers
+ onalverantwortlichen und Beschäftigten ins Gespräch kommen\, Fragen stel
+ len und sich aus erster Hand informieren. Gute Gründe für eine Karriere 
+ im öffentlichen Dienst Ein Job bei einer Kommune oder einer öffentlichen
+  Institution bietet viele Vorteile: - Sicherheit und Perspektive: Öffentl
+ iche Arbeitgeber bieten häufig langfristige Beschäftigungsmöglichkeiten
+  und verlässliche Rahmenbedingungen. - Faire Bezahlung: Tarifverträge wi
+ e TVöD und TV-L sowie transparente Vergütungsstrukturen sorgen für nach
+ vollziehbare Bezahlung. - Familie und Beruf: Flexible Arbeitszeitmodelle\,
+  Teilzeitmöglichkeiten und – je nach Tätigkeit – mobiles Arbeiten un
+ terstützen die Vereinbarkeit von Beruf und Privatleben. - Sinnvolle Aufga
+ ben: Mit der eigenen Arbeit einen Beitrag für die Gesellschaft und das Le
+ ben der Menschen vor Ort leisten. - Vielfältige Entwicklungsmöglichkeite
+ n: Fort- und Weiterbildungen\, Aufstiegschancen und unterschiedliche beruf
+ liche Laufbahnen eröffnen neue Perspektiven. - Abwechslungsreiche Berufsb
+ ilder: Ob Ausbildung\, Studium\, Berufseinstieg oder Quereinstieg – die 
+ Möglichkeiten sind vielfältig. - Altersvorsorge: Je nach Beschäftigungs
+ verhältnis profitieren Beschäftigte von zusätzlichen Angeboten der betr
+ ieblichen Altersversorgung oder einer beamtenrechtlichen Versorgung. Mit d
+ abei sind folgende Aussteller: die Agentur für Arbeit Peine\, das Amtsger
+ icht Peine\, A+B\, die Bundesgesellschaft für Endlagerung mbH\, das Finan
+ zamt Peine\, das Klinikum Peine AöR\, der Landkreis Peine\, die Lebenshil
+ fe Peine-Burgdorf\, die Peiner Heimstätte\, die Polizeiinspektion Salzgit
+ ter-Peine-Wolfenbüttel\, die Stadt Peine\, die Stadtentwässerung Peine u
+ nd der Wasserverband Peine. Ganz gleich\, ob du vor dem Schulabschluss ste
+ hst\, einen Ausbildungs- oder Studienplatz suchst\, bereits mitten im Beru
+ fsleben stehst oder dich beruflich verändern möchtest: Ein Besuch lohnt 
+ sich! Auch Eltern\, die ihre Kinder bei der Berufswahl unterstützen möch
+ ten\, sind herzlich willkommen. Informiere dich\, entdecke neue Möglichke
+ iten und lerne deine zukünftigen Arbeitgeber kennen! Karriere im öffentl
+ ichen Dienst Samstag\, 6. Februar 2027 I 10 bis 15 Uhr I Forum Peine Der E
+ intritt ist frei. Eine Anmeldung ist nicht erforderlich.
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="wito gmbh":mailto:noreply@trsdn.github.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/Jobmesse-Karriere-im-o
+ effentlichen-Dienst.php
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Azzuro Due
 DTSTART;TZID=Europe/Berlin:20270206T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:12a465b6-b181-4b62-a100-dc25cd738221@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Das Italo-Pop-Abenteuer geht weiter Kramer Artists 34\,50 € 
@@ -10683,19 +10810,19 @@ BEGIN:VEVENT
 SUMMARY:Neue Heimat Westen
 DTSTART;TZID=Europe/Berlin:20270212T180000
 DTEND;TZID=Europe/Berlin:20270212T200000
-DTSTAMP:20261230T104119Z
+DTSTAMP:20261231T104808Z
 UID:86c48079-b663-4ff1-9f14-824f5de22f66@trsdn.github.io
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Eine musikalische Lesung :Aus Interviews sind lebendige Geschi
  chten entstanden. Wie findet man eine neue Heimat\, wenn man die alte verl
  iert? Die Geschichte(n) der Flüchtlingskinder berichtet von Verlust\, Ent
  behrung und dem Mut\, neu anzufangen. Aus ihren individuellen Schicksalen 
  erfahren wir\, wie aus anfänglicher Fremdheit ein Miteinander wurde und w
  as das heute noch mit uns zu tun hat.
-LAST-MODIFIED:20261230T104119Z
+LAST-MODIFIED:20261231T104808Z
 LOCATION:Schlaraffia Vereinshaus\, Am Bauhof 18\, 31224 Peine
 ORGANIZER;CN="Katharina Schiller":mailto:noreply@trsdn.github.io
-STATUS:CANCELLED
+STATUS:CONFIRMED
 URL:https://www.peine.de/de/veranstaltungen/termine/Neue-Heimat-Westen.php
 END:VEVENT
 BEGIN:VEVENT
@@ -10726,7 +10853,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Elterndisco
 DTSTART;TZID=Europe/Berlin:20270213T190000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:3170e6e8-c5c7-451b-af74-85c1670327ab@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Wenn Mama und Papa die Tanzfläche übernehmen mit DJ Coolada 
@@ -10767,7 +10894,21 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270215T150000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104808Z
+UID:2bb0d00d-c0fe-4ce3-935e-ff40baae9db4@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20270215T150000
+DTSTAMP:20261231T104827Z
 UID:2efa0335-ba25-499a-a9dc-3e98045bbaef@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -10910,7 +11051,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der Froschkönig
 DTSTART;TZID=Europe/Berlin:20270227T143000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:bb65c625-b38e-460c-9ccd-94a1cc4fe320@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:oder versprochen ist versprochen Wolfsburger Figurentheater Co
@@ -10964,7 +11105,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ozzyfied
 DTSTART;TZID=Europe/Berlin:20270227T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:9fbecf1e-2221-44b6-8157-c73c0198576f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ozzy Tribute Eine Hommage an den unsterblichen Fürsten der Fi
@@ -10978,9 +11119,28 @@ URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-02-27-Ozzyfied
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SeitenWeise
+DTSTART;TZID=Europe/Berlin:20270303T170000
+DTSTAMP:20261231T104808Z
+UID:9856f61d-8f1c-48b7-992d-6d01de2bbb8a@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Unser offener Gesprächskreis schafft einen Freiraum für Geda
+ nken und Ideen - frei von Berwertung \, frei für neue Sichtweisen. Wir\, 
+ Kirsten Josel und Katharina Schiller moderieren diese Rude. Wenn ihr neugi
+ erig seid\, den Austausch mit anderen Frauen mögt\, dann seid ihr herzlic
+ h eingeladen.Jeden 1. Mittwoch im Monat treffen wir uns im Mephisto am Hag
+ enmarkt in Peine.
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Mephisto\, Hagenstr. 26\, 31224 Peine
+ORGANIZER;CN="Kirsten Josel, Katharina Schiller":mailto:noreply@trsdn.gith
+ ub.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/SeitenWeise-27-03.php
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Der Enkeltrick
 DTSTART;TZID=Europe/Berlin:20270303T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:17c84495-93ec-49a7-8da9-60eb278db394@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Kriminalkomödie von Frank Piotraschke Bremer Kriminaltheater 
@@ -11037,7 +11197,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kirsten Lange
 DTSTART;TZID=Europe/Berlin:20270305T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:a8ced61d-8a99-4cc0-be3f-14b8acfae5e8@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Halbnackte Bauarbeiter Eine freche Komödie nach dem gleichnam
@@ -11121,7 +11281,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anouk
 DTSTART;TZID=Europe/Berlin:20270307T160000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:a1065807-e70f-46e9-9753-ab115dd28ae2@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Das Kindermusical Nach den gleichnamigen Kinderbuch-Bestseller
@@ -11138,7 +11298,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A pinch of salt
 DTSTART;TZID=Europe/Berlin:20270309T090000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:7ffb15f7-a9d4-4cc3-9065-8d923e0f4527@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Für die Unterstufe Von Peter Griffith 11\,– € Erwachsene 
@@ -11206,7 +11366,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Light fingers
 DTSTART;TZID=Europe/Berlin:20270309T113000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:9c12c5c4-d54a-42f9-939c-19f6eeaee989@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Für die Mittelstufe Von Peter Griffith 11\,– € Erwachsene
@@ -11221,7 +11381,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Macbeth
 DTSTART;TZID=Europe/Berlin:20270309T140000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:cc847378-b7ea-4d15-89db-350f3b4d63a4@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Für die Oberstufe Neue Adaption des Stücks von William Shake
@@ -11308,7 +11468,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Erhardt & Alexander
 DTSTART;TZID=Europe/Berlin:20270311T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:3055074d-e917-4504-8939-807d31eaa580@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine Show zu Ehren von Heinz Erhardt & Peter Alexander Unverge
@@ -11365,7 +11525,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Orgelentdeckertag für Kinder
 DTSTART;TZID=Europe/Berlin:20270313T100000
-DTSTAMP:20261230T104152Z
+DTSTAMP:20261231T104844Z
 UID:cb1b51db-10c0-4c1a-b6a5-2d19e9f111ee@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Einen Tag lang kannst du mit uns die Orgel entdecken. Wir erku
@@ -11404,7 +11564,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270315T150000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:57a7d7f7-9c3f-46f8-94c8-bf1633996c2f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -11417,9 +11577,23 @@ URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-Blutspende
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20270315T150000
+DTSTAMP:20261231T104808Z
+UID:844e68ca-a159-4027-9414-28774c63586d@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Kreativwerkstatt Osterbasteln für Kinder
 DTSTART;TZID=Europe/Berlin:20270316T163000
-DTSTAMP:20261230T104152Z
+DTSTAMP:20261231T104844Z
 UID:8b439e81-2bbb-4069-ab72-cf363c05a917@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Am 16. März 2027 wird’s bunt!Von 16:30bis 18:30 Uhr laden w
@@ -11465,7 +11639,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Das Geheimnis des roten Katers
 DTSTART;TZID=Europe/Berlin:20270317T160000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:c9db6979-42d1-4c85-b144-23036e5e5704@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zauberhaftes Abenteuer voller Überraschungen\, frei nach dem 
@@ -11481,7 +11655,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KIP-Frühjahrsausstellung 2027
 DTSTART;TZID=Europe/Berlin:20270318T180000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:6efacd1b-7835-435d-9735-cf90267486a7@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vernissage Die Künstlervereinigung KiP - Kunst im Peiner Land
@@ -11497,7 +11671,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mord im Schützenverein
 DTSTART;TZID=Europe/Berlin:20270319T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:9deaba2d-59f5-4136-b6d0-858e118ab6c5@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie mit Musik von David Gieselmann Rheinisches Landesthea
@@ -11556,9 +11730,9 @@ BEGIN:VEVENT
 SUMMARY:K-POP LIVE!
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-DTSTAMP:20261223T095518Z
+DTSTAMP:20261231T104808Z
 UID:1cb3103d-a003-464d-9a99-c8d9ba7d690f@trsdn.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Stadttheater Peiner Festsäle Mittwoch\, den 07.04.2027 um 18:
  00 Uhr K-POP LIVE! Die Hits. Die Moves. Die Shows. Reset Production e.K. D
  as K-Pop-Erlebnis\, auf das alle gewartet haben! Bereit für eine Show\, d
@@ -11590,18 +11764,18 @@ DESCRIPTION:Stadttheater Peiner Festsäle Mittwoch\, den 07.04.2027 um 18:
  und Auszubildende bis 27 Jahre erhalten gegen Vorlage des entsprechenden A
  usweises eine Ermäßigung. Rollstuhlfahrer bitte anmelden! Diese Plätze 
  können nur über das Servicebüro direkt gebucht werden!
-LAST-MODIFIED:20261223T095518Z
+LAST-MODIFIED:20261231T104808Z
 LOCATION:Stadttheater Peiner Festsäle\, Friedrich-Ebert-Platz 12\, 31226 
  Peine
 ORGANIZER;CN="Reset Production e. K.":mailto:noreply@trsdn.github.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/2027-04-07-KPOPLIVE.ph
  p
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:K-POP LIVE!
 DTSTART;TZID=Europe/Berlin:20270407T180000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:4cd96964-1136-48f1-bb3c-493794f84155@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Die Hits. Die Moves. Die Show. Das K-Pop-Erlebnis\, auf das al
@@ -11616,7 +11790,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der eingebildete Kranke
 DTSTART;TZID=Europe/Berlin:20270408T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:10cbcf0f-5e89-46f7-b5a8-ac324554ffef@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Molière Komödie am Altstadtmarkt\, Braunschweig
@@ -11680,7 +11854,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:5. Peiner Rudelsingen - Live Hits von A-Z - Alle singen mit!
 DTSTART;TZID=Europe/Berlin:20270413T193000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:884313b5-d404-465a-ae78-b2c4fbe128a1@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Zum fünften Mal in Peine! Das beliebte Rudelsingen bekommt au
@@ -11725,7 +11899,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Christoph Reuter
 DTSTART;TZID=Europe/Berlin:20270415T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:a75f96c8-7614-43c0-94c6-06c90cdda910@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Alle sind musikalisch! (Ausser manche) Die Regie führten unte
@@ -11771,7 +11945,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Herr Hase und Frau Bär
 DTSTART;TZID=Europe/Berlin:20270417T143000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:ffa42789-3174-4ab5-979d-401c209a8418@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Eine humorvolle Geschichte über eine außergewöhnliche Hausg
@@ -11787,7 +11961,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Die Schöne und das Biest - das Musical
 DTSTART;TZID=Europe/Berlin:20270417T150000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:7b33103d-b975-41c8-9371-130f9661d94c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Familienmusical ab 28\,- €
@@ -11819,7 +11993,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270419T150000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:7a3342b2-367b-424b-8f68-9b8fd2bcd94a@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -11832,9 +12006,23 @@ URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-Blutspende
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20270419T150000
+DTSTAMP:20261231T104808Z
+UID:da5ba2ec-dd02-4a57-968c-1b1e4e9bb46a@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Yes\, we camp!
 DTSTART;TZID=Europe/Berlin:20270420T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:05f295a8-3e9a-4f3a-a231-bcbedca3ed8f@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein Nachspiel von René Heinersdorff mit Willi Thomczyck\, Ant
@@ -11954,7 +12142,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Justitia geht schlafen
 DTSTART;TZID=Europe/Berlin:20270430T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:45bdaaa0-334c-4108-93d2-dc57c727441c@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Briefe aus der Unwirklichkeit von Bettina Wilts und Stefan Hon
@@ -11970,7 +12158,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Justitia geht schlafen - Zusatztermin
 DTSTART;TZID=Europe/Berlin:20270502T180000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:52fa5e2a-36dd-435d-97f2-a7d7143e1a54@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Briefe aus der Unwirklichkeit von Bettina Wilts und Stefan Hon
@@ -12067,7 +12255,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Harold und Maude
 DTSTART;TZID=Europe/Berlin:20270513T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:ad3a8146-b2ff-4c51-8313-26e796f9b640@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Nach dem Film von Hal Ashby und dem Drehbuch von Colin Higgins
@@ -12106,7 +12294,21 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270518T150000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104808Z
+UID:0573d2ff-54a9-4824-9f44-c07f48d16958@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20270518T150000
+DTSTAMP:20261231T104827Z
 UID:7dba70ec-b414-4750-853e-997628f0f887@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -12181,7 +12383,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Treffpunkt: Kiosk
 DTSTART;TZID=Europe/Berlin:20270528T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:4c0e5dbd-f70b-4aa4-8890-f0cca4a59d4e@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Lieder und Erlebnisse rund um das Leben Landestheater Detmold 
@@ -12249,7 +12451,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Come together
 DTSTART;TZID=Europe/Berlin:20270604T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:f1032623-9c50-47dc-baab-a3c988cb8f4d@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Ein humoristisches Plädoyer von und mit Stephan Schad Ensembl
@@ -12287,7 +12489,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KinderCamp für Kinder von 6 bis 12 Jahren
 DTSTART;TZID=Europe/Berlin:20270605T100000
-DTSTAMP:20261230T104152Z
+DTSTAMP:20261231T104844Z
 UID:ddae1224-ad01-4126-b233-15e6cb2421b2@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Packt die Schlafsäcke ein – wir starten ins Kindercamp! Ein
@@ -12394,7 +12596,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dancing Queens
 DTSTART;TZID=Europe/Berlin:20270612T200000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:55f5bccb-2427-4962-9db6-c433799df363@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Komödie von Kate Fletcher mit den schönsten Songs von ABBA u
@@ -12482,7 +12684,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270621T150000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:b5536c74-706e-4965-8594-1d38a3bd8eca@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -12493,6 +12695,20 @@ ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
 STATUS:CONFIRMED
 URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-Blutspende
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20270621T150000
+DTSTAMP:20261231T104808Z
+UID:e10e5560-1871-4606-8346-cd2ff6a71949@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Offene Pforte Landkreis Peine - Garten Heineke
@@ -12523,7 +12739,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270719T150000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104827Z
 UID:d6a8428b-baa2-4b56-a0f5-2e95964328e3@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -12534,6 +12750,20 @@ ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
 STATUS:CONFIRMED
 URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-Blutspende
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20270719T150000
+DTSTAMP:20261231T104808Z
+UID:e5e1e93f-00ea-411f-8eb6-89b03fe704c2@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Offene Pforte Landkreis Peine - Garten Heineke
@@ -12564,7 +12794,21 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270816T150000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104808Z
+UID:2705afe8-7465-4ccc-b2ee-125eda84f4d1@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20270816T150000
+DTSTAMP:20261231T104827Z
 UID:eea3d669-a631-4991-b2fc-3d7060f44851@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -12719,7 +12963,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kinderkirchenübernachtung für Kinder von 6 bis 12 Jahren
 DTSTART;TZID=Europe/Berlin:20270918T170000
-DTSTAMP:20261230T104152Z
+DTSTAMP:20261231T104844Z
 UID:b545bc9f-1773-493e-bf7d-6e611678d34d@trsdn.github.io
 SEQUENCE:1
 DESCRIPTION:Eine Nacht in der Kirche? Na klar! Bei unserer Kirchenübernac
@@ -12735,7 +12979,21 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20270920T150000
-DTSTAMP:20261230T104135Z
+DTSTAMP:20261231T104808Z
+UID:72c80498-48d6-424f-8280-bd992f883a9c@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20270920T150000
+DTSTAMP:20261231T104827Z
 UID:8b47fd18-338b-474d-b5da-433bee841c25@trsdn.github.io
 SEQUENCE:0
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
@@ -12750,7 +13008,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Babysitter*innenkurs für Teenager und Jugendliche ab 12 Jahren
 DTSTART;TZID=Europe/Berlin:20271002T100000
-DTSTAMP:20261230T104152Z
+DTSTAMP:20261231T104844Z
 UID:a9d42dff-3ee6-4800-ad99-024a3978f6d7@trsdn.github.io
 SEQUENCE:4
 DESCRIPTION:Was brauchen Kinder in welcher Entwicklungsstufe? Wie kannst d
@@ -12785,7 +13043,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kreativwerkstatt Herbstbasteln für Kinder
 DTSTART;TZID=Europe/Berlin:20271007T163000
-DTSTAMP:20261230T104152Z
+DTSTAMP:20261231T104844Z
 UID:49c48682-06a3-4be9-808a-2d9c237e56e8@trsdn.github.io
 SEQUENCE:2
 DESCRIPTION:Beim Herbstbasteln lassen wir es richtig bunt werden! Gemeinsa
@@ -12847,17 +13105,31 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blutspende
 DTSTART;TZID=Europe/Berlin:20271018T150000
-DTSTAMP:20261223T095535Z
+DTSTAMP:20261231T104827Z
 UID:55f3acc3-4016-4a39-b41e-3cf6e56ab9fc@trsdn.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Vollbluthelden gesucht! Spende Blut - rette Leben!
-LAST-MODIFIED:20261222T100800Z
+LAST-MODIFIED:20261231T104827Z
 LOCATION:Forum Peine
 ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
  b.io
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://www.kulturring-peine.de/kulturring-peine/terminkalender/index.
  php?vDetail=2027-Blutspende
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20271018T150000
+DTSTAMP:20261231T104808Z
+UID:bcc24e6e-caa3-48b3-b52a-66f039afc9c0@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SeitenWeise
@@ -12877,6 +13149,20 @@ ORGANIZER;CN="Kirsten Josel, Katharina Schiller":mailto:noreply@trsdn.gith
  ub.io
 STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/SeitenWeise-27-11.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20271115T150000
+DTSTAMP:20261231T104808Z
+UID:5a16d772-58c0-418c-8504-af81e437cfc7@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wochenmarkt Peine
@@ -13004,5 +13290,19 @@ ORGANIZER;CN="Kirsten Josel, Katharina Schiller":mailto:noreply@trsdn.gith
  ub.io
 STATUS:CANCELLED
 URL:https://www.peine.de/de/veranstaltungen/termine/SeitenWeise-27-12.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blutspende
+DTSTART;TZID=Europe/Berlin:20271220T150000
+DTSTAMP:20261231T104808Z
+UID:19a70321-0eb7-4199-a9fe-2a7ec279cbd0@trsdn.github.io
+SEQUENCE:0
+DESCRIPTION:Spende Blut - rette Leben!
+LAST-MODIFIED:20261231T104808Z
+LOCATION:Forum Peine\, Anna-Margret-Janovicz-Platz 1\, 31224 Peine
+ORGANIZER;CN="DRK-Blutspendedienst NSTOP gGmbH":mailto:noreply@trsdn.githu
+ b.io
+STATUS:CONFIRMED
+URL:https://www.peine.de/de/veranstaltungen/termine/2027-Blutspende.php
 END:VEVENT
 END:VCALENDAR
